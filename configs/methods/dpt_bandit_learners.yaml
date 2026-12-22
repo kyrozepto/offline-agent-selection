@@ -1,0 +1,16 @@
+# H1 pretraining recipe "learners": DPT bandit trained only on adaptive loggers
+# (epsilon-greedy, UCB, Thompson sampling; relative weights as in the default mixture).
+# Their actions follow the rewards, so action counts correlate with the optimal arm.
+# Everything else is identical to dpt_bandit.yaml. Member of the H1 candidate pool (protocol.yaml).
+_base_: dpt_bandit.yaml
+method:
+  name: dpt_learners
+family:
+  data:
+    dpt:
+      loggers:
+        uniform:    {weight: 0.0}
+        dirichlet:  {weight: 0.0}
+        eps_greedy: {weight: 0.3}
+        ucb:        {weight: 0.3}
+        thompson:   {weight: 0.4}

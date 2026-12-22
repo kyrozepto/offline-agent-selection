@@ -41,7 +41,7 @@ HERE = Path(__file__).resolve().parent
 REPO = HERE.parent
 sys.path.insert(0, str(REPO / "src"))
 sys.path.insert(0, str(HERE))
-from e2_sources import e2_candidate_dirs  # noqa: E402
+from finetuned_pool import e2_candidate_dirs  # noqa: E402
 
 RUNS = REPO / "runs"
 OUT = REPO / "tables" / "abstention"

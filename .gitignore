@@ -4,3 +4,8 @@ output/
 *.aux
 *.log
 *.pdf
+
+/runs/
+/.gpu*/
+/.benchmarks/
+/data_cache/

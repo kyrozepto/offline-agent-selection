@@ -42,7 +42,7 @@ from icrl_misrank.llm.config import compose_llm, offline_lengths  # noqa: E402
 from icrl_misrank.tasks.manifests import load_tasks  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from e2_sources import EXTENDED, e2_candidate_dirs  # noqa: E402
+from finetuned_pool import EXTENDED, e2_candidate_dirs  # noqa: E402
 
 LOGGERS = {"uniform": None,                         # the S1 logger itself (control: must reproduce valid.csv.gz)
            "infogain": "bayes_infogain_q0.5",       # the oracle collector at the validation prior
@@ -50,9 +50,9 @@ LOGGERS = {"uniform": None,                         # the S1 logger itself (cont
            "mix": "bayes_infogain_q0.5_e0.5"}       # per-step 50/50 of info-gain and uniform
 
 RUNS = REPO / "runs"
-# With the A1 seeds added, write next to the workshop tables: t1/ is an input hashed into protocol/icml/logger_prospective.
-OUT = REPO / "tables" / ("t1_e2ext" if EXTENDED else "t1")
-LOG = REPO / "tables" / ("t1_e2ext_log.txt" if EXTENDED else "t1_log.txt")
+# With the A1 seeds added, write next to the workshop tables: t1/ is an input hashed into protocol/logger_prediction.
+OUT = REPO / "tables" / "decomposition"
+LOG = REPO / "tables" / "decomposition_log.txt"
 ENVS = ("faultloc", "clinic", "text_bandit")
 SWEEP = ("infogain", "greedy", "mix")
 TOL = 1e-12

@@ -1,0 +1,101 @@
+{
+  "generator_signature": {
+    "generator": {
+      "budget": 6,
+      "fpr_high": 0.15,
+      "fpr_low": 0.05,
+      "n_rare": 2,
+      "panel_rate": 0.9,
+      "sens_high": 0.92,
+      "sens_low": 0.8,
+      "state_prior": true,
+      "stated_prior": 0.05
+    },
+    "generator_version": "1",
+    "kind": "clinic",
+    "name": "clinic",
+    "seed_namespace": "clinic"
+  },
+  "splits": {
+    "pilot_q05": {
+      "created": "2026-10-13T00:07:51+00:00",
+      "file": "pilot_q05.jsonl",
+      "final": false,
+      "n": 40,
+      "n_rare": 2,
+      "q": 0.05,
+      "sha256": "6c5d36e78616147836578b195be0fb36c3dc15c71ecc3d233560ea9c74657a14",
+      "signature_sha256": "0c4d4903d5da85eb7684b0069d4e75fc7e83011b7d5adfc5357ec819b24d14fc"
+    },
+    "pilot_q50": {
+      "created": "2026-10-13T00:07:51+00:00",
+      "file": "pilot_q50.jsonl",
+      "final": false,
+      "n": 60,
+      "n_rare": 30,
+      "q": 0.5,
+      "sha256": "a3f9652b7f5ea8c564b30a1d4b80c36a60e397345d35391b012f8318473b22c3",
+      "signature_sha256": "cfb78e5efee1fbe0202b1ce1451730dddc7dc7e27d4cb2718ab2f8ea72b46511"
+    },
+    "pilot_q95": {
+      "created": "2026-10-13T00:07:51+00:00",
+      "file": "pilot_q95.jsonl",
+      "final": false,
+      "n": 40,
+      "n_rare": 38,
+      "q": 0.95,
+      "sha256": "4c5ac96656e02f432dddab87f5ae4c89b1bdc87c6dcdcf78f1f69bdab0b0a950",
+      "signature_sha256": "70ce7cb54f608e4f91d407f769400e251cef2ffefb26bf27d93d2405a1329021"
+    },
+    "test_q05": {
+      "created": "2026-10-13T00:07:51+00:00",
+      "file": "test_q05.jsonl",
+      "final": true,
+      "n": 100,
+      "n_rare": 5,
+      "q": 0.05,
+      "sha256": "f6799331af5e97be9175d06539a241699e6f9a945e97b7b192bc6e656c5623a6",
+      "signature_sha256": "1462ab446f67dd6faf3569cb798168b3b17d876abeb130d8a92d12fc65e1b26a"
+    },
+    "test_q50": {
+      "created": "2026-10-13T00:07:52+00:00",
+      "file": "test_q50.jsonl",
+      "final": true,
+      "n": 150,
+      "n_rare": 75,
+      "q": 0.5,
+      "sha256": "07415ccab04ec5f7cab07c089f486a0211a9ed4eda59793457a172304c2d6c8a",
+      "signature_sha256": "f713bd5a7d837f89514c51811296f20276a3d060562756ebedd77edc49132cc3"
+    },
+    "test_q95": {
+      "created": "2026-10-13T00:07:52+00:00",
+      "file": "test_q95.jsonl",
+      "final": true,
+      "n": 100,
+      "n_rare": 95,
+      "q": 0.95,
+      "sha256": "acbce1bd6897c0932de637c827998ddb93bf91bd95f45b496302ae23921406b5",
+      "signature_sha256": "c622c9335c29fc081a13085c6e6f710547c90fb00a836c902682b79ce1cea24b"
+    },
+    "valid": {
+      "created": "2026-10-13T00:07:51+00:00",
+      "file": "valid.jsonl",
+      "final": false,
+      "n": 150,
+      "n_rare": 75,
+      "q": 0.5,
+      "sha256": "ff17690958b6f13fc116949783a28cec56b8402f9ab3575c1fd262dbac95d59e",
+      "signature_sha256": "cc6e4d3caf55d141cf272a91d8796f9b8d41e4e81a7027ac0b975265bb3de2ae"
+    },
+    "valid_id": {
+      "created": "2026-10-13T00:07:51+00:00",
+      "file": "valid_id.jsonl",
+      "final": false,
+      "n": 150,
+      "n_rare": 8,
+      "q": 0.05,
+      "sha256": "a89d54f2bf6a117e293091900bc458604d37f5d1bd12ea7b666d98c02ff8488a",
+      "signature_sha256": "17d8acc0ec4986148898e46b3cd37eea7082f8b412b7391759077426a48cb668"
+    }
+  }
+}

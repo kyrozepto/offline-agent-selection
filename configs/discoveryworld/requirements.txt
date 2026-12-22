@@ -1,0 +1,14 @@
+# DiscoveryWorld episode environment (Python 3.11), kept apart from the vLLM environment.
+# DiscoveryWorld has no setup requirement beyond these. Versions tested on 2026-11-10.
+matplotlib==3.11.2
+numpy==2.4.6
+openai==3.48.0
+pandas==3.1.1
+pathfinding==1.0.23
+psutil==7.2.2
+pygame==2.6.1
+pytest==9.2.0
+pyyaml==6.0.3
+scipy==1.17.1
+termcolor==3.3.0
+tiktoken==0.14.0

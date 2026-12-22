@@ -1,7 +1,7 @@
 """Figures for the instrument analyses (Section 7 and Appendix D).
 
 Reads tables/instrument/*.csv (written by analyze_instrument.py), the final LLM analysis tables
-and tables/review/dpt_pool_terminal.csv (written by analyze_cost_and_prior.py), and writes
+and tables/cost_and_prior/dpt_pool_terminal.csv (written by analyze_cost_and_prior.py), and writes
 figures/fig_instrument.pdf and figures/fig_instrument_app.pdf.
 
     python analysis/make_figures_instrument.py
@@ -16,13 +16,13 @@ import numpy as np
 import pandas as pd
 from matplotlib.lines import Line2D
 from figure_style import ENV_LABEL, apply_style, outside_legend, panel_title, sentence_case
-from e2_sources import analysis_tables
+from finetuned_pool import analysis_tables
 
 REPO = Path(__file__).resolve().parents[1]
 INS = REPO / "tables/instrument"
 LLM = analysis_tables(REPO / "runs", "zoo", "e2_eval", "heldout")
 DPT = REPO / "runs/dpt_summary"
-REV = REPO / "tables/review"
+REV = REPO / "tables/cost_and_prior"
 OUT = REPO / "figures"
 
 BLUE, ORANGE, AQUA, VIOLET = "#2a78d6", "#eb6834", "#1baf7a", "#8a6fd1"

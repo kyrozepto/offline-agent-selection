@@ -1,0 +1,25 @@
+{
+  "family": "darkroom",
+  "generator_signature": {
+    "generator": {
+      "episode_len": 20,
+      "goal_distance": 2,
+      "reflect": false,
+      "size": 5,
+      "start": null
+    },
+    "generator_version": "1",
+    "kind": "darkroom",
+    "name": "darkroom",
+    "seed_namespace": "darkroom"
+  },
+  "git_commit": "f1bb37167fe1a9e2645ffb7575275430d6c2aa92",
+  "locked_at": "2026-10-09T12:02:17+00:00",
+  "protocol_file": "protocol\\protocol.yaml",
+  "protocol_sha256": "677df92385c7afc15e3958cccb50a55cff8510d03f5dcfdc4b57f4f7ceb24e8f",
+  "splits": {
+    "test_q05": "1ba7cc4a25fefe35313c573f0f75ddf2e6740d023f7fa4c620d07097c499d185",
+    "test_q50": "7da4506ddab93e8336f76282068ca7df65f64b49c457189bc52ecac85a294e05",
+    "test_q95": "abbc64212680729b2362d0c8e53b983edaf761b075c235f63f8deec11ec42c4d"
+  }
+}

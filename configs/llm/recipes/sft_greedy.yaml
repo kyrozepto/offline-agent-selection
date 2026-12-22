@@ -1,0 +1,5 @@
+# E2 controlled pool, SFT recipe "sft_greedy" (src/icrl_misrank/llm/sft_data.py explains the data).
+# Full fine-tune of Qwen3-1.7B-Base at q = 0.05; checkpoints at 25 / 50 / 100 % of training; 3 seeds.
+_base_: _sft_common.yaml
+kind: sft
+recipe: sft_greedy

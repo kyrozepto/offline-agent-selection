@@ -1,0 +1,10 @@
+# H1 pretraining recipe "learners": DPT Dark Room trained on the first 10 episodes of the tabular
+# Q-learning teachers (family.data.ad.teachers) - adaptive trajectories that drift toward the goal.
+# Everything else is identical to dpt_darkroom.yaml. Member of the H1 candidate pool (protocol.yaml).
+_base_: dpt_darkroom.yaml
+method:
+  name: dpt_learners
+family:
+  data:
+    dpt:
+      rollin: teacher

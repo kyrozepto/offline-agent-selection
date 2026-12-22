@@ -30,7 +30,7 @@ REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO / "src"))
 from icrl_misrank.llm import analysis as A  # noqa: E402
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from e2_sources import analysis_tables, expand, group_rng  # noqa: E402
+from finetuned_pool import analysis_tables, expand, group_rng  # noqa: E402
 
 POOLS = ("e2", "zoo", "olmo3_stages", "olmo2_stages")
 ENVS = ("clinic", "faultloc", "text_bandit", "clinic_heldout")

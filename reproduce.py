@@ -55,14 +55,22 @@ def build_diagrams(folder):
 def reproduce(work, args):
     for folder in ("analysis", "scripts", "src", "configs", "protocol"):
         shutil.copytree(ROOT / folder, work / folder)
-    with zipfile.ZipFile(ROOT / "data.zip") as data:
-        members = [f for f in data.namelist() if f.startswith("runs/core/")] if args.quick else None
-        data.extractall(work, members)
+    if args.runs:
+        # Isolate generated summaries from the actual experiment directory and exclude weights.
+        for name in ("core", "dpt_summary", "zoo", "e2_eval", "e2_ext_eval", "heldout",
+                     "logger_sweep", "logger_sweep_dpt", "boxing", "dw", "manifests"):
+            dest = work / "manifests" if name == "manifests" else work / "runs" / name
+            shutil.copytree(args.runs / name, dest, ignore=shutil.ignore_patterns(
+                "*.pt", "*.bin", "*.safetensors", "*.log", "checkpoints", "wandb"))
+    else:
+        with zipfile.ZipFile(ROOT / "data.zip") as data:
+            members = [f for f in data.namelist() if f.startswith("runs/core/")] if args.quick else None
+            data.extractall(work, members)
     for run in (work / "runs/core").iterdir():
         shutil.copytree(run / "eval/final", work / "dpt" / run.name)
     for folder in ("tables", "figures", "logs"):
         (work / folder).mkdir()
-    env = dict(os.environ, PYTHONPATH=str(work / "src"), PYTHONIOENCODING="utf8",
+    env = dict(os.environ, PYTHONPATH=str(work / "src"), ICRL_MANIFESTS_ROOT=str(work / "manifests"), PYTHONIOENCODING="utf8",
                PYTHONUTF8="1", OPENBLAS_NUM_THREADS="1", MPLBACKEND="Agg")
 
     def run(command):
@@ -73,11 +81,11 @@ def reproduce(work, args):
                                 stdout=subprocess.PIPE, text=True, encoding="utf8", check=True)
         (work / "logs" / (command.replace(" ", "_").replace("/", "_") + ".txt")).write_text(
             result.stdout, encoding="utf8")
-        if name == "verify_h1":
+        if name == "verify_dpt":
             print(result.stdout)
 
     if args.quick:
-        run("verify_h1 dpt")
+        run("verify_dpt dpt")
         return
     if args.diagrams:
         build_diagrams(work / "figures")
@@ -86,7 +94,8 @@ def reproduce(work, args):
             list(pool.map(run, commands))
 
         stage("summarize_llm zoo e2_eval e2_ext_eval heldout", "summarize_llm e2_eval e2_ext_eval zoo",
-              "boxing test runs/boxing/zoo --allow-uncommitted", "verify_h1 dpt", "plot_dpt dpt",
+              "boxing test runs/boxing/zoo --allow-uncommitted",
+              "verify_dpt dpt --fresh" if args.runs else "verify_dpt dpt", "plot_dpt dpt",
               "discoveryworld", "replication")
         stage("analyze_instrument", "analyze_logger_sweep", "analyze_cost_and_prior --dpt dpt",
               "analyze_decomposition", "analyze_stability", "analyze_prior_and_boxing", "analyze_abstention",
@@ -94,14 +103,17 @@ def reproduce(work, args):
         stage("make_table_logger", "analyze_logger_prospective", "analyze_parallel_forms", "make_figures_instrument",
               "plot_llm runs", "make_table_stability", "check_usable_rule",
               "check_usable_rule --seed 7 --csv-name usable_rule_seed7.csv --log-path tables/seed7.txt")
-    if args.aops:
+    if args.aops or args.runs:
         run("analyze_aops")
     else:
         shutil.copyfile(ROOT / "reference" / AOPS, work / "tables" / AOPS)
     run("plot_selection")
     for folder in ("tables", "figures", "logs"):
         shutil.copytree(work / folder, OUTPUT / folder, dirs_exist_ok=True)
-    check(work / "tables", args.aops)
+    if args.runs:
+        print("Fresh runs can differ from the archived results. No reference comparison performed.")
+    else:
+        check(work / "tables", args.aops)
     expected = {"boxing", "dw", "e2_app", "e2_ft", "e2_swap", "instrument", "instrument_app",
                 "mechanism", "online_check", "online_cost", "scatter", "teaser", "trace"}
     for name in expected:
@@ -112,12 +124,15 @@ def reproduce(work, args):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--runs", type=Path, help="analyze a complete new GPU run, including A-OPS")
     parser.add_argument("--diagrams", action="store_true", help="also compile four diagrams with pdfLaTeX")
     parser.add_argument("--quick", action="store_true", help="only check Dark Room and bandit")
     parser.add_argument("--aops", action="store_true", help="replay A-OPS instead of using its saved table")
     parser.add_argument("--jobs", type=int, default=4, help="number of concurrent analyses")
     args = parser.parse_args()
-    if args.quick and (args.aops or args.diagrams):
+    if args.quick and (args.aops or args.diagrams or args.runs):
         parser.error("--quick runs only the independent DPT check")
+    if args.runs:
+        OUTPUT = args.runs.resolve() / "results"
     with tempfile.TemporaryDirectory() as tmp:
         reproduce(Path(tmp), args)

@@ -1,0 +1,27 @@
+{
+  "family": "bandit",
+  "generator_signature": {
+    "generator": {
+      "b_high": 0.65,
+      "b_low": 0.35,
+      "delta": 0.2,
+      "informative_safe_shift": 0.0,
+      "n_arms": 2,
+      "permute_actions": true,
+      "sigma": 0.2
+    },
+    "generator_version": "1",
+    "kind": "bandit",
+    "name": "bandit",
+    "seed_namespace": "bandit"
+  },
+  "git_commit": "f1bb37167fe1a9e2645ffb7575275430d6c2aa92",
+  "locked_at": "2026-10-09T12:02:08+00:00",
+  "protocol_file": "protocol\\protocol.yaml",
+  "protocol_sha256": "677df92385c7afc15e3958cccb50a55cff8510d03f5dcfdc4b57f4f7ceb24e8f",
+  "splits": {
+    "test_q05": "3b7e145841673be756bc40f480b55694605b90d242712343eb4c79710981950d",
+    "test_q50": "7b50ee5b244ca49d191a68e20ec2aca05d2895522200bbf61b89671fcca2fbdb",
+    "test_q95": "f792d1e4a11614b65a2b127ab67dbaadda84c381d1e356874f7438846144c89c"
+  }
+}

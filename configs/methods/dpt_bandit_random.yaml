@@ -1,0 +1,16 @@
+# H1 pretraining recipe "random": DPT bandit trained only on task-independent random
+# loggers (uniform + Dirichlet roll-ins, DPT native). Their action counts carry no
+# information about the task, so the model cannot learn to read its own actions as evidence.
+# Everything else is identical to dpt_bandit.yaml. Member of the H1 candidate pool (protocol.yaml).
+_base_: dpt_bandit.yaml
+method:
+  name: dpt_random
+family:
+  data:
+    dpt:
+      loggers:
+        uniform:    {weight: 0.5}
+        dirichlet:  {weight: 0.5}
+        eps_greedy: {weight: 0.0}
+        ucb:        {weight: 0.0}
+        thompson:   {weight: 0.0}

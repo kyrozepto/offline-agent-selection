@@ -1,0 +1,63 @@
+{
+  "generator_signature": {
+    "generator": {
+      "budget": 7,
+      "fpr_high": 0.12,
+      "fpr_low": 0.05,
+      "n_rare": 4,
+      "panel_rate": 0.85,
+      "second_opinion": true,
+      "sens_high": 0.92,
+      "sens_low": 0.8,
+      "state_prior": true,
+      "stated_prior": 0.05,
+      "theme": "veterinary"
+    },
+    "generator_version": "1",
+    "kind": "clinic",
+    "name": "clinic_heldout",
+    "seed_namespace": "clinic_heldout"
+  },
+  "splits": {
+    "test_q05": {
+      "created": "2026-10-13T00:07:52+00:00",
+      "file": "test_q05.jsonl",
+      "final": true,
+      "n": 100,
+      "n_rare": 5,
+      "q": 0.05,
+      "sha256": "69fcda870e5c4fc59192183374cffa3f78c6adf8f139f4232e15eb0e80b12cbd",
+      "signature_sha256": "2fe4c5db0ce98fd4ae6df27f5f9fdfedced1c4740b158c4a41a2c41471c42a07"
+    },
+    "test_q50": {
+      "created": "2026-10-13T00:07:52+00:00",
+      "file": "test_q50.jsonl",
+      "final": true,
+      "n": 150,
+      "n_rare": 75,
+      "q": 0.5,
+      "sha256": "674d363573f53b97455cdb561dfcaca593bc5957a3a8f3cf392d598bddb1b0ca",
+      "signature_sha256": "7715c208d3b51910de20e8b2101e76e0ecfb50fe88be5c615ebfea5d7cd38679"
+    },
+    "test_q95": {
+      "created": "2026-10-13T00:07:53+00:00",
+      "file": "test_q95.jsonl",
+      "final": true,
+      "n": 100,
+      "n_rare": 95,
+      "q": 0.95,
+      "sha256": "9cc3bc7331a73264d280927ed73eb11282fe7b5d0fb3adfb2b6c4bf872c17164",
+      "signature_sha256": "0718511fccc5c4c1a0639ef8c88fee5ed992d8ba24b85e5b9976504b8822edc9"
+    },
+    "valid": {
+      "created": "2026-10-13T00:07:52+00:00",
+      "file": "valid.jsonl",
+      "final": false,
+      "n": 150,
+      "n_rare": 75,
+      "q": 0.5,
+      "sha256": "0ac4afd4ebf91b5bf5d1c666958ffd13e9ce13616360e854d65f7dc0349efe73",
+      "signature_sha256": "179afed06cf5d180fd67750aeb88459dc26db89b8b0e0c9628b1dc25fa67eaf0"
+    }
+  }
+}

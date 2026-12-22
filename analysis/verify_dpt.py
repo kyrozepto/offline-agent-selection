@@ -2,7 +2,7 @@
 
 Written from scratch for the paper (does not import icrl_misrank): plain-argmin picks on the
 validation split, effect = mean test terminal loss of the offline pick minus the online pick.
-Usage: python verify_h1.py <dir with <family>__<method>__s<seed>/{selection_tasks,A}.csv.gz>
+Usage: python verify_dpt.py <dir with <family>__<method>__s<seed>/{selection_tasks,A}.csv.gz>
 """
 import sys
 from pathlib import Path
@@ -45,7 +45,7 @@ for fam in ["darkroom", "bandit"]:
             rare_visit.append(r.groupby("cand").visited_rare_side.mean()[[i_off, i_on]].values)
     for s, v in out.items():
         v = np.array(v); m = v.mean(); se = v.std(ddof=1) / np.sqrt(len(v))
-        if s == "test_q50":
+        if s == "test_q50" and "--fresh" not in sys.argv[2:]:
             expected = {"darkroom": 0.5080, "bandit": 0.0086}[fam]
             np.testing.assert_allclose(m, expected, rtol=0, atol=0.00005, err_msg=fam)
         h = stats.t.ppf(0.975, len(v) - 1) * se

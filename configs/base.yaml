@@ -1,1 +1,19 @@
-seed: 0
+tracking:
+  enabled: false
+  mode: disabled
+
+experiment: core
+seed: 0                 # training seed (model init + batch order)
+
+device: auto            # auto | cuda | cpu
+# Core runs use plain fp32 on every platform so that seeds trained on the
+# Blackwell (Colab) and on T4s (Kaggle) are numerically comparable. The models
+# are tiny, so this costs little. bf16 / TF32 are opt-in for exploratory runs.
+precision: fp32         # fp32 | bf16 (Ampere+/Blackwell) | fp16 | auto
+allow_tf32: false
+deterministic: true     # cudnn deterministic + torch deterministic algorithms (warn only)
+compile: false          # torch.compile the model (opt-in; adds warm-up time)
+
+eval:
+  batch_tasks: 1000     # tasks per forward batch during rollouts
+  device: auto

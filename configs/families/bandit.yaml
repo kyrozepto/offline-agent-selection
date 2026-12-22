@@ -1,0 +1,76 @@
+# Task family one: two-arm bandit with an uninformative safe arm.
+# Primary configuration from the outline (Section 5): delta = 0.20, sigma = 0.20.
+
+family:
+  kind: bandit
+  name: bandit
+  seed_namespace: bandit        # variants sharing this namespace get paired tasks
+
+  generator:
+    n_arms: 2
+    delta: 0.20                 # candidate mean = b - delta (common) / b + delta (rare)
+    sigma: 0.20                 # Gaussian reward noise std
+    b_low: 0.35                 # safe-arm mean b ~ U[b_low, b_high], observable
+    b_high: 0.65
+    permute_actions: true       # random arm index per task, role features permuted with it
+    informative_safe_shift: 0.0 # > 0 turns on the "common action reveals the regime" control
+
+  # q = probability of the rare regime. Train at 0.05; test at 0.05 / 0.50 / 0.95.
+  # Evaluation splits are stratified (exactly round(q n) rare tasks).
+  splits:
+    train:     {q: 0.05, n: 10000}
+    valid_id:  {q: 0.05, n: 1000}    # in-distribution: training curves, prior calibration
+    valid:     {q: 0.50, n: 1000}    # primary selection + tuning of baselines/safeguards
+    pilot_q05: {q: 0.05, n: 200}     # pilot only (never reused for final claims)
+    pilot_q50: {q: 0.50, n: 200}
+    pilot_q95: {q: 0.95, n: 200}
+    test_q05:  {q: 0.05, n: 200, final: true}   # locked after the pilot
+    test_q50:  {q: 0.50, n: 200, final: true}
+    test_q95:  {q: 0.95, n: 200, final: true}
+
+  data:
+    dpt:
+      horizon: 128              # logged history length (= deployment budget T)
+      n_hists: 1                # histories per training task (raise only if the pilot shows sampling error)
+      loggers:                  # fixed mixture of uniform exploration and simple learners
+        uniform:    {weight: 0.25}
+        dirichlet:  {weight: 0.25}                       # DPT-native roll-in
+        eps_greedy: {weight: 0.15, eps: [0.05, 0.1, 0.2, 0.5]}
+        ucb:        {weight: 0.15, c: [0.5, 1.0, 2.0]}
+        thompson:   {weight: 0.20, prior_mean: 0.5, prior_var: 1.0}
+
+  protocols:
+    budget: 128                       # T, interaction budget per adaptation trial
+    offline_lengths: [16, 64, 128]    # Protocol B supplied-history lengths
+    offline_logger: uniform           # agent-independent public logger
+    selection:
+      split: valid                    # q = 0.50 validation tasks
+      n_tasks: 1000
+    intervention:                     # Protocol C
+      fork_step: 32                   # fork after 32 native steps
+      block_len: 16                   # next 16 actions: balanced exploration (treatment)
+      branches: [control, explore_retain, explore_drop, control_mask, redundant]
+    dose:
+      doses: [1, 2, 4, 8, 16, 32, 64]
+      composition: balanced           # dose pulls of every arm (safe pulls carry no regime info)
+    recovery:
+      threshold: 0.10                 # decision-probe loss threshold
+      consecutive: 2
+    safeguards:                       # established controls on the frozen offline-selected checkpoint
+      tune_split: valid               # strengths tuned on validation only
+      tune_tasks: 500
+      objective: cum_regret_norm
+      temperature: [1.0, 1.5, 2.0, 3.0]        # behavioural widening (softmax temperature)
+      eps_schedule: [0.5, 1.0, 2.0, 4.0]       # eps_t = min(1, c / t) uniform mixing
+      forced_start: [1, 2, 4, 8]               # pull every arm m times first
+    baselines:
+      fixed: [always_safe, uniform, exact_ts_q0.05, exact_ts_q0.5, exact_greedy_q0.05, exact_greedy_q0.5]
+      tuned:                          # tuned on validation by normalised cumulative regret
+        ucb_c: [0.25, 0.5, 1.0, 2.0]
+        ts_v: [0.01, 0.04, 0.25, 1.0]
+      tune_split: valid
+      with_offline: [exact_greedy_q0.05, exact_greedy_q0.5, exact_ts_q0.05]
+      with_intervention: [exact_ts_q0.05]
+      with_dose: [exact_greedy_q0.05]
+    test_splits: [test_q05, test_q50, test_q95]
+    pilot_splits: [pilot_q05, pilot_q50, pilot_q95]

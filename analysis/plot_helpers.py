@@ -17,7 +17,7 @@ from matplotlib.lines import Line2D
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from figure_style import GRID, INK, INK2, apply_style, outside_legend, panel_title, sentence_case  # noqa: E402
-from e2_sources import EXTENDED  # noqa: E402
+from finetuned_pool import EXTENDED  # noqa: E402
 
 HERE = Path(__file__).resolve().parents[1]
 REPO = HERE
@@ -37,7 +37,7 @@ def picks(ax, off_x, off_y, on_x, on_y):
 
 
 def panel_logger(ax, letter="c", offsets=None, xlim=(0.70, 1.02)):
-    s = pd.read_csv(TABLES / ("logger_sweep_e2ext" if EXTENDED else "logger_sweep") / "summary.csv")   # six seeds with the A1 switch
+    s = pd.read_csv(TABLES / "logger_sweep" / "summary.csv")   # six seeds with the A1 switch
     s = s[s.score == "curve"]
     offsets = offsets or {("darkroom", "search"): (-1, 6), ("darkroom", "random"): (-5, 3), ("darkroom", "qlearner"): (-5, -8),
                ("darkroom", "mix"): (-5, -3), ("faultloc", "uniform"): (-5, 3), ("faultloc", "greedy"): (-5, -8),

@@ -1,0 +1,35 @@
+# DPT on the structured bandit (main learned policy, five seeds).
+# ~1.8M parameters (outline: start near 1-3M, two to four layers, short histories).
+
+method:
+  name: dpt
+  kind: dpt
+  data_kind: dpt
+  supervision: "optimal-action labels from the public generator"
+
+  model:
+    n_embd: 192
+    n_layer: 4
+    n_head: 4                       # public code silently uses 1 head; set 1 to mirror it exactly
+    dropout: 0.0
+    supervise_empty_context: true   # also train position 0 (empty context = the learned prior); see docs
+    # max_context defaults to family.data.dpt.horizon
+
+  train:
+    epochs: 300                     # passes over the 10k training histories (pilot checks convergence)
+    batch_size: 256
+    lr: 3.0e-4                      # constant LR (DPT native schedule), AdamW
+    weight_decay: 1.0e-4            # DPT native
+    warmup_steps: 0
+    lr_schedule: constant
+    grad_clip: null
+    shuffle_context: true           # DPT native augmentation (random context order)
+    checkpoint_fractions: [0.25, 0.5, 1.0]   # the selection candidates (predeclared)
+    valid_split: valid_id
+    log_every: 50
+    eval_every: 500
+    save_every: 1000
+    monitor_every: 0                # >0: quick online probes during training (always at checkpoints)
+
+  agent:
+    temperature: 1.0                # native softmax sampling

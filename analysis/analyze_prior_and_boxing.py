@@ -10,8 +10,8 @@
 
     python analysis/analyze_prior_and_boxing.py
 
-Writes tables/review_nov17/*.csv and tables/review_nov17_log.txt.
-Does not touch tables/t1* (t1/ is an input hashed into protocol/icml/logger_prospective).
+Writes tables/prior_and_boxing/*.csv and tables/prior_and_boxing_log.txt.
+Does not touch tables/t1* (t1/ is an input hashed into protocol/logger_prediction).
 """
 from __future__ import annotations
 
@@ -29,8 +29,8 @@ sys.path.insert(0, str(HERE))
 import analyze_decomposition as T1  # noqa: E402
 from icrl_misrank.boxing import analysis as BA  # noqa: E402
 
-OUT = REPO / "tables" / "review_nov17"
-LOG = REPO / "tables" / "review_nov17_log.txt"
+OUT = REPO / "tables" / "prior_and_boxing"
+LOG = REPO / "tables" / "prior_and_boxing_log.txt"
 lines: list[str] = []
 
 

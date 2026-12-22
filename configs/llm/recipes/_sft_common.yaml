@@ -1,0 +1,19 @@
+# Shared SFT settings of the controlled pool (E2). Sizes from the Lean plan: ~6 GPU-h for 3 recipes x 3 seeds.
+base_model: Qwen/Qwen3-1.7B-Base
+envs: [text_bandit, clinic, faultloc]
+data:
+  n_tasks_per_env: 3000          # drawn per seed from the 4,000-task train split (q = 0.05)
+train:
+  epochs: 2
+  lr: 1.0e-5
+  weight_decay: 0.0
+  warmup_frac: 0.03
+  batch_episodes: 32             # episodes per optimizer step (gradient accumulation over micro-batches)
+  micro_max_tokens: 16384        # padded tokens per micro-batch
+  micro_max_batch: 16
+  grad_clip: 1.0
+  gradient_checkpointing: true
+  checkpoints: [0.25, 0.5, 1.0]
+  log_every: 10
+hub:
+  repo: null                     # e.g. <user>/icrl-llm-pool (private): every checkpoint is also uploaded (backup)

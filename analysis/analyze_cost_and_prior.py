@@ -6,9 +6,9 @@
   cost    adaptive online selection replayed with each candidate's measured cost (GPU seconds, tokens,
           model loads and sequential rounds) instead of an aggregate cost per task, for the LLM pools and BoxingGym
 
-    python analysis/analyze_cost_and_prior.py [--dpt DIR] [--runs runs] [--out tables/review]
+    python analysis/analyze_cost_and_prior.py [--dpt DIR] [--runs runs] [--out tables/cost_and_prior]
 
---dpt is a directory with <family>__<method>__s<seed>/selection_tasks.csv.gz (as for verify_h1.py); without it
+--dpt is a directory with <family>__<method>__s<seed>/selection_tasks.csv.gz (as for verify_dpt.py); without it
 fig2a is skipped. Prints every number quoted in the paper and writes CSV files to --out.
 """
 from __future__ import annotations
@@ -28,7 +28,7 @@ sys.path.insert(0, str(REPO / "src"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import analyze_instrument as AI  # noqa: E402
 from icrl_misrank.llm import analysis as A  # noqa: E402
-from e2_sources import E2_EXPERIMENTS, analysis_tables, expand, group_rng  # noqa: E402
+from finetuned_pool import E2_EXPERIMENTS, analysis_tables, expand, group_rng  # noqa: E402
 
 RNG_SEED = 20261024
 Q_TRAIN = 0.05
@@ -290,7 +290,7 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dpt", type=Path, default=None)
     ap.add_argument("--runs", type=Path, default=REPO / "runs")
-    ap.add_argument("--out", type=Path, default=REPO / "tables/review")
+    ap.add_argument("--out", type=Path, default=REPO / "tables/cost_and_prior")
     ap.add_argument("--reps", type=int, default=100)
     a = ap.parse_args()
     a.out.mkdir(parents=True, exist_ok=True)

@@ -5,7 +5,7 @@ from pathlib import Path
 
 E2_EXPERIMENTS = ("e2_eval", "e2_ext_eval")
 EXTENDED = E2_EXPERIMENTS != ("e2_eval",)
-FIRST_EXT_SEED = 3                 # seeds 0-2: workshop (e2_eval); 3+: protocol/icml/e2_ext
+FIRST_EXT_SEED = 3                 # seeds 0-2: workshop (e2_eval); 3+: protocol/seed_extension
 
 
 def expand(*experiments: str) -> list[str]:

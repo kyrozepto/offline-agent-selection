@@ -11,7 +11,7 @@ import pandas as pd
 from matplotlib.lines import Line2D
 from matplotlib.patches import Patch
 from figure_style import apply_style, outside_legend, panel_title, sentence_case
-from e2_sources import analysis_tables, e2_candidate_dirs
+from finetuned_pool import analysis_tables, e2_candidate_dirs
 
 REPO = Path(__file__).resolve().parents[1]
 ROOT = Path(sys.argv[1]) if len(sys.argv) > 1 else REPO / "runs"
@@ -214,9 +214,9 @@ sentence_case(fig_app).savefig(OUT / "fig_e2_app.pdf")
 
 # Figure 5 (fig_e2_swap.pdf): 1x2 panels: (a) shift and (b) exact-Bayes swap of the faultloc picks at two
 # reference priors (2026-11-18 review: larger type, and the misread/missing split shown under both priors).
-# Panel (b) reads tables/logger_sweep_e2ext/swap_qtrain_per_pick.csv (analyze_logger_sweep.py).
+# Panel (b) reads tables/logger_sweep/swap_qtrain_per_pick.csv (analyze_logger_sweep.py).
 s50 = sel[(sel.split == "test_q50") & (sel.pool == "e2")]
-SWAP = REPO / "tables/logger_sweep_e2ext/swap_qtrain_per_pick.csv"
+SWAP = REPO / "tables/logger_sweep/swap_qtrain_per_pick.csv"
 BIG = {"font.size": 9, "axes.labelsize": 9, "axes.titlesize": 9, "xtick.labelsize": 8.5, "ytick.labelsize": 8.5,
        "legend.fontsize": 8.5}
 with plt.rc_context(BIG):

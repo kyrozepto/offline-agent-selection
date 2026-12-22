@@ -19,7 +19,7 @@ import numpy as np
 import pandas as pd
 from scipy import stats
 
-from e2_sources import analysis_tables, e2_dir
+from finetuned_pool import analysis_tables, e2_dir
 
 ENVS = ("clinic", "faultloc", "text_bandit", "clinic_heldout")
 ENV_TEX = {"clinic": "clinic", "faultloc": "faultloc", "text_bandit": "text bandit", "clinic_heldout": "vet clinic"}

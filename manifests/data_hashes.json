@@ -1,0 +1,6 @@
+{
+  "bandit/dpt-065da2a3ae/valid_id.npz": "eb967b1095aaf1e47616cddf47fecb26b120b115e04d76dc16135e388f8c446a",
+  "bandit/dpt-47eb51ff10/train.npz": "a42270bb96760f141564a6703d35a0aadfacd509b085280b302376128a33265e",
+  "darkroom/dpt-0d70805660/train.npz": "585d3969165001f4139360b47fb09e7ef5744d9aec64ff12b5f85b5e1a5e69f4",
+  "darkroom/dpt-121a006160/valid_id.npz": "bee9e5585cb7ad29ab0e9aab3be61d8c2ada91683e668eae788e34a2b9f189df"
+}

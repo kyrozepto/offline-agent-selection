@@ -3,7 +3,7 @@ from pathlib import Path
 
 import pandas as pd
 
-TABLES = Path("tables/logger_sweep_e2ext")
+TABLES = Path("tables/logger_sweep")
 NAME = {"search": "search", "random": "random", "qlearner": "Q-learner", "mix": "mixed", "uniform": "uniform",
         "greedy": "greedy", "infogain": "info-gain"}
 

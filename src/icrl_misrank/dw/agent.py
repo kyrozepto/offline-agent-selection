@@ -36,25 +36,16 @@ OFFLINE_STYLE = {**STYLE, "plan": "Follow your written plan, and update it when 
 
 @dataclass
 class Chat:
-    """OpenAI-compatible chat call that counts tokens. ``client`` is ``openai.OpenAI`` or a test double.
-
-    ``reasoning_effort`` and ``reasoning_tokens`` serve models that always reason before replying (gpt-oss, extension
-    protocol in protocol/discoveryworld_ext). The effort goes to the server, and the reasoning gets its own token
-    allowance on top of the harness's reply budget, so the visible reply has the same room as for every other model.
-    With the defaults the request is exactly the one of the main study.
-    """
+    """OpenAI-compatible chat call that counts tokens. ``client`` is ``openai.OpenAI`` or a test double."""
     client: object
     model: str
     merge_system: bool = False
     no_think: bool = False
-    reasoning_effort: str | None = None
-    reasoning_tokens: int = 0
     calls: int = 0
     prompt_tokens: int = 0
     completion_tokens: int = 0
     truncated: int = 0               # replies that stopped at the token limit
     seconds: float = 0.0
-    reasoning_used: int = 0          # reasoning tokens the server reports (models with reasoning_effort only)
 
     def __call__(self, system: str, user: str, max_tokens: int) -> str:
         if self.no_think:
@@ -62,27 +53,20 @@ class Chat:
         msgs = ([{"role": "user", "content": f"{system}\n\n{user}"}] if self.merge_system
                 else [{"role": "system", "content": system}, {"role": "user", "content": user}])
         t0 = time.time()
-        extra = {"reasoning_effort": self.reasoning_effort} if self.reasoning_effort else {}
-        r = self.client.chat.completions.create(model=self.model, messages=msgs, temperature=0.0, seed=0,
-                                                max_tokens=max_tokens + self.reasoning_tokens, **extra)
+        r = self.client.chat.completions.create(model=self.model, messages=msgs, temperature=0.0, seed=0, max_tokens=max_tokens)
         self.seconds += time.time() - t0
         self.calls += 1
         if getattr(r, "usage", None) is not None:
             self.prompt_tokens += r.usage.prompt_tokens
             self.completion_tokens += r.usage.completion_tokens
-            details = getattr(r.usage, "completion_tokens_details", None)
-            self.reasoning_used += int(getattr(details, "reasoning_tokens", 0) or 0)
         if getattr(r.choices[0], "finish_reason", None) == "length":
             self.truncated += 1
         text = r.choices[0].message.content or ""
         return re.sub(r"<think>.*?</think>", "", text, flags=re.S).strip()
 
     def totals(self) -> dict:
-        out = {"n_calls": self.calls, "prompt_tokens": self.prompt_tokens, "completion_tokens": self.completion_tokens,
-               "n_truncated": self.truncated, "llm_seconds": round(self.seconds, 2)}
-        if self.reasoning_effort:
-            out["reasoning_tokens"] = self.reasoning_used
-        return out
+        return {"n_calls": self.calls, "prompt_tokens": self.prompt_tokens, "completion_tokens": self.completion_tokens,
+                "n_truncated": self.truncated, "llm_seconds": round(self.seconds, 2)}
 
 
 def action_docs(actions: dict) -> str:

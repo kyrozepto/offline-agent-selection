@@ -1,0 +1,27 @@
+{
+  "family": "text_bandit",
+  "generator_signature": {
+    "generator": {
+      "b_high": 0.65,
+      "b_low": 0.35,
+      "budget": 16,
+      "delta": 0.2,
+      "state_prior": true,
+      "stated_prior": 0.05,
+      "tally": true
+    },
+    "generator_version": "1",
+    "kind": "text_bandit",
+    "name": "text_bandit",
+    "seed_namespace": "text_bandit"
+  },
+  "git_commit": "46a66f8408e9e2d0dd1cc85f6f0f0fadb0fdce6a",
+  "locked_at": "2026-10-14T05:17:48+00:00",
+  "protocol_file": "protocol\\llm\\protocol.yaml",
+  "protocol_sha256": "b5c72c1135ac11e05c1a08608949b18c7dbff14507dc4a8dc0df4ab82f04c8fc",
+  "splits": {
+    "test_q05": "0efceb34171f5feaee49e6b2e21fb785dbc1d1e9420d204ae45948f9281adbad",
+    "test_q50": "7acd4faf95c8418c018c3a11d9876e1d01e6c6bedc8f79a766a1faec6868807d",
+    "test_q95": "d729b7d06fe54371765000eab8ffded33dfe7b8e7fccea21fc7b52df4bdaad09"
+  }
+}

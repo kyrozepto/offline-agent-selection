@@ -8,7 +8,7 @@ Metric. For one group (Dark Room seed or fine-tuned environment and seed), each 
 scores (curve score, mean over validation tasks). Parallel-forms reliability is the mean Spearman correlation over all
 logger pairs, and pf_paper is the mean over pairs that include the paper's logger (search or uniform). As in the paper,
 clinic and text_bandit use the three new loggers only (their uniform controls failed), so pf_paper is undefined there.
-Split-half reliability per group and logger is read from tables/logger_sweep_e2ext/per_group.csv (the paper's values).
+Split-half reliability per group and logger is read from tables/logger_sweep/per_group.csv (the paper's values).
 Reported: per group pf, pf_paper, the paper logger's split-half reliability and excess; per environment means; and the
 Spearman correlation between pf and the paper logger's excess over groups (descriptive).
 
@@ -30,12 +30,12 @@ HERE = Path(__file__).resolve().parent
 REPO = HERE.parent
 sys.path.insert(0, str(REPO / "src"))
 sys.path.insert(0, str(HERE))
-from e2_sources import e2_candidate_dirs  # noqa: E402
+from finetuned_pool import e2_candidate_dirs  # noqa: E402
 
 RUNS = REPO / "runs"
 OUT = REPO / "tables" / "parallel_forms"
 LOG = REPO / "tables" / "parallel_forms_log.txt"
-PER_GROUP = REPO / "tables" / "logger_sweep_e2ext" / "per_group.csv"
+PER_GROUP = REPO / "tables" / "logger_sweep" / "per_group.csv"
 DPT_METHODS = ("dpt", "dpt_episodic", "dpt_learners")
 ENVS = ("faultloc", "clinic", "text_bandit")
 WITHIN_SWEEP_ONLY = {"clinic", "text_bandit"}

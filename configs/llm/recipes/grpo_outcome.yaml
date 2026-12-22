@@ -1,0 +1,26 @@
+# E2 controlled pool, RL recipe: multi-turn GRPO with an outcome reward (Lean: 1 recipe x 3 seeds, ~100 steps).
+# The policy is the model's label-restricted distribution (constrained decoding), so every rollout is
+# well-formed from step 0 and the update is the group-normalised policy gradient over the episode's
+# decisions (src/icrl_misrank/llm/train_grpo.py). Starts from the same base model as the SFT recipes.
+kind: grpo
+recipe: grpo_outcome
+base_model: Qwen/Qwen3-1.7B-Base
+envs: [text_bandit, clinic, faultloc]
+train:
+  steps: 100
+  tasks_per_step: 32             # distinct train tasks per step (q = 0.05), spread over the environments
+  group_size: 8                  # episodes per task (GRPO group)
+  reward: answer_correct         # 1 if the sampled final answer is right, else 0
+  temperature: 1.0
+  lr: 1.0e-6
+  weight_decay: 0.0
+  warmup_steps: 5
+  kl_beta: 0.0                   # >0 adds a KL penalty to the frozen base model (needs a second model copy)
+  micro_max_tokens: 16384
+  micro_max_batch: 16
+  grad_clip: 1.0
+  gradient_checkpointing: true
+  checkpoints: [0.25, 0.5, 1.0]
+  log_every: 1
+hub:
+  repo: null

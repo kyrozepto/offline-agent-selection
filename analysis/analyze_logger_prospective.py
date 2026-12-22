@@ -1,4 +1,4 @@
-"""Prospective logger study (ICML plan A3 + C3, protocol/icml/logger_prospective/): score the locked predictions.
+"""Prospective logger study (held-out prediction, protocol/logger_prediction/): score the locked predictions.
 
 Runs the locked scorer (scripts/logger_prospective.py, unchanged and hash-checked) on the six-seed tables and writes
 its output for the paper. Inputs, all CPU and already on disk after the A3 queue:
@@ -7,7 +7,7 @@ its output for the paper. Inputs, all CPU and already on disk after the A3 queue
     python analysis/analyze_logger_sweep.py
     python analysis/analyze_logger_prospective.py
 
-Reads tables/t1_e2ext/{text_candidates,text_selection}.csv and tables/logger_sweep_e2ext/per_group.csv. Writes
+Reads tables/decomposition/{text_candidates,text_selection}.csv and tables/logger_sweep/per_group.csv. Writes
 tables/logger_prospective/{score.json,cells.csv,groups.csv} and tables/logger_prospective_log.txt.
 """
 from __future__ import annotations
@@ -26,17 +26,19 @@ HERE = REPO
 sys.path.insert(0, str(REPO / "scripts"))
 import logger_prospective as LP  # noqa: E402
 
-T1 = HERE / "tables" / "t1_e2ext"
-SWEEP = HERE / "tables" / "logger_sweep_e2ext"
+T1 = HERE / "tables" / "decomposition"
+SWEEP = HERE / "tables" / "logger_sweep"
 OUT = HERE / "tables" / "logger_prospective"
 LOG = HERE / "tables" / "logger_prospective_log.txt"
 
 
 def main() -> None:
     # Source distributions have no Git index. Verify the locked content directly.
-    lock = json.loads(LP.LOCK.read_text(encoding="utf-8"))
-    for path, key in [(LP.PROTOCOL, "protocol"), (Path(LP.__file__), "analysis"),
-                      (LP.BOUNDARY, "boundary"), (LP.PREDICTIONS, "predictions")]:
+    # Resolve archived inputs here so the preregistered scorer stays byte-identical.
+    folder = REPO / "protocol/logger_prediction"
+    lock = json.loads((folder / "LOCK.json").read_text(encoding="utf-8"))
+    for path, key in [((folder / "PROTOCOL.md"), "protocol"), (Path(LP.__file__), "analysis"),
+                      ((folder / "boundary.json"), "boundary"), ((folder / "predictions.csv"), "predictions")]:
         if LP.file_sha(path) != lock[key + "_sha256"]:
             raise SystemExit(f"Locked file changed: {path}")
     with tempfile.TemporaryDirectory() as tmp:              # the scorer reads one folder; same files, same order
@@ -44,8 +46,8 @@ def main() -> None:
         for src in (T1 / "text_candidates.csv", T1 / "text_selection.csv", SWEEP / "per_group.csv"):
             shutil.copy(src, t / src.name)
         d = LP.load_groups(t / "text_candidates.csv", t / "text_selection.csv", t / "per_group.csv")
-    boundary = json.loads(LP.BOUNDARY.read_text(encoding="utf-8"))
-    cells = pd.read_csv(LP.PREDICTIONS)
+    boundary = json.loads((folder / "boundary.json").read_text(encoding="utf-8"))
+    cells = pd.read_csv((folder / "predictions.csv"))
     r = LP.score(d, boundary, cells, np.random.default_rng(LP.RNG_SEED))
 
     new = d[~d.seed.isin(LP.FIT_SEEDS)].copy()

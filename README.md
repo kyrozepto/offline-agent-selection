@@ -1,8 +1,8 @@
 # When Offline Evaluation Picks the Wrong In-Context Agent
 
-Reproduce the workshop paper’s analyses from saved task outcomes on CPU. The repository includes the evaluation data, analysis code and study protocols. The GPU workflow for DPT training, LLM fine-tuning and evaluation is omitted, along with model checkpoints.
+Reproduce the workshop paper from saved task outcomes on CPU, or [run the experiments from scratch on GPU](gpu/README.md). Model weights are downloaded or trained locally.
 
-## Reproduce
+## Reproduce from saved outcomes
 
 From the repository root with Python 3.11 and [uv](https://docs.astral.sh/uv/), run
 
@@ -23,7 +23,7 @@ With an activated Python 3.11 environment, `python -m pip install -r requirement
 
 ## Data and checks
 
-[Data](data.zip) includes per-task outputs, task manifests, frozen picks and three DPT summary tables used in the plots. The [independent DPT check](analysis/verify_h1.py) recomputes the selection gaps directly from task outcomes. The fine-tuned pool combines the original seeds 0–2 and [extension](protocol/icml/e2_ext/) seeds 3–5.
+[Data](data.zip) includes per-task outputs, task manifests, frozen picks and three DPT summary tables used in the plots. The [independent DPT check](analysis/verify_dpt.py) recomputes the selection gaps directly from task outcomes. The fine-tuned pool combines the original seeds 0–2 and [extension](protocol/seed_extension/) seeds 3–5.
 
 [Protocols](protocol/) record the study designs and deviations. The [logger scorer](scripts/logger_prospective.py) is preserved for hash verification. The [analysis scripts](analysis/) use the shared code in [src/](src/).
 

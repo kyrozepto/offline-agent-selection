@@ -1,0 +1,10 @@
+# H1 pretraining recipe "episodic": DPT Dark Room trained on random-action *episodes* from the
+# start cell (task-independent trajectories) instead of DPT's native set of random transitions.
+# Everything else is identical to dpt_darkroom.yaml. Member of the H1 candidate pool (protocol.yaml).
+_base_: dpt_darkroom.yaml
+method:
+  name: dpt_episodic
+family:
+  data:
+    dpt:
+      rollin: episodic_random

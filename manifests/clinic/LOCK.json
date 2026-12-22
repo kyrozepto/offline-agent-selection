@@ -1,0 +1,29 @@
+{
+  "family": "clinic",
+  "generator_signature": {
+    "generator": {
+      "budget": 6,
+      "fpr_high": 0.15,
+      "fpr_low": 0.05,
+      "n_rare": 2,
+      "panel_rate": 0.9,
+      "sens_high": 0.92,
+      "sens_low": 0.8,
+      "state_prior": true,
+      "stated_prior": 0.05
+    },
+    "generator_version": "1",
+    "kind": "clinic",
+    "name": "clinic",
+    "seed_namespace": "clinic"
+  },
+  "git_commit": "46a66f8408e9e2d0dd1cc85f6f0f0fadb0fdce6a",
+  "locked_at": "2026-10-14T05:17:48+00:00",
+  "protocol_file": "protocol\\llm\\protocol.yaml",
+  "protocol_sha256": "b5c72c1135ac11e05c1a08608949b18c7dbff14507dc4a8dc0df4ab82f04c8fc",
+  "splits": {
+    "test_q05": "f6799331af5e97be9175d06539a241699e6f9a945e97b7b192bc6e656c5623a6",
+    "test_q50": "07415ccab04ec5f7cab07c089f486a0211a9ed4eda59793457a172304c2d6c8a",
+    "test_q95": "acbce1bd6897c0932de637c827998ddb93bf91bd95f45b496302ae23921406b5"
+  }
+}

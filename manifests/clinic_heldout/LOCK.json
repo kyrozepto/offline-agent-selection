@@ -1,0 +1,31 @@
+{
+  "family": "clinic_heldout",
+  "generator_signature": {
+    "generator": {
+      "budget": 7,
+      "fpr_high": 0.12,
+      "fpr_low": 0.05,
+      "n_rare": 4,
+      "panel_rate": 0.85,
+      "second_opinion": true,
+      "sens_high": 0.92,
+      "sens_low": 0.8,
+      "state_prior": true,
+      "stated_prior": 0.05,
+      "theme": "veterinary"
+    },
+    "generator_version": "1",
+    "kind": "clinic",
+    "name": "clinic_heldout",
+    "seed_namespace": "clinic_heldout"
+  },
+  "git_commit": "46a66f8408e9e2d0dd1cc85f6f0f0fadb0fdce6a",
+  "locked_at": "2026-10-14T05:17:49+00:00",
+  "protocol_file": "protocol\\llm\\protocol.yaml",
+  "protocol_sha256": "b5c72c1135ac11e05c1a08608949b18c7dbff14507dc4a8dc0df4ab82f04c8fc",
+  "splits": {
+    "test_q05": "69fcda870e5c4fc59192183374cffa3f78c6adf8f139f4232e15eb0e80b12cbd",
+    "test_q50": "674d363573f53b97455cdb561dfcaca593bc5957a3a8f3cf392d598bddb1b0ca",
+    "test_q95": "9cc3bc7331a73264d280927ed73eb11282fe7b5d0fb3adfb2b6c4bf872c17164"
+  }
+}

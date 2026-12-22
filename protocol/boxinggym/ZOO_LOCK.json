@@ -1,0 +1,13 @@
+{
+ "protocol": "protocol/boxinggym/ZOO_PROTOCOL.md",
+ "sha256": "153e9db08bf0b592e49062410332e1a1fe1ab5fc8d0500e524bc4da7c597411b",
+ "files": {
+  "scripts/boxing_metric_constants.py": "07070e107cf7bcb0585de379b6e76b95b71f2180da5a66797f62d8cfbe083e09",
+  "src/icrl_misrank/boxing/run.py": "bee45b3393ca0254a8303fff5e3e9e414c7abdce18f010992ac83b77f5a20b54",
+  "src/icrl_misrank/boxing/swap.py": "43b9aa3197d2d8c2c07116a852eddd335f413d5a42987f7353424e84db5d1dbf",
+  "src/icrl_misrank/boxing/harness.py": "f1ed7ac0250202628a9358ae692092a5f3fde87bed78850c2856695b83f00ae3",
+  "src/icrl_misrank/boxing/envs.py": "b3293afe3e36c1829a0eed74774ed836b51a773537c10614cb67a1e2dd734659",
+  "queues/boxing_zoo.yaml": "6c62d5ab6e21a666f64680e763f1e776fddfd887852905ef8066db816e598a26"
+ },
+ "locked_at_utc": "2026-10-23T12:51:32Z"
+}

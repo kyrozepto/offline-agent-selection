@@ -16,7 +16,7 @@ REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO / "src"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from analyze_instrument import kendall, split_half  # noqa: E402
-from e2_sources import EXTENDED, analysis_tables, e2_dir, expand  # noqa: E402
+from finetuned_pool import EXTENDED, analysis_tables, e2_dir, expand  # noqa: E402
 from icrl_misrank.analysis import stats as S  # noqa: E402
 from icrl_misrank.analysis.aggregate import _task_score_columns, pool_pick_weights  # noqa: E402
 from icrl_misrank.llm import analysis as A  # noqa: E402
@@ -199,7 +199,7 @@ def swap_qtrain(runs: Path, tables: Path) -> tuple[pd.DataFrame, pd.DataFrame]:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--runs", type=Path, default=REPO / "runs")
-    ap.add_argument("--out", type=Path, default=REPO / "tables" / ("logger_sweep_e2ext" if EXTENDED else "logger_sweep"))
+    ap.add_argument("--out", type=Path, default=REPO / "tables" / "logger_sweep")
     ap.add_argument("--baseline-only", action="store_true")
     a = ap.parse_args()
     a.out.mkdir(parents=True, exist_ok=True)

@@ -6,7 +6,7 @@ already computed tables.
                                                            # and analyze_logger_sweep.py
 
 Writes figures/fig_teaser.pdf: (b) the nine Dark Room DPT candidates, offline score against online loss on validation
-tasks at q = 0.5, averaged over five seeds (tables/review/dpt_pool_terminal.csv); (a) BoxingGym peregrines, ten models
+tasks at q = 0.5, averaged over five seeds (tables/cost_and_prior/dpt_pool_terminal.csv); (a) BoxingGym peregrines, ten models
 on the 60 test tasks (tables/boxing/per_model_test.csv). Circles mark the offline pick and squares the online pick of
 the seed-averaged pool in (b) and the validation picks in (a).
 
@@ -44,7 +44,7 @@ def min_font(fig, size=7.2):
 
 
 def panel_darkroom_means(ax, letter="b"):
-    d = pd.read_csv(TABLES / "review/dpt_pool_terminal.csv")
+    d = pd.read_csv(TABLES / "cost_and_prior/dpt_pool_terminal.csv")
     d = d[d.family == "darkroom"]
     for method, g in d.groupby("method"):
         ax.scatter(g.offline, g.online, s=18, color=RECIPE[method][1], alpha=0.9, linewidths=0.4, edgecolors="white",
@@ -106,7 +106,7 @@ def logger_strips():
     and the excess carries its bootstrap 95% CI (logger_sweep summary). Replaces the labelled reliability-tau
     scatter, whose labels crowded near reliability 1."""
     from plot_helpers import BLUE, EXTENDED, LOGGER_NAME, MAG
-    folder = TABLES / ("logger_sweep_e2ext" if EXTENDED else "logger_sweep")
+    folder = TABLES / "logger_sweep"
     summ = pd.read_csv(folder / "summary.csv")
     per = pd.read_csv(folder / "per_group.csv")
     summ, per = summ[summ.score == "curve"], per[per.score == "curve"]

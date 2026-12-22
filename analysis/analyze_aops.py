@@ -34,7 +34,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import analyze_instrument as I  # noqa: E402
-from e2_sources import analysis_tables, expand, group_rng  # noqa: E402
+from finetuned_pool import analysis_tables, expand, group_rng  # noqa: E402
 
 FRACS = (0.02, 0.05, 0.1, 0.2, 0.3, 0.5, 0.75, 1.0)
 REFIT_EVERY = 25

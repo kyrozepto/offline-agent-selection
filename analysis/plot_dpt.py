@@ -1,5 +1,5 @@
 """Paper figures. Inputs: the DPT study’s saved tables (runs/dpt_summary) and, for the
-per-seed scatter, the per-task outputs (directory passed as argv[1], same layout as verify_h1.py).
+per-seed scatter, the per-task outputs (directory passed as argv[1], same layout as verify_dpt.py).
 Writes figures/*.pdf. Use --mechanism-only to regenerate Figure 10
 from the committed summary tables without replacing the per-seed scatter."""
 import json

@@ -14,6 +14,8 @@ output is identical across platforms for a given numpy major version.
 from __future__ import annotations
 
 import hashlib
+import os
+import random
 
 import numpy as np
 
@@ -57,3 +59,22 @@ def stream_normals(task_seeds: np.ndarray, stream: str, shape: tuple[int, ...]) 
     for i, seed in enumerate(task_seeds):
         out[i] = stream_rng(int(seed), stream).standard_normal(shape)
     return out
+
+
+def seed_everything(seed: int, deterministic: bool = True) -> None:
+    """Seed python, numpy and torch (CPU and CUDA) for a training run."""
+    random.seed(seed)
+    np.random.seed(seed % (2**32))
+    try:
+        import torch
+
+        torch.manual_seed(seed)
+        if torch.cuda.is_available():
+            torch.cuda.manual_seed_all(seed)
+        if deterministic:
+            os.environ.setdefault("CUBLAS_WORKSPACE_CONFIG", ":4096:8")
+            torch.backends.cudnn.deterministic = True
+            torch.backends.cudnn.benchmark = False
+            torch.use_deterministic_algorithms(True, warn_only=True)
+    except ImportError:  # pragma: no cover - torch is a hard dependency
+        pass

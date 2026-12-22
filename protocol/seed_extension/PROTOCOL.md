@@ -1,4 +1,4 @@
-# Preregistration: more seeds for the fine-tuned text pools (ICML plan A1)
+# Preregistration: more seeds for the fine-tuned text pools (seed extension)
 
 Status: binding once `LOCK.json` in this folder records the SHA-256 of this file and of `scripts/e2_ext_analysis.py`
 and is committed. No stage-B or stage-C model has been trained when the lock is made. Later changes go to
@@ -108,5 +108,5 @@ Jobs run serially (two vLLM servers clashed in E2).
 
 ## 10. Queues
 
-- `queues/icml_e2_ext_stage1.yaml`: lock check, data, training, evaluation, analysis, look 1.
-- `queues/icml_e2_ext_stage2.yaml`: the same for stage C, run only if look 1 says so.
+- `gpu/run.py finetune`: lock check, data, training, evaluation, analysis, look 1.
+- `optional second stage (unused)`: the same for stage C, run only if look 1 says so.

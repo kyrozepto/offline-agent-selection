@@ -1,0 +1,59 @@
+# E1 model zoo, Lean tier (docs/14 "Three tiers": ~12 models <= 14B + OLMo stages + one 32B probe;
+# thinking on 2 models with a token cap). Inference only. `icrl llm zoo --check` verifies every id
+# (and gating) on the Hugging Face Hub before GPU time is spent; update the list to the newest open
+# families at the week-1 audit (docs/15 section 6).
+#
+# Fields: name (candidate id, used in paths), model (hub id or local path), revision, style (chat|base),
+# system (separate|merge), backend (vllm|hf), quantization (e.g. fp8), think_budget, envs (subset; default
+# all Lean envs), pool (which selection pools the candidate belongs to), size_b, org, stage.
+# Gated models (Llama, Gemma) need HF_TOKEN and an accepted licence on the account.
+
+defaults:
+  backend: vllm
+  dtype: bfloat16
+  style: chat
+  system: separate
+  max_model_len: 4096
+  gpu_memory_utilization: 0.85
+  think_budget: 0
+  pool: [zoo]
+
+models:
+  # --- Qwen3 size sweep (thinking off) ---
+  - {name: qwen3-0.6b,  model: Qwen/Qwen3-0.6B,  size_b: 0.6, org: qwen, stage: final}
+  - {name: qwen3-1.7b,  model: Qwen/Qwen3-1.7B,  size_b: 1.7, org: qwen, stage: final}
+  - {name: qwen3-4b,    model: Qwen/Qwen3-4B,    size_b: 4.0, org: qwen, stage: final}
+  - {name: qwen3-8b,    model: Qwen/Qwen3-8B,    size_b: 8.0, org: qwen, stage: final}
+  - {name: qwen3-14b,   model: Qwen/Qwen3-14B,   size_b: 14.0, org: qwen, stage: final, quantization: fp8}
+  # --- Gemma 3 (gated; the template has no system role) ---
+  - {name: gemma3-1b,   model: google/gemma-3-1b-it,  size_b: 1.0, org: google, stage: final, system: merge}
+  - {name: gemma3-4b,   model: google/gemma-3-4b-it,  size_b: 4.0, org: google, stage: final, system: merge}
+  - {name: gemma3-12b,  model: google/gemma-3-12b-it, size_b: 12.0, org: google, stage: final, system: merge, quantization: fp8}
+  # --- Llama (gated) ---
+  - {name: llama3.2-3b, model: meta-llama/Llama-3.2-3B-Instruct, size_b: 3.2, org: meta, stage: final}
+  - {name: llama3.1-8b, model: meta-llama/Llama-3.1-8B-Instruct, size_b: 8.0, org: meta, stage: final}
+  # --- Phi ---
+  - {name: phi4-mini,   model: microsoft/Phi-4-mini-instruct, size_b: 3.8, org: microsoft, stage: final}
+  - {name: phi4,        model: microsoft/phi-4, size_b: 14.0, org: microsoft, stage: final, quantization: fp8}
+  # --- OLMo 3 7B post-training stages: a real lab pipeline pool (base -> SFT -> DPO -> RLVR) ---
+  - {name: olmo3-7b-base,     model: allenai/Olmo-3-1025-7B,         size_b: 7.0, org: allenai, stage: base, style: base, pool: [zoo, olmo3_stages]}
+  - {name: olmo3-7b-sft,      model: allenai/Olmo-3-7B-Instruct-SFT, size_b: 7.0, org: allenai, stage: sft,  pool: [zoo, olmo3_stages]}
+  - {name: olmo3-7b-dpo,      model: allenai/Olmo-3-7B-Instruct-DPO, size_b: 7.0, org: allenai, stage: dpo,  pool: [zoo, olmo3_stages]}
+  - {name: olmo3-7b-instruct, model: allenai/Olmo-3-7B-Instruct,     size_b: 7.0, org: allenai, stage: rlvr, pool: [zoo, olmo3_stages]}
+  # --- thinking on 2 models, token-capped ---
+  - {name: qwen3-4b-think, model: Qwen/Qwen3-4B, size_b: 4.0, org: qwen, stage: final, think_budget: 512, pool: [zoo_thinking]}
+  - {name: qwen3-8b-think, model: Qwen/Qwen3-8B, size_b: 8.0, org: qwen, stage: final, think_budget: 512, pool: [zoo_thinking]}
+  # --- one 32B scale probe on 2 environments (FP8 checkpoint) ---
+  - {name: qwen3-32b-fp8, model: Qwen/Qwen3-32B-FP8, size_b: 32.0, org: qwen, stage: final, envs: [clinic, faultloc],
+     max_model_len: 4096, gpu_memory_utilization: 0.90, pool: [scale_probe], check_hf: false}
+
+# E5 held-out pool: never used to fit or tune the locked selection rule (protocol/llm/protocol.yaml: e5).
+heldout:
+  - {name: olmo2-7b-base,     model: allenai/OLMo-2-1124-7B,          size_b: 7.0, org: allenai, stage: base, style: base, pool: [olmo2_stages], envs: [text_bandit, clinic, faultloc, clinic_heldout]}
+  - {name: olmo2-7b-sft,      model: allenai/OLMo-2-1124-7B-SFT,      size_b: 7.0, org: allenai, stage: sft,  pool: [olmo2_stages], envs: [text_bandit, clinic, faultloc, clinic_heldout]}
+  - {name: olmo2-7b-dpo,      model: allenai/OLMo-2-1124-7B-DPO,      size_b: 7.0, org: allenai, stage: dpo,  pool: [olmo2_stages], envs: [text_bandit, clinic, faultloc, clinic_heldout]}
+  - {name: olmo2-7b-instruct, model: allenai/OLMo-2-1124-7B-Instruct, size_b: 7.0, org: allenai, stage: rlvr, pool: [olmo2_stages], envs: [text_bandit, clinic, faultloc, clinic_heldout]}
+
+# Base model of the controlled pool (E2); listed so that `zoo --check --pin` pins its revision too.
+training:
+  - {name: qwen3-1.7b-base, model: Qwen/Qwen3-1.7B-Base, size_b: 1.7, org: qwen, stage: base, style: base, pool: [training]}

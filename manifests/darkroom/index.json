@@ -1,0 +1,107 @@
+{
+  "generator_signature": {
+    "generator": {
+      "episode_len": 20,
+      "goal_distance": 2,
+      "reflect": false,
+      "size": 5,
+      "start": null
+    },
+    "generator_version": "1",
+    "kind": "darkroom",
+    "name": "darkroom",
+    "seed_namespace": "darkroom"
+  },
+  "splits": {
+    "pilot_q05": {
+      "created": "2026-10-09T01:19:08+00:00",
+      "file": "pilot_q05.jsonl",
+      "final": false,
+      "n": 200,
+      "n_rare": 10,
+      "q": 0.05,
+      "sha256": "8525db960b5ebdb762bc8e2b416f466470ce2b2f25a7c2df4729690a2d5accaa",
+      "signature_sha256": "c984cf40c99edd9c14f4935bdd69f689bd470ddc7c991fd42e2960c9f0c97abc"
+    },
+    "pilot_q50": {
+      "created": "2026-10-09T01:19:08+00:00",
+      "file": "pilot_q50.jsonl",
+      "final": false,
+      "n": 200,
+      "n_rare": 100,
+      "q": 0.5,
+      "sha256": "c1da40cc8731a939ab3223b75f2936ecc64cf1515359745b42788d986ae2e4dc",
+      "signature_sha256": "ff094c84de6b90df656b84338639fa4bdf5ffd841fe6a15f267b9b9ff508ab1b"
+    },
+    "pilot_q95": {
+      "created": "2026-10-09T01:19:08+00:00",
+      "file": "pilot_q95.jsonl",
+      "final": false,
+      "n": 200,
+      "n_rare": 190,
+      "q": 0.95,
+      "sha256": "008447fea1db195ede5f47a7487b7e4f863eb50a1d9ce7d47efb1593c365638a",
+      "signature_sha256": "ca3ceb06165e076341d192c0dc8913ea63ad6830ff2cad97e4c0d4caf5fa8f98"
+    },
+    "test_q05": {
+      "created": "2026-10-09T01:19:08+00:00",
+      "file": "test_q05.jsonl",
+      "final": true,
+      "n": 200,
+      "n_rare": 10,
+      "q": 0.05,
+      "sha256": "1ba7cc4a25fefe35313c573f0f75ddf2e6740d023f7fa4c620d07097c499d185",
+      "signature_sha256": "92f34d139f2c8b2991b2b2bc0c97838fe725b3d03fe33a4a321beb7fe8398eb5"
+    },
+    "test_q50": {
+      "created": "2026-10-09T01:19:08+00:00",
+      "file": "test_q50.jsonl",
+      "final": true,
+      "n": 200,
+      "n_rare": 100,
+      "q": 0.5,
+      "sha256": "7da4506ddab93e8336f76282068ca7df65f64b49c457189bc52ecac85a294e05",
+      "signature_sha256": "922a133ccd9d8a247ed9cf3424647cdbba1a434ddad41bcc7d5ae2f835ebe9cc"
+    },
+    "test_q95": {
+      "created": "2026-10-09T01:19:08+00:00",
+      "file": "test_q95.jsonl",
+      "final": true,
+      "n": 200,
+      "n_rare": 190,
+      "q": 0.95,
+      "sha256": "abbc64212680729b2362d0c8e53b983edaf761b075c235f63f8deec11ec42c4d",
+      "signature_sha256": "588f800cb71ad8c0961c965add95800d28179ef0e6444b3b6647e9bd85194514"
+    },
+    "train": {
+      "created": "2026-10-09T01:19:08+00:00",
+      "file": "train.jsonl",
+      "final": false,
+      "n": 10000,
+      "n_rare": 456,
+      "q": 0.05,
+      "sha256": "84a86c814bad4cc0d1762a6999de6757f9996d14c3893c7f03473729cbcf83db",
+      "signature_sha256": "14a98ff6457df553ac1d286314b64632e1a5ec0d31d299c57d1317186480ebc3"
+    },
+    "valid": {
+      "created": "2026-10-09T01:19:08+00:00",
+      "file": "valid.jsonl",
+      "final": false,
+      "n": 1000,
+      "n_rare": 500,
+      "q": 0.5,
+      "sha256": "bbc54ece12ce0c28e368cf41b85b48d6a52401dd5d95edfdb4e26e1b9183609a",
+      "signature_sha256": "812494e684798a2bba1e3aebeaebfda33d13b49a5294eddf42619402e08a242c"
+    },
+    "valid_id": {
+      "created": "2026-10-09T01:19:08+00:00",
+      "file": "valid_id.jsonl",
+      "final": false,
+      "n": 1000,
+      "n_rare": 50,
+      "q": 0.05,
+      "sha256": "8caaae3a961cc128bf6df2a556c730f13ee11a107ac7f49870d61aecc69cb110",
+      "signature_sha256": "cb23d725c336e0df2edbbbbd31973dadefa71b0cf49000f47e80f25c9fdf3ef7"
+    }
+  }
+}
