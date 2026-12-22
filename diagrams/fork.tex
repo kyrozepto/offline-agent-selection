@@ -1,0 +1,63 @@
+% Appendix figure of main.tex: the budget-matched fork (TikZ, no raster), formerly panel (b) of methods.tex.
+% Drawn at column width (3.3 in), so the type prints at 7.2 to 8 pt.
+% Numbers: terminal-loss changes from the unchanged branch, test split q = 0.5, five seeds
+% (h2_intervention_effects_vs_control.csv, method dpt_learners).
+% Build (from paper/workshop):  pdflatex -output-directory=figures figures/fork.tex
+\documentclass[tikz,border=1pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{newtxtext,newtxmath}
+\usetikzlibrary{arrows.meta,calc}
+
+\definecolor{ink}{HTML}{1A1A1A}
+\definecolor{cInk}{HTML}{52514E}
+\definecolor{cOrange}{HTML}{EB6834}
+\definecolor{cGrey}{HTML}{C9C7C2}
+
+\newcommand{\sml}{\fontsize{7.6}{8.8}\selectfont}
+\newcommand{\tny}{\fontsize{7.2}{8.3}\selectfont}
+
+\begin{document}
+\begin{tikzpicture}[x=1in, y=1in, font=\sml, line width=0.5pt, text=ink,
+  cell/.style={minimum width=0.118in, minimum height=0.105in, inner sep=0pt, line width=0.45pt, rounded corners=0.6pt},
+  own/.style={cell, fill=cGrey!70, draw=cInk!75},
+  search/.style={cell, fill=cOrange, draw=cOrange!75!black},
+  stay/.style={cell, fill=white, draw=cInk!75},
+  gone/.style={dash pattern=on 1.1pt off 0.9pt, fill opacity=0.28, line width=0.55pt}]
+\def\bx{0.95}\def\g{0.03}\def\cw{0.13}
+\node[font=\tny, text=cInk, anchor=east, inner sep=1pt] at (\bx-0.03,1.02) {Episode};
+\foreach \k in {1,2} \node[font=\tny, text=cInk] at (\bx+\k*\cw-0.5*\cw,1.02) {\k};
+\node[font=\tny\bfseries, text=cOrange!90!black] at (\bx+2.5*\cw+\g,1.02) {3};
+\foreach \k in {4,...,10} \node[font=\tny, text=cInk] at (\bx+\k*\cw-0.5*\cw+2*\g,1.02) {\k};
+\node[font=\tny, anchor=west, text=cInk] at (\bx+10*\cw+2*\g+0.04,1.02) {$\Delta$ loss};
+\foreach \name/\sty/\del/\d/\yy in {
+    Control/own/0/{0 (ref.)}/0.86,
+    {Explore, keep obs.}/search/0/{\textbf{$-$0.51}}/0.70,
+    {Explore, drop obs.}/search/1/{$\approx$0}/0.54,
+    {Mask own obs.}/own/1/{$\approx$0}/0.38,
+    Redundant/stay/0/{$+$0.01}/0.22} {
+  \node[anchor=east, inner sep=1pt] at (\bx-0.03,\yy) {\name};
+  \node[own] at (\bx+0.5*\cw,\yy) {};
+  \node[own] at (\bx+1.5*\cw,\yy) {};
+  \ifnum\del=1
+    \node[\sty, gone] at (\bx+2.5*\cw+\g,\yy) {};
+    \node[cell, draw=ink, dash pattern=on 1.1pt off 0.9pt, line width=0.55pt] at (\bx+2.5*\cw+\g,\yy) {};
+  \else
+    \node[\sty] at (\bx+2.5*\cw+\g,\yy) {};
+  \fi
+  \foreach \k in {4,...,10} \node[own] at (\bx+\k*\cw-0.5*\cw+2*\g,\yy) {};
+  \node[anchor=west, inner sep=1pt] at (\bx+10*\cw+2*\g+0.04,\yy) {\d};
+}
+\draw[cOrange!90!black, line width=0.55pt, rounded corners=1.5pt]
+  (\bx+2.5*\cw+\g-0.085,0.14) rectangle (\bx+2.5*\cw+\g+0.085,1.11);
+\begin{scope}[shift={(0.0,0.02)}]
+  \node[own] at (0.06,0) {}; \node[font=\tny, anchor=west, inner sep=1pt] at (0.14,0) {Own episode};
+  \node[search] at (0.98,0) {}; \node[font=\tny, anchor=west, inner sep=1pt] at (1.06,0) {Systematic search};
+  \node[stay] at (2.16,0) {}; \node[font=\tny, anchor=west, inner sep=1pt] at (2.24,0) {Stay at start};
+\end{scope}
+\begin{scope}[shift={(0.0,-0.14)}]
+  \node[cell, draw=ink, dash pattern=on 1.1pt off 0.9pt, line width=0.55pt] at (0.06,0) {};
+  \node[font=\tny, anchor=west, inner sep=1pt] at (0.14,0) {Executed, observations then deleted from the context};
+\end{scope}
+\end{tikzpicture}
+\end{document}

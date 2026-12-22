@@ -1,0 +1,174 @@
+% Figure 1 of main.tex: static test vs. online play, with vector robot agents (TikZ, no raster).
+% Adapted from the poster's ../../poster/icrl2027/key_idea.tex: Times to match the paper, type enlarged so it
+% reads at about 6.5 pt when the figure is set at column width.
+% Build (from paper/workshop):  pdflatex -output-directory=figures figures/key_idea.tex
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{newtxtext,newtxmath}
+\usetikzlibrary{arrows.meta,calc,shapes.symbols,shadows}
+
+\definecolor{secdark}{HTML}{1F3F73}
+\definecolor{ink}{HTML}{1A1A1A}
+\definecolor{cInk}{HTML}{52514E}
+\definecolor{cOrange}{HTML}{EB6834}
+\definecolor{cBlue}{HTML}{2A78D6}
+\definecolor{cMag}{HTML}{B0256F}
+\definecolor{eye}{HTML}{8FE6FF}
+
+\newcommand{\bodysize}{\fontsize{44}{48}\selectfont}
+\newcommand{\smallsize}{\fontsize{42}{46}\selectfont}
+\newcommand{\tinysize}{\fontsize{41}{45}\selectfont}
+
+% \robot{<position>}{<accent colour>}{<eye shift x,y>}
+\newcommand{\robot}[3]{%
+\begin{scope}[shift={#1}, line width=3pt, draw=cInk!85]
+  % left arm (drawn first so the body overlaps the shoulder)
+  \draw[line width=11pt, cInk!55, line cap=round] (-0.45,-0.35) -- (-0.68,-0.78);
+  % body with subtle shadow
+  \draw[fill=white, rounded corners=0.14in,
+        drop shadow={shadow xshift=2.5pt, shadow yshift=-2.5pt, opacity=0.12, fill=black}]
+        (-0.5,-1.0) rectangle (0.5,-0.18);
+  \fill[#2] (0,-0.5) circle (0.125);
+  \draw[cInk!45, line width=2.5pt, line cap=round] (-0.22,-0.78) -- (0.22,-0.78);
+  % neck
+  \fill[cInk!50] (-0.13,-0.2) rectangle (0.13,-0.04);
+  % antenna
+  \draw[cInk!75, line width=4pt] (0,0.84) -- (0,1.04);
+  \fill[#2] (0,1.1) circle (0.09);
+  % ears
+  \fill[#2, rounded corners=0.03in] (-0.74,0.22) rectangle (-0.6,0.58);
+  \fill[#2, rounded corners=0.03in] (0.6,0.22) rectangle (0.74,0.58);
+  % head and face screen
+  \draw[fill=white, rounded corners=0.24in,
+        drop shadow={shadow xshift=2.5pt, shadow yshift=-2.5pt, opacity=0.12, fill=black}]
+        (-0.64,-0.06) rectangle (0.64,0.86);
+  \fill[secdark, rounded corners=0.16in] (-0.5,0.07) rectangle (0.5,0.73);
+  \begin{scope}[shift={(#3)}]
+    \fill[eye] (-0.2,0.44) ellipse (0.08 and 0.105);
+    \fill[eye] (0.2,0.44) ellipse (0.08 and 0.105);
+    \draw[eye, line width=3pt, line cap=round] (-0.12,0.25) .. controls (-0.05,0.18) and (0.05,0.18) .. (0.12,0.25);
+  \end{scope}
+\end{scope}}
+
+% right arm holding a page (the supplied history)
+\newcommand{\robotpage}[1]{%
+\begin{scope}[shift={#1}]
+  \draw[line width=11pt, cInk!55, line cap=round] (0.45,-0.35) -- (0.82,-0.42);
+  \begin{scope}[shift={(1.12,-0.3)}, rotate=-8]
+    \draw[line width=3pt, draw=cInk!85, fill=white, rounded corners=2pt,
+          drop shadow={shadow xshift=2pt, shadow yshift=-2pt, opacity=0.12, fill=black}]
+          (-0.3,-0.4) rectangle (0.3,0.4);
+    \foreach \y in {0.22,0.06,-0.1,-0.26} \draw[cBlue!75, line width=3pt, line cap=round] (-0.18,\y) -- (0.18,\y);
+  \end{scope}
+\end{scope}}
+
+% right arm raising a magnifier (searching for evidence)
+\newcommand{\robotlens}[1]{%
+\begin{scope}[shift={#1}]
+  \draw[line width=11pt, cInk!55, line cap=round] (0.45,-0.35) -- (0.85,-0.1);
+  \draw[line width=10pt, cInk!85, line cap=round] (0.88,-0.06) -- (1.04,0.16);
+  \draw[line width=5pt, draw=cInk!85, fill=eye!35] (1.2,0.4) circle (0.27);
+  \draw[white, line width=4pt, line cap=round] (1.08,0.5) arc[start angle=150, end angle=105, radius=0.17];
+\end{scope}}
+
+% plain right arm
+\newcommand{\robotarm}[1]{%
+\begin{scope}[shift={#1}]
+  \draw[line width=11pt, cInk!55, line cap=round] (0.45,-0.35) -- (0.68,-0.78);
+\end{scope}}
+
+% database of logged histories
+\newcommand{\database}[1]{%
+\begin{scope}[shift={#1}, line width=3pt, draw=cBlue!80!black]
+  \draw[fill=cBlue!26,
+        drop shadow={shadow xshift=2.5pt, shadow yshift=-2.5pt, opacity=0.12, fill=black}]
+        (-0.72,0.62) -- (-0.72,-0.7) arc[start angle=180, end angle=360, x radius=0.72, y radius=0.22] -- (0.72,0.62);
+  \draw (-0.72,0.18) arc[start angle=180, end angle=360, x radius=0.72, y radius=0.22];
+  \draw (-0.72,-0.26) arc[start angle=180, end angle=360, x radius=0.72, y radius=0.22];
+  \draw[fill=cBlue!14] (0,0.62) ellipse (0.72 and 0.22);
+\end{scope}}
+
+\begin{document}
+\begin{tikzpicture}[x=1in, y=1in, font=\bodysize, line width=3pt,
+  arr/.style={-{Stealth[length=22pt,width=18pt]}, draw=cInk!90, line width=3.5pt},
+  card/.style={rounded corners=11pt, minimum height=1.62in, minimum width=3.55in, inner sep=10pt, align=center,
+    line width=3.2pt, drop shadow={shadow xshift=3pt, shadow yshift=-3pt, opacity=0.14, fill=black}},
+  lbl/.style={font=\smallsize, align=center, text=ink, inner sep=2pt},
+  pill/.style={font=\tinysize, text=cInk!95!black, fill=white, draw=cInk!35, line width=2pt,
+    rounded corners=6pt, inner xsep=7pt, inner ysep=3.5pt},
+  think/.style={rounded corners=18pt, draw=cInk!55, line width=2.5pt, fill=white,
+    font=\smallsize\itshape, align=center, inner xsep=14pt, inner ysep=8pt, text=secdark,
+    drop shadow={shadow xshift=2pt, shadow yshift=-2pt, opacity=0.10, fill=black}},
+  tag/.style={font=\smallsize, align=center, inner xsep=11pt, inner ysep=8pt, rounded corners=8pt, line width=3.2pt,
+    fill=white, drop shadow={shadow xshift=2.5pt, shadow yshift=-2.5pt, opacity=0.12, fill=black}}]
+
+% ---------------------------------------------------------------- bands
+\fill[cBlue!7, draw=cBlue!25, line width=2pt, rounded corners=16pt] (-1.15,-2.15) rectangle (17.85,2.15);
+\fill[cBlue, rounded corners=16pt] (-1.15,-2.15) rectangle (-0.22,2.15);
+\fill[cBlue] (-0.5,-2.15) rectangle (-0.22,2.15);
+\node[rotate=90, text=white, font=\bodysize\bfseries] at (-0.68,0) {Offline};
+
+\begin{scope}[yshift=-0.7in]
+\fill[cOrange!8, draw=cOrange!28, line width=2pt, rounded corners=16pt] (-1.15,-6.25) rectangle (17.85,-2.1);
+\fill[cOrange, rounded corners=16pt] (-1.15,-6.25) rectangle (-0.22,-2.1);
+\fill[cOrange] (-0.5,-6.25) rectangle (-0.22,-2.1);
+\node[rotate=90, text=white, font=\bodysize\bfseries] at (-0.68,-4.18) {Online};
+\end{scope}
+
+% ---------------------------------------------------------------- static test row
+\database{(1.75,0.3)}
+\node[lbl, anchor=north] at (1.75,-0.72) {Someone else\\logged $h$};
+\draw[arr, draw=cBlue!80!black] (2.72,0) -- node[above=8pt, pill, draw=cBlue!45, text=secdark] {Fixed logger $\beta$} (5.95,0);
+\robot{(7.0,0)}{cBlue}{0.06,-0.05}
+\robotpage{(7.0,0)}
+\node[lbl, anchor=north] at (7.0,-1.12) {Agent decides};
+\node[think] (b1) at (9.78,1.18) {I only read\\this history};
+\fill[white, draw=cInk!55, line width=2.5pt] (7.8,0.8) circle (0.065) (7.97,0.98) circle (0.09);
+\draw[arr, draw=cBlue!80!black] (8.55,-0.25) -- (11.5,-0.25);
+\node[card, draw=cBlue, fill=white] (u) at (13.35,-0.15)
+  {\textbf{Offline score $U$}\\[3pt]{\smallsize\color{cBlue!85!black}(Use only, $\pi^d$)}};
+
+% ---------------------------------------------------------------- online row
+\begin{scope}[yshift=-0.7in]
+\robot{(1.75,-4.35)}{cOrange}{0.08,0.04}
+\robotlens{(1.75,-4.35)}
+\node[lbl, anchor=north] at (1.75,-5.47) {Agent collects $h$};
+\node[think] at (4.85,-2.92) {What should\\I try next?};
+\fill[white, draw=cInk!55, line width=2.5pt] (2.62,-3.38) circle (0.065) (2.86,-3.2) circle (0.09);
+\draw[arr, draw=cOrange!85!black] (3.45,-4.25) -- (5.95,-4.25);
+% Feedback loop with clean pill label so the dashed line never crosses text
+\draw[arr, draw=cInk!85, dash pattern=on 15pt off 9pt, line width=3pt]
+  (6.05,-4.88) to[out=-158, in=-22]
+  node[pos=0.5, fill=cOrange!8, inner xsep=8pt, inner ysep=2pt, rounded corners=4pt, font=\tinysize, text=cInk!95!black] {Own actions}
+  (2.75,-4.88);
+\robot{(7.0,-4.35)}{cOrange}{0,0}
+\robotarm{(7.0,-4.35)}
+\node[lbl, anchor=north] at (7.0,-5.47) {Agent decides};
+\draw[arr, draw=cOrange!85!black] (8.0,-4.35) -- node[above=8pt, pill, draw=cOrange!50, text=cOrange!85!black] {Own history $h$} (11.5,-4.35);
+\node[card, draw=cOrange, fill=cOrange!12] (l) at (13.35,-4.35)
+  {\textbf{Online loss}\\[3pt]$L = U + \textcolor{cOrange!90!black}{\mathbf{D}}$};
+\end{scope}
+
+% ---------------------------------------------------------------- reliable but invalid link
+\node[font=\smallsize, text=ink, align=left, anchor=west, fill=white, rounded corners=10pt, inner sep=8pt,
+  draw=cInk!45, line width=2.5pt,
+  drop shadow={shadow xshift=2.5pt, shadow yshift=-2.5pt, opacity=0.12, fill=black}] (relbox) at (15.4,-2.6)
+  {\textcolor{cBlue}{\textbf{Repeatable}},\\yet can reverse\\online rank};
+\draw[cInk!85, line width=3.2pt, -{Stealth[length=20pt,width=16pt]}] (relbox.north) |- (u.east);
+\draw[cInk!85, line width=3.2pt, -{Stealth[length=20pt,width=16pt]}] (relbox.south) |- (l.east);
+\begin{scope}[yshift=-0.7in]
+
+% ---------------------------------------------------------------- failure tags
+\node[tag, draw=cOrange, fill=cOrange!6, text=cOrange!90!black] (f1) at (1.85,-7.35)
+  {\textbf{Never looks}\\{\tinysize\color{ink}DPT, greedy SFT}};
+\node[tag, draw=cMag, fill=cMag!6, text=cMag] (f2) at (7.0,-7.35)
+  {\textbf{Misreads own $h$}\\{\tinysize\color{ink}Answer-only SFT}};
+\draw[cOrange, line width=3.5pt, -{Stealth[length=18pt,width=14pt]}] (f1.north) -- (1.85,-6.05);
+\draw[cMag, line width=3.5pt, -{Stealth[length=18pt,width=14pt]}] (f2.north) -- (7.0,-6.05);
+\node[tag, draw=cInk!40, fill=cInk!5, text=ink, align=left, anchor=west] (diag) at (10.35,-7.35)
+  {\textbf{Told apart by}\\[1pt]{\tinysize\textcolor{cOrange!90!black}{$\blacksquare$} Replacement tests \quad \textcolor{cMag}{$\blacksquare$} Exact-Bayes swaps}};
+\draw[cInk!55, line width=2.5pt, dash pattern=on 10pt off 7pt] (f2.east) -- (diag.west);
+\end{scope}
+\end{tikzpicture}
+\end{document}

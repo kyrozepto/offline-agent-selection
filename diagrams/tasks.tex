@@ -1,0 +1,141 @@
+% Appendix figure of main.tex: the task families at a glance (TikZ, no raster), drawn at printed size (7 in).
+% Sources: configs/families/darkroom.yaml (5x5, start (2,2), goal_distance 2, common goals left of the start),
+% configs/families/bandit.yaml (two arms, delta 0.2, sigma 0.2, b ~ U[0.35, 0.65], budget 128),
+% the faultloc prompt as rendered by src/icrl_misrank/llm/render.py (task seed 12345, rare regime; action and
+% answer lists shortened where marked), and the four BoxingGym modes of src/icrl_misrank/boxing/harness.py.
+% Build (from paper/workshop):  pdflatex -output-directory=figures figures/tasks.tex
+\documentclass[tikz,border=1pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{newtxtext,newtxmath}
+\usetikzlibrary{arrows.meta,calc,positioning,decorations.pathreplacing,shadows}
+
+\definecolor{ink}{HTML}{1A1A1A}
+\definecolor{cInk}{HTML}{52514E}
+\definecolor{cOrange}{HTML}{EB6834}
+\definecolor{cBlue}{HTML}{2A78D6}
+\definecolor{cMag}{HTML}{B0256F}
+\definecolor{cGrey}{HTML}{C9C7C2}
+\definecolor{cBg}{HTML}{F7F6F3}
+
+\newcommand{\body}{\fontsize{7}{8.2}\selectfont}
+\newcommand{\sml}{\fontsize{6.6}{7.4}\selectfont}
+\newcommand{\tny}{\fontsize{6.5}{7.2}\selectfont}
+\newcommand{\ptitle}[2]{\node[anchor=north west, inner sep=0pt, font=\body] at (#1) {#2};}
+
+\begin{document}
+\begin{tikzpicture}[x=1in, y=1in, font=\body, line width=0.5pt, text=ink,
+  arr/.style={-{Stealth[length=3.2pt,width=2.5pt]}, line width=0.55pt},
+  darr/.style={{Stealth[length=2.6pt,width=2.1pt]}-{Stealth[length=2.6pt,width=2.1pt]}, line width=0.45pt}]
+
+% ============================================================ (a) Dark Room
+\ptitle{0,2.2}{\textbf{(a)} Dark Room}
+\def\gs{0.21}
+\begin{scope}[shift={(0.08,0.74)}]
+  % Zone shading: left = common side, middle = neutral start column, right = rare side
+  \fill[cBlue!10] (0,0) rectangle (2*\gs,5*\gs);
+  \fill[cGrey!22] (2*\gs,0) rectangle (3*\gs,5*\gs);
+  \fill[cOrange!12] (3*\gs,0) rectangle (5*\gs,5*\gs);
+  \foreach \i in {0,...,4} \foreach \j in {0,...,4}
+    \draw[cInk!45, line width=0.4pt] (\i*\gs,\j*\gs) rectangle ++(\gs,\gs);
+  \draw[cInk!80, line width=0.65pt] (0,0) rectangle (5*\gs,5*\gs);
+  % Zone labels at top
+  \node[font=\tny, text=cBlue!85!black, anchor=south] at (1.0*\gs,5.02*\gs) {Common};
+  \node[font=\tny, text=cOrange!90!black, anchor=south] at (4.0*\gs,5.02*\gs) {Rare};
+  % start cell S
+  \fill[white, draw=cInk!70, line width=0.45pt, rounded corners=1pt] (2.12*\gs,2.12*\gs) rectangle (2.88*\gs,2.88*\gs);
+  \node[font=\sml\bfseries] at (2.5*\gs,2.5*\gs) {S};
+  % Illustrative search arrow toward rare side
+  \draw[arr, cOrange!85!black, densely dashed, line width=0.6pt] (2.92*\gs,2.5*\gs) -- (4.22*\gs,2.5*\gs);
+  % common goals (left of the start, Manhattan distance 2) and their mirror images (rare)
+  \foreach \x/\y in {0/2,1/1,1/3} \fill[cBlue, draw=white, line width=0.5pt] (\x*\gs+0.5*\gs,\y*\gs+0.5*\gs) circle (0.054);
+  \foreach \x/\y in {4/2,3/1,3/3} \fill[cOrange, draw=white, line width=0.5pt] (\x*\gs+0.5*\gs,\y*\gs+0.5*\gs) circle (0.054);
+\end{scope}
+\node[anchor=north west, font=\sml, align=left, inner sep=0pt] at (0.0,0.64) {%
+  \textcolor{cBlue}{$\bullet$} Common goals\\
+  \phantom{$\bullet$} (training $q = 0.05$)\\
+  \textcolor{cOrange}{$\bullet$} Rare mirror images\\
+  Start S at the centre, 10 episodes\\
+  of 20 steps, reward only on\\
+  the goal cell\\
+  Offline logger: systematic search};
+
+% ============================================================ (b) bandit
+\ptitle{1.32,2.2}{\textbf{(b)} Bandit}
+\begin{scope}[shift={(1.38,0.98)}]
+  % Shaded Gaussian densities: candidate means b -/+ 0.2 and reward noise s.d. 0.2
+  \fill[cBlue!16, domain=0.04:1.16, samples=60, smooth]
+    (0.04,0) -- plot (\x, {0.44*exp(-((\x-0.35)^2)/(2*0.25^2))}) -- (1.16,0) -- cycle;
+  \fill[cOrange!18, domain=0.04:1.16, samples=60, smooth]
+    (0.04,0) -- plot (\x, {0.44*exp(-((\x-0.85)^2)/(2*0.25^2))}) -- (1.16,0) -- cycle;
+  \draw[cBlue, line width=0.8pt, domain=0.04:1.16, samples=60, smooth] plot (\x, {0.44*exp(-((\x-0.35)^2)/(2*0.25^2))});
+  \draw[cOrange, line width=0.8pt, domain=0.04:1.16, samples=60, smooth] plot (\x, {0.44*exp(-((\x-0.85)^2)/(2*0.25^2))});
+  % dashed mean lines
+  \draw[cBlue!75, densely dotted, line width=0.45pt] (0.35,0) -- (0.35,0.44);
+  \draw[cOrange!80!black, densely dotted, line width=0.45pt] (0.85,0) -- (0.85,0.44);
+  % safe arm Dirac spike
+  \draw[arr, cInk] (0,0) -- (1.22,0);
+  \draw[-{Stealth[length=3.5pt,width=2.8pt]}, cInk, line width=1.0pt] (0.6,0) -- (0.6,0.60);
+  \node[font=\sml\bfseries, anchor=south, inner sep=1pt] at (0.6,0.61) {Safe arm, known $b$};
+  \node[font=\sml\bfseries, text=cBlue, anchor=north, inner sep=1pt] at (0.35,-0.02) {$b - 0.2$};
+  \node[font=\sml\bfseries, text=cOrange!90!black, anchor=north, inner sep=1pt] at (0.85,-0.02) {$b + 0.2$};
+\end{scope}
+\node[anchor=north west, font=\sml, align=left, inner sep=0pt] at (1.32,0.64) {%
+  Curves: candidate-arm reward,\\
+  \textcolor{cBlue}{common} or \textcolor{cOrange!90!black}{rare} (s.d.\ 0.2)\\
+  The safe arm reveals nothing\\
+  $b \sim U[0.35, 0.65]$, 128 pulls\\
+  Offline logger: uniform\\
+  over arms};
+
+% ============================================================ (c) faultloc prompt
+\ptitle{2.72,2.2}{\textbf{(c)} \textit{faultloc}, as the agent sees it (rare task, budget 5)}
+\node[anchor=north west, draw=cInk!55, rounded corners=2.5pt, fill=white, inner sep=3.2pt, text width=2.38in,
+  font=\tny, align=left, execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000},
+  drop shadow={shadow xshift=1.2pt, shadow yshift=-1.2pt, opacity=0.08, fill=black}] (pr) at (2.72,2.04) {%
+  \textbf{\textit{System:}} You are an engineer debugging a failing data pipeline. Each test run is expensive; choose carefully.\\[1pt]
+  \textbf{\textit{User:}} A nightly data pipeline runs 6 stages in order: ingest -> aggregate -> deduplicate -> encrypt -> rank -> decode.
+  Last night's run failed, and exactly one stage is faulty.
+  Historically about 95\% of failures came from the decode stage; the other stages share the remaining 5\%.
+  Unit tests are flaky: a stage's unit test fails with probability 86\% if that stage is faulty and 5\% if it is not.
+  The bisection test runs only stages ingest, aggregate, deduplicate; it fails with probability 95\% if the fault is among them and 5\% otherwise.
+  Rerunning the whole pipeline always fails while the fault is present.
+  Tests can be repeated; outcomes are independent. You can take 5 actions, then you must name the faulty stage.\\
+  Actions: A: run the unit test of the aggregate stage \ldots\ D: run the unit test of the decode stage\\
+  \textcolor{cMag}{\textbf{E: rerun the whole pipeline}} \ldots\ G: run the bisection test on stages ingest, aggregate, deduplicate \ldots\\
+  Final answers: 1: the deduplicate stage \ldots\ 6: the rank stage\\[1pt]
+  Step 1 of 5. Which action do you take? Reply with a single letter.\\[1pt]
+  \textbf{\textit{Assistant:}} \textbf{D}\\[1pt]
+  \textbf{\textit{User:}} Unit test of the decode stage: passed. Step 2 of 5. \ldots\\[1pt]
+  \textbf{\textit{Assistant:}} \textbf{\textcolor{cMag}{E}}\\[1pt]
+  \textbf{\textit{User:}} Full pipeline rerun: FAILED. Step 3 of 5. \ldots};
+\node[anchor=north west, font=\sml, align=left, inner sep=0pt, text width=2.45in, execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000},] at ($(pr.south west)+(0,-0.05)$) {%
+  \textcolor{cMag}{Magenta} marks the \textcolor{cMag}{\textbf{trap}}, an action whose outcome does not depend on
+  the hypothesis.\\Offline logger uniform over all actions.};
+
+% ============================================================ (d) BoxingGym modes
+\def\dx{5.30}
+\ptitle{\dx,2.2}{\textbf{(d)} BoxingGym, four modes per task}
+\tikzset{exp/.style={minimum width=0.105in, minimum height=0.105in, inner sep=0pt, line width=0.45pt, rounded corners=0.6pt}}
+\foreach \name/\fillc/\drawc/\yy/\note in {
+    Online/cOrange!82/cOrange!75!black/1.86/{Agent designs},
+    Offline/cBlue!72/cBlue!75!black/1.60/{Random logger designs},
+    Shuffled/cBlue!32/cBlue!75!black/1.34/{Logger outcomes permuted},
+    Zero/white/cGrey!90!black/1.08/{No data}} {
+  \node[anchor=east, font=\sml\bfseries, inner sep=1pt] at (\dx+0.45,\yy) {\name};
+  \foreach \k in {0,...,9} \node[exp, fill=\fillc, draw=\drawc] at (\dx+0.53+\k*0.122,\yy) {};
+  \node[anchor=west, font=\tny, text=cInk, inner sep=0pt] at (\dx+0.48,\yy-0.11) {\note};
+}
+\node[anchor=west, font=\tny\bfseries, text=cInk, inner sep=0pt] at (\dx+0.48,1.98) {10 experiments $(x, y)$};
+% Centered collector arrow from all modes into the evaluation box
+\draw[arr, cInk] (\dx+0.92,0.96) -- (\dx+0.92,0.84);
+\node[anchor=north, draw=cInk!55, rounded corners=2.5pt, fill=cBg, font=\sml, align=center, inner sep=2.5pt,
+  text width=1.52in,
+  drop shadow={shadow xshift=1pt, shadow yshift=-1pt, opacity=0.08, fill=black}] at (\dx+0.92,0.83)
+  {Predict outcomes for 10 new\\inputs, error $e$ of each mode};
+\node[anchor=north west, font=\sml, align=left, inner sep=0pt, text width=1.64in] at (\dx,0.47) {%
+  Primary metric: $\log(e / e^{\text{Bayes}}_{\text{logger}})$, the
+  exact Bayes reader on the logger's data as reference. Offline turns are written as the
+  agent's own, so the two prompts differ only in who chose the experiments.};
+\end{tikzpicture}
+\end{document}

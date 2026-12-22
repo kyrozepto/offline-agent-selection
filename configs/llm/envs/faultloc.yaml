@@ -1,0 +1,29 @@
+# Fault localisation: 6 pipeline stages, one usual suspect (common) and 5 rare culprits; flaky unit tests,
+# one bisection test, and "rerun the whole pipeline" = trap (always fails).
+family:
+  kind: faultloc
+  name: faultloc
+  seed_namespace: faultloc
+  generator:
+    budget: 5
+    n_stages: 6
+    sens_low: 0.85
+    sens_high: 0.95
+    fpr_low: 0.03
+    fpr_high: 0.08
+    bisect_acc: 0.95
+    confident: 0.80
+    stated_prior: 0.05
+    state_prior: true
+  splits:
+    train:     {q: 0.05, n: 4000}
+    valid_id:  {q: 0.05, n: 150}
+    valid:     {q: 0.50, n: 150}
+    pilot_q05: {q: 0.05, n: 40}
+    pilot_q50: {q: 0.50, n: 60}
+    pilot_q95: {q: 0.95, n: 40}
+    test_q05:  {q: 0.05, n: 100, final: true}
+    test_q50:  {q: 0.50, n: 150, final: true}
+    test_q95:  {q: 0.95, n: 100, final: true}
+  protocols:
+    forks: {fork_step: 1, block_len: 2}

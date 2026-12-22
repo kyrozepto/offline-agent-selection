@@ -1,0 +1,7 @@
+logger,family,pick,online_pick,excess,lo,hi,p_one_sided,discordance,regret,p_holm,label
+xp_phi4,cross-play,phi4|plan,qwen3-32b-fp8|notes = qwen3-32b-fp8|plan,0.0125,-0.0375,0.05625,0.34596540345965404,0.1375,0.050000000000000044,0.6763323667633236,inconclusive (not eligible)
+xp_gemma3-12b,cross-play,qwen3-14b|notes,qwen3-32b-fp8|notes = qwen3-32b-fp8|plan,0.05,0.025,0.08125,0.00019998000199980003,0.1,0.08750000000000002,0.0007999200079992001,inconclusive (not eligible)
+xp_qwen3-14b,cross-play,phi4|plan,qwen3-32b-fp8|notes = qwen3-32b-fp8|plan,0.0125,-0.0375,0.0625,0.3381661833816618,0.1375,0.050000000000000044,0.6763323667633236,inconclusive (not eligible)
+xp_qwen3-32b-fp8,cross-play,qwen3-32b-fp8|notes,qwen3-32b-fp8|notes = qwen3-32b-fp8|plan,0.0375,0.00625,0.06875,0.012198780121987801,0.1,0.07500000000000007,0.0365963403659634,inconclusive (not eligible)
+expert,control,phi4|plan,qwen3-32b-fp8|notes = qwen3-32b-fp8|plan,0.0125,-0.0375,0.0625,0.34796520347965204,0.1375,0.050000000000000044,0.34796520347965204,inconclusive (not eligible)
+expert_noisy,control,qwen3-14b|plan,qwen3-32b-fp8|notes = qwen3-32b-fp8|plan,0.05,0.025,0.08125,0.00019998000199980003,0.1,0.08750000000000002,0.00039996000399960006,inconclusive (not eligible)

@@ -1,0 +1,115 @@
+# Machine-readable preregistration v2: the LLM-agent study, Lean tier (docs/15_lean_plan.md).
+# Human-readable twin: protocol/llm/PROTOCOL.md. The v1 (DPT organism) protocol in protocol/protocol.yaml is
+# locked and untouched; this file has its own life cycle:
+#
+#   status: draft -> (pilot: queues/llm_pilot.yaml) -> finalise values, set status: final + date_finalized
+#   -> `icrl llm lock --env <env>` freezes the hash of this file with each environment's final test manifests.
+#   Any later edit blocks final evaluation unless --allow-protocol-change is passed and the change is written
+#   up in protocol/llm/DEVIATIONS.md.
+#
+# Everything marked TBD is fixed after the pilot and before the lock (gate A, docs/15 section 7).
+
+version: 2
+status: final
+date_created: 2026-10-13
+date_finalized: 2026-10-14
+
+design:
+  envs: [text_bandit, clinic, faultloc]       # primary environments (Lean: 3)
+  heldout_envs: [clinic_heldout]              # E5 only
+  q_train: 0.05
+  validation_split: valid                     # q = 0.50; every selector uses exactly these tasks
+  primary_split: test_q50
+  control_split: test_q05
+  stress_split: test_q95
+  policy_sampling: "temperature 1 over the option labels, coupled uniforms per task (rollout.py)"
+
+pools:
+  # Selection pools. A pool is ranked separately within each (environment, replication group).
+  e2:                                         # PRIMARY (C3): the controlled Qwen3-1.7B pool
+    tag: e2
+    group_by: seed                            # seed = unit of replication (3 seeds)
+    recipes: [sft_infogain, sft_greedy, sft_answer_only, grpo_outcome]
+    checkpoints: [0.25, 0.5, 1.0]
+    order: [sft_infogain, sft_greedy, sft_answer_only, grpo_outcome]   # tie-break: earlier recipe, then checkpoint
+  zoo:                                        # C2: inference-only zoo (one group; task bootstrap intervals)
+    tag: zoo
+    group_by: none
+  olmo3_stages:                               # C2: a real lab's post-training stages (base -> SFT -> DPO -> RLVR)
+    tag: olmo3_stages
+    group_by: none
+  olmo2_stages:                               # E5 held-out pool only
+    tag: olmo2_stages
+    group_by: none
+
+selectors:
+  # Every selector is "lower is better"; scores are computed on the validation tasks (valid.csv.gz).
+  # Each entry: list of [column, coefficient]; restrict: a boolean column limiting the tasks used.
+  S1_offline_curve:  {terms: [[offline_curve, 1.0]]}            # PRIMARY offline selector (organism's Protocol B curve)
+  S1_offline_full:   {terms: [[offline_full, 1.0]]}
+  S2_demo_nll:       {terms: [[demo_nll, 1.0]]}
+  S3_fullinfo:       {terms: [[fullinfo_loss, 1.0]]}
+  S4_online_pilot:   {terms: [[online_terminal_loss, 1.0]], restrict: s4_member}
+  S5_own_action:     {terms: [[own_action_drop, 1.0]]}
+  S5_explore_after_trap: {terms: [[explore_after_trap, 1.0]]}
+  S5_belief_entropy: {terms: [[entropy_0, -1.0]]}               # flatter empty-context belief = less sharpened
+  oracle_online:     {terms: [[online_terminal_loss, 1.0]]}     # full online selection on the same tasks
+
+primary:
+  h1:
+    pool: e2
+    offline: S1_offline_curve
+    online: oracle_online
+    estimand: expected_pick                   # pick frequencies over validation resamples weight test losses
+    bootstrap: {replicates: 2000, rng_seed: 20261013, stratify: regime}
+    metric: terminal_loss
+    holm_over: envs                           # one test per environment that passes the use floor below
+    sensitivity_offline: [S1_offline_full]    # same estimand with S1 at full length only; reported, no Holm
+    eligibility:                              # fixed before the lock; decided on the e2 pool's VALIDATION data
+      metric: use_score                       # (L0 - L) / (L0 - L_bayes) on S1's full-length supplied histories
+      min: 0.25                               # mean over e2 seeds of the best candidate's use score
+      # below the floor no candidate uses evidence, so offline and online scores cannot disagree about
+      # collection; that env's H1 effect is reported as exploratory and leaves the Holm family
+  h2:                                         # forks on the offline-selected checkpoint of each e2 seed
+    metric: terminal_loss
+    contrast: explore_retain_vs_control
+    information_contrast: "(explore_retain - explore_drop) - (control - control_mask)"
+    holm_over: envs
+
+thresholds:
+  selection_failure: 0.10                     # meaningful excess online terminal loss (kept after the pilot)
+  gate_a_min_effect: 0.0                      # gate A: >=1 env whose zoo/e2 rank flip has a CI excluding 0
+
+statistics:
+  ci_level: 0.95
+  alpha: 0.05
+  n_seeds: 3
+  bootstrap_replicates: 10000
+  sequential: {enabled: false}                # no optional stopping in the confirmatory analysis
+
+secondary:
+  c2_zoo: {pools: [zoo, olmo3_stages], report: [kendall_tau, selection_regret, effect_vs_size]}
+  c4_decomposition: {on: [e2_offline_picks, zoo_fork_models], zoo_fork_models: [qwen3-1.7b, qwen3-8b, llama3.1-8b, olmo3-7b-instruct]}
+  h5_probe: {selector: S5_own_action, test: "Spearman rho with online test loss within each e2 seed; t interval over seeds > 0"}
+
+e5:
+  # Prospective probe test (C5). The rule's FORM is fixed here; its coefficients are fitted on the e2 + zoo
+  # validation data only (`icrl llm fit-rule`), then hashed into protocol/llm/E5_LOCK.json (`icrl llm lock-rule`)
+  # BEFORE any held-out candidate is evaluated. The held-out test then ranks olmo2_stages on all envs and every
+  # candidate on clinic_heldout.
+  # own_action_drop left out (pilot, PROTOCOL.md section 9): it equals explore_after_trap + p_explore_0 - 1, and
+  # its zoo rank correlation with online loss was 0.03-0.14 in every environment. It remains H5's probe.
+  features: [offline_curve, explore_after_trap, entropy_0]
+  target: online_terminal_loss
+  model: ridge
+  ridge_lambda: 1.0
+  standardise_within: env
+  cost_budget: 0.10                           # the rule's validation decisions <= 10 % of the oracle's (cost.json)
+  compare_to: [S1_offline_curve, S2_demo_nll, S3_fullinfo, S4_online_pilot]
+  metric: selection_regret                    # expected test loss of the pick - best candidate's test loss
+
+exclusions:
+  - "A training run with a non-finite loss is restarted once with the same seed; a second failure is reported, not replaced."
+  - "No candidate, seed, task or checkpoint is dropped after seeing test results."
+  - "Pilot splits are never pooled with final test splits."
+  - "A zoo model that fails to load, or whose median label mass is < 0.5 in the format check (`icrl llm check-backend`: HF backend, 32 validation prompts per environment), is reported and excluded from the zoo pool before any test evaluation."

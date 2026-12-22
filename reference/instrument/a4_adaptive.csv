@@ -1,0 +1,1231 @@
+label,pool,env,method,budget,frac_online,cost,regret
+e2/clinic/s0,e2,clinic,offline only (S1),0.0,0.0,0.6001409580285318,0.0
+e2/clinic/s0,e2,clinic,uniform online,0.02,0.02,0.02,0.02949347629541292
+e2/clinic/s0,e2,clinic,successive halving,0.02,0.02,0.02,0.029241265628571017
+e2/clinic/s0,e2,clinic,LUCB,0.02,0.02,0.02,0.09018543040787975
+e2/clinic/s0,e2,clinic,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.01674093055743385
+e2/clinic/s0,e2,clinic,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.018568314663875707
+e2/clinic/s0,e2,clinic,uniform online,0.05,0.05,0.05,0.017695315635899503
+e2/clinic/s0,e2,clinic,successive halving,0.05,0.05,0.05,0.02524554496537311
+e2/clinic/s0,e2,clinic,LUCB,0.05,0.05,0.05,0.01909213422535712
+e2/clinic/s0,e2,clinic,S1 screen (top quarter) + uniform,0.05,0.05,0.6501409580285319,0.0063292429528275795
+e2/clinic/s0,e2,clinic,S1 screen (top half) + halving,0.05,0.05,0.6501409580285319,0.011976910121611561
+e2/clinic/s0,e2,clinic,uniform online,0.1,0.1,0.1,0.013138796528607444
+e2/clinic/s0,e2,clinic,successive halving,0.1,0.1,0.1,0.010841950951155463
+e2/clinic/s0,e2,clinic,LUCB,0.1,0.1,0.1,0.016587384425461538
+e2/clinic/s0,e2,clinic,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,0.005674493681845416
+e2/clinic/s0,e2,clinic,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,0.006503883047814157
+e2/clinic/s0,e2,clinic,uniform online,0.2,0.2,0.2,0.011611048229649062
+e2/clinic/s0,e2,clinic,successive halving,0.2,0.2,0.2,0.005167356545831697
+e2/clinic/s0,e2,clinic,LUCB,0.2,0.2,0.2,0.008468130860760661
+e2/clinic/s0,e2,clinic,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,0.0002182497569940406
+e2/clinic/s0,e2,clinic,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,0.0010912487849702585
+e2/clinic/s0,e2,clinic,uniform online,0.3,0.3,0.3,0.005412634262843885
+e2/clinic/s0,e2,clinic,successive halving,0.3,0.3,0.3,0.000436499513988102
+e2/clinic/s0,e2,clinic,LUCB,0.3,0.3,0.3,0.002924566888415983
+e2/clinic/s0,e2,clinic,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,-1.3877787807814457e-17
+e2/clinic/s0,e2,clinic,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,0.000436499513988102
+e2/clinic/s0,e2,clinic,uniform online,0.5,0.5,0.5,0.0031428166454100515
+e2/clinic/s0,e2,clinic,successive halving,0.5,0.5,0.5,-1.3877787807814457e-17
+e2/clinic/s0,e2,clinic,LUCB,0.5,0.5,0.5,-1.3877787807814457e-17
+e2/clinic/s0,e2,clinic,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,-1.3877787807814457e-17
+e2/clinic/s0,e2,clinic,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,-1.3877787807814457e-17
+e2/clinic/s0,e2,clinic,uniform online,0.75,0.75,0.75,0.0015277482989583674
+e2/clinic/s0,e2,clinic,successive halving,0.75,0.75,0.75,-1.3877787807814457e-17
+e2/clinic/s0,e2,clinic,LUCB,0.75,0.75,0.75,-1.3877787807814457e-17
+e2/clinic/s0,e2,clinic,S1 screen (top quarter) + uniform,0.75,0.75,1.3501409580285317,-1.3877787807814457e-17
+e2/clinic/s0,e2,clinic,S1 screen (top half) + halving,0.75,0.75,1.3501409580285317,-1.3877787807814457e-17
+e2/clinic/s0,e2,clinic,uniform online,1.0,1.0,1.0,-1.3877787807814457e-17
+e2/clinic/s0,e2,clinic,successive halving,1.0,1.0,1.0,-1.3877787807814457e-17
+e2/clinic/s0,e2,clinic,LUCB,1.0,1.0,1.0,-1.3877787807814457e-17
+e2/clinic/s0,e2,clinic,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,-1.3877787807814457e-17
+e2/clinic/s0,e2,clinic,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,-1.3877787807814457e-17
+e2/clinic/s1,e2,clinic,offline only (S1),0.0,0.0,0.6001409580285318,0.18434808649198675
+e2/clinic/s1,e2,clinic,uniform online,0.02,0.02,0.02,0.055274187701299354
+e2/clinic/s1,e2,clinic,successive halving,0.02,0.02,0.02,0.023468470222024945
+e2/clinic/s1,e2,clinic,LUCB,0.02,0.02,0.02,0.04496806651441669
+e2/clinic/s1,e2,clinic,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.006749493604365275
+e2/clinic/s1,e2,clinic,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.005437919258508242
+e2/clinic/s1,e2,clinic,uniform online,0.05,0.05,0.05,0.0032149132507262312
+e2/clinic/s1,e2,clinic,successive halving,0.05,0.05,0.05,0.016795854428867107
+e2/clinic/s1,e2,clinic,LUCB,0.05,0.05,0.05,0.0055611459059710655
+e2/clinic/s1,e2,clinic,S1 screen (top quarter) + uniform,0.05,0.05,0.6501409580285319,0.0013714323858063787
+e2/clinic/s1,e2,clinic,S1 screen (top half) + halving,0.05,0.05,0.6501409580285319,0.0030879287705589675
+e2/clinic/s1,e2,clinic,uniform online,0.1,0.1,0.1,0.0032149132507262312
+e2/clinic/s1,e2,clinic,successive halving,0.1,0.1,0.1,0.004500112895017075
+e2/clinic/s1,e2,clinic,LUCB,0.1,0.1,0.1,0.0013206385937394871
+e2/clinic/s1,e2,clinic,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,0.0013968292818398176
+e2/clinic/s1,e2,clinic,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,0.0014222261778732703
+e2/clinic/s1,e2,clinic,uniform online,0.2,0.2,0.2,0.0013714323858063787
+e2/clinic/s1,e2,clinic,successive halving,0.2,0.2,0.2,0.001041272737371507
+e2/clinic/s1,e2,clinic,LUCB,0.2,0.2,0.2,0.0013206385937394594
+e2/clinic/s1,e2,clinic,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,0.001244447905639115
+e2/clinic/s1,e2,clinic,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,0.001041272737371493
+e2/clinic/s1,e2,clinic,uniform online,0.3,0.3,0.3,0.0009904789453046015
+e2/clinic/s1,e2,clinic,successive halving,0.3,0.3,0.3,0.0004571441286021216
+e2/clinic/s1,e2,clinic,LUCB,0.3,0.3,0.3,0.0008634944651373516
+e2/clinic/s1,e2,clinic,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,0.0
+e2/clinic/s1,e2,clinic,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,0.0
+e2/clinic/s1,e2,clinic,uniform online,0.5,0.5,0.5,0.0009904789453046015
+e2/clinic/s1,e2,clinic,successive halving,0.5,0.5,0.5,0.0
+e2/clinic/s1,e2,clinic,LUCB,0.5,0.5,0.5,0.0
+e2/clinic/s1,e2,clinic,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,0.0
+e2/clinic/s1,e2,clinic,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,0.0
+e2/clinic/s1,e2,clinic,uniform online,0.75,0.75,0.75,0.0010920665294384124
+e2/clinic/s1,e2,clinic,successive halving,0.75,0.75,0.75,0.0
+e2/clinic/s1,e2,clinic,LUCB,0.75,0.75,0.75,0.0
+e2/clinic/s1,e2,clinic,S1 screen (top quarter) + uniform,0.75,0.75,1.3501409580285317,0.0
+e2/clinic/s1,e2,clinic,S1 screen (top half) + halving,0.75,0.75,1.3501409580285317,0.0
+e2/clinic/s1,e2,clinic,uniform online,1.0,1.0,1.0,0.0
+e2/clinic/s1,e2,clinic,successive halving,1.0,1.0,1.0,0.0
+e2/clinic/s1,e2,clinic,LUCB,1.0,1.0,1.0,0.0
+e2/clinic/s1,e2,clinic,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,0.0
+e2/clinic/s1,e2,clinic,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,0.0
+e2/clinic/s2,e2,clinic,offline only (S1),0.0,0.0,0.6001409580285318,0.0856283294187759
+e2/clinic/s2,e2,clinic,uniform online,0.02,0.02,0.02,0.03699555307357001
+e2/clinic/s2,e2,clinic,successive halving,0.02,0.02,0.02,0.02195429707731346
+e2/clinic/s2,e2,clinic,LUCB,0.02,0.02,0.02,0.061355527107216534
+e2/clinic/s2,e2,clinic,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.01712566588375515
+e2/clinic/s2,e2,clinic,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.01769498198257982
+e2/clinic/s2,e2,clinic,uniform online,0.05,0.05,0.05,0.024914974400834095
+e2/clinic/s2,e2,clinic,successive halving,0.05,0.05,0.05,0.015619967649462385
+e2/clinic/s2,e2,clinic,LUCB,0.05,0.05,0.05,0.018861591099060937
+e2/clinic/s2,e2,clinic,S1 screen (top quarter) + uniform,0.05,0.05,0.6501409580285319,0.00428141647093877
+e2/clinic/s2,e2,clinic,S1 screen (top half) + halving,0.05,0.05,0.6501409580285319,0.015357754786344463
+e2/clinic/s2,e2,clinic,uniform online,0.1,0.1,0.1,0.020215071171683044
+e2/clinic/s2,e2,clinic,successive halving,0.1,0.1,0.1,0.013510763031418793
+e2/clinic/s2,e2,clinic,LUCB,0.1,0.1,0.1,0.016131973715578313
+e2/clinic/s2,e2,clinic,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,0.0008562832941877291
+e2/clinic/s2,e2,clinic,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,0.00977979075394278
+e2/clinic/s2,e2,clinic,uniform online,0.2,0.2,0.2,0.015597549290371576
+e2/clinic/s2,e2,clinic,successive halving,0.2,0.2,0.2,0.0067815619165074725
+e2/clinic/s2,e2,clinic,LUCB,0.2,0.2,0.2,0.013772652027394444
+e2/clinic/s2,e2,clinic,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,-2.7755575615628914e-17
+e2/clinic/s2,e2,clinic,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,0.006620794415588091
+e2/clinic/s2,e2,clinic,uniform online,0.3,0.3,0.3,0.01332757717140863
+e2/clinic/s2,e2,clinic,successive halving,0.3,0.3,0.3,0.0028898221381120776
+e2/clinic/s2,e2,clinic,LUCB,0.3,0.3,0.3,0.01042654585375112
+e2/clinic/s2,e2,clinic,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,-2.7755575615628914e-17
+e2/clinic/s2,e2,clinic,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,0.0028038337978796846
+e2/clinic/s2,e2,clinic,uniform online,0.5,0.5,0.5,0.01409394815008555
+e2/clinic/s2,e2,clinic,successive halving,0.5,0.5,0.5,-2.7755575615628914e-17
+e2/clinic/s2,e2,clinic,LUCB,0.5,0.5,0.5,-2.7755575615628914e-17
+e2/clinic/s2,e2,clinic,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,-2.7755575615628914e-17
+e2/clinic/s2,e2,clinic,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,-2.7755575615628914e-17
+e2/clinic/s2,e2,clinic,uniform online,0.75,0.75,0.75,0.008777873113659476
+e2/clinic/s2,e2,clinic,successive halving,0.75,0.75,0.75,-2.7755575615628914e-17
+e2/clinic/s2,e2,clinic,LUCB,0.75,0.75,0.75,-2.7755575615628914e-17
+e2/clinic/s2,e2,clinic,S1 screen (top quarter) + uniform,0.75,0.75,1.3501409580285317,-2.7755575615628914e-17
+e2/clinic/s2,e2,clinic,S1 screen (top half) + halving,0.75,0.75,1.3501409580285317,-2.7755575615628914e-17
+e2/clinic/s2,e2,clinic,uniform online,1.0,1.0,1.0,-2.7755575615628914e-17
+e2/clinic/s2,e2,clinic,successive halving,1.0,1.0,1.0,-2.7755575615628914e-17
+e2/clinic/s2,e2,clinic,LUCB,1.0,1.0,1.0,-2.7755575615628914e-17
+e2/clinic/s2,e2,clinic,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,-2.7755575615628914e-17
+e2/clinic/s2,e2,clinic,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,-2.7755575615628914e-17
+e2/clinic/s3,e2,clinic,offline only (S1),0.0,0.0,0.6001409580285318,0.06800249935550005
+e2/clinic/s3,e2,clinic,uniform online,0.02,0.02,0.02,0.05062211658234056
+e2/clinic/s3,e2,clinic,successive halving,0.02,0.02,0.02,0.027260929244564122
+e2/clinic/s3,e2,clinic,LUCB,0.02,0.02,0.02,0.0852560083964088
+e2/clinic/s3,e2,clinic,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.016940168123638424
+e2/clinic/s3,e2,clinic,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.018204995419812728
+e2/clinic/s3,e2,clinic,uniform online,0.05,0.05,0.05,0.031224290464665863
+e2/clinic/s3,e2,clinic,successive halving,0.05,0.05,0.05,0.014002226320771596
+e2/clinic/s3,e2,clinic,LUCB,0.05,0.05,0.05,0.03034881971392199
+e2/clinic/s3,e2,clinic,S1 screen (top quarter) + uniform,0.05,0.05,0.6501409580285319,0.004513347718621136
+e2/clinic/s3,e2,clinic,S1 screen (top half) + halving,0.05,0.05,0.6501409580285319,0.007419818213868404
+e2/clinic/s3,e2,clinic,uniform online,0.1,0.1,0.1,0.018268746803128857
+e2/clinic/s3,e2,clinic,successive halving,0.1,0.1,0.1,0.007135436293610076
+e2/clinic/s3,e2,clinic,LUCB,0.1,0.1,0.1,0.019208848786754995
+e2/clinic/s3,e2,clinic,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,0.0
+e2/clinic/s3,e2,clinic,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,0.0005977492481337027
+e2/clinic/s3,e2,clinic,uniform online,0.2,0.2,0.2,0.009191246928084845
+e2/clinic/s3,e2,clinic,successive halving,0.2,0.2,0.2,0.0012777742416887061
+e2/clinic/s3,e2,clinic,LUCB,0.2,0.2,0.2,0.004064414307520234
+e2/clinic/s3,e2,clinic,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,0.0
+e2/clinic/s3,e2,clinic,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,0.0
+e2/clinic/s3,e2,clinic,uniform online,0.3,0.3,0.3,0.0006800249935549896
+e2/clinic/s3,e2,clinic,successive halving,0.3,0.3,0.3,0.0
+e2/clinic/s3,e2,clinic,LUCB,0.3,0.3,0.3,0.0
+e2/clinic/s3,e2,clinic,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,0.0
+e2/clinic/s3,e2,clinic,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,0.0
+e2/clinic/s3,e2,clinic,uniform online,0.5,0.5,0.5,0.0
+e2/clinic/s3,e2,clinic,successive halving,0.5,0.5,0.5,0.0
+e2/clinic/s3,e2,clinic,LUCB,0.5,0.5,0.5,0.0
+e2/clinic/s3,e2,clinic,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,0.0
+e2/clinic/s3,e2,clinic,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,0.0
+e2/clinic/s3,e2,clinic,uniform online,0.75,0.75,0.75,0.0
+e2/clinic/s3,e2,clinic,successive halving,0.75,0.75,0.75,0.0
+e2/clinic/s3,e2,clinic,LUCB,0.75,0.75,0.75,0.0
+e2/clinic/s3,e2,clinic,S1 screen (top quarter) + uniform,0.75,0.75,1.3501409580285317,0.0
+e2/clinic/s3,e2,clinic,S1 screen (top half) + halving,0.75,0.75,1.3501409580285317,0.0
+e2/clinic/s3,e2,clinic,uniform online,1.0,1.0,1.0,0.0
+e2/clinic/s3,e2,clinic,successive halving,1.0,1.0,1.0,0.0
+e2/clinic/s3,e2,clinic,LUCB,1.0,1.0,1.0,0.0
+e2/clinic/s3,e2,clinic,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,0.0
+e2/clinic/s3,e2,clinic,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,0.0
+e2/clinic/s4,e2,clinic,offline only (S1),0.0,0.0,0.6001409580285318,0.0
+e2/clinic/s4,e2,clinic,uniform online,0.02,0.02,0.02,0.037495245569220806
+e2/clinic/s4,e2,clinic,successive halving,0.02,0.02,0.02,0.029462485094256294
+e2/clinic/s4,e2,clinic,LUCB,0.02,0.02,0.02,0.08066506787089661
+e2/clinic/s4,e2,clinic,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.031036416937828853
+e2/clinic/s4,e2,clinic,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.032979160729712464
+e2/clinic/s4,e2,clinic,uniform online,0.05,0.05,0.05,0.03991206124488969
+e2/clinic/s4,e2,clinic,successive halving,0.05,0.05,0.05,0.029914645268700593
+e2/clinic/s4,e2,clinic,LUCB,0.05,0.05,0.05,0.03769631378847037
+e2/clinic/s4,e2,clinic,S1 screen (top quarter) + uniform,0.05,0.05,0.6501409580285319,0.02334927542064097
+e2/clinic/s4,e2,clinic,S1 screen (top half) + halving,0.05,0.05,0.6501409580285319,0.019517813416470242
+e2/clinic/s4,e2,clinic,uniform online,0.1,0.1,0.1,0.03248800036710002
+e2/clinic/s4,e2,clinic,successive halving,0.1,0.1,0.1,0.01932977245051097
+e2/clinic/s4,e2,clinic,LUCB,0.1,0.1,0.1,0.027917080040240308
+e2/clinic/s4,e2,clinic,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,0.00677882189631511
+e2/clinic/s4,e2,clinic,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,0.020145309015725726
+e2/clinic/s4,e2,clinic,uniform online,0.2,0.2,0.2,0.028242494811929364
+e2/clinic/s4,e2,clinic,successive halving,0.2,0.2,0.2,0.010542756922761035
+e2/clinic/s4,e2,clinic,LUCB,0.2,0.2,0.2,0.0203967226830626
+e2/clinic/s4,e2,clinic,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,0.0
+e2/clinic/s4,e2,clinic,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,0.004518176028456611
+e2/clinic/s4,e2,clinic,uniform online,0.3,0.3,0.3,0.01769766075099473
+e2/clinic/s4,e2,clinic,successive halving,0.3,0.3,0.3,0.0015687389981386343
+e2/clinic/s4,e2,clinic,LUCB,0.3,0.3,0.3,0.012173830053190518
+e2/clinic/s4,e2,clinic,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,0.0
+e2/clinic/s4,e2,clinic,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,0.0006274955992554634
+e2/clinic/s4,e2,clinic,uniform online,0.5,0.5,0.5,0.013493232522165818
+e2/clinic/s4,e2,clinic,successive halving,0.5,0.5,0.5,0.0
+e2/clinic/s4,e2,clinic,LUCB,0.5,0.5,0.5,0.0
+e2/clinic/s4,e2,clinic,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,0.0
+e2/clinic/s4,e2,clinic,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,0.0
+e2/clinic/s4,e2,clinic,uniform online,0.75,0.75,0.75,0.007091531126856052
+e2/clinic/s4,e2,clinic,successive halving,0.75,0.75,0.75,0.0
+e2/clinic/s4,e2,clinic,LUCB,0.75,0.75,0.75,0.0
+e2/clinic/s4,e2,clinic,S1 screen (top quarter) + uniform,0.75,0.75,1.3501409580285317,0.0
+e2/clinic/s4,e2,clinic,S1 screen (top half) + halving,0.75,0.75,1.3501409580285317,0.0
+e2/clinic/s4,e2,clinic,uniform online,1.0,1.0,1.0,0.0
+e2/clinic/s4,e2,clinic,successive halving,1.0,1.0,1.0,0.0
+e2/clinic/s4,e2,clinic,LUCB,1.0,1.0,1.0,0.0
+e2/clinic/s4,e2,clinic,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,0.0
+e2/clinic/s4,e2,clinic,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,0.0
+e2/clinic/s5,e2,clinic,offline only (S1),0.0,0.0,0.6001409580285318,0.16560897222465717
+e2/clinic/s5,e2,clinic,uniform online,0.02,0.02,0.02,0.07675492532981759
+e2/clinic/s5,e2,clinic,successive halving,0.02,0.02,0.02,0.05088002815560996
+e2/clinic/s5,e2,clinic,LUCB,0.02,0.02,0.02,0.07846313984180356
+e2/clinic/s5,e2,clinic,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.05813448104241563
+e2/clinic/s5,e2,clinic,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.031856659699761605
+e2/clinic/s5,e2,clinic,uniform online,0.05,0.05,0.05,0.03492291073107656
+e2/clinic/s5,e2,clinic,successive halving,0.05,0.05,0.05,0.03471728361553335
+e2/clinic/s5,e2,clinic,LUCB,0.05,0.05,0.05,0.03531891593464237
+e2/clinic/s5,e2,clinic,S1 screen (top quarter) + uniform,0.05,0.05,0.6501409580285319,0.04046554268207003
+e2/clinic/s5,e2,clinic,S1 screen (top half) + halving,0.05,0.05,0.6501409580285319,0.02479590518726478
+e2/clinic/s5,e2,clinic,uniform online,0.1,0.1,0.1,0.03182679896996758
+e2/clinic/s5,e2,clinic,successive halving,0.1,0.1,0.1,0.02277164498625081
+e2/clinic/s5,e2,clinic,LUCB,0.1,0.1,0.1,0.03069242680387141
+e2/clinic/s5,e2,clinic,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,0.039453412581563055
+e2/clinic/s5,e2,clinic,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,0.02245749142832948
+e2/clinic/s5,e2,clinic,uniform online,0.2,0.2,0.2,0.023748940373386332
+e2/clinic/s5,e2,clinic,successive halving,0.2,0.2,0.2,0.02633119712592194
+e2/clinic/s5,e2,clinic,LUCB,0.2,0.2,0.2,0.026889834815021676
+e2/clinic/s5,e2,clinic,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,0.03489882712928166
+e2/clinic/s5,e2,clinic,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,0.02128828454886182
+e2/clinic/s5,e2,clinic,uniform online,0.3,0.3,0.3,0.02188175695133303
+e2/clinic/s5,e2,clinic,successive halving,0.3,0.3,0.3,0.030710967873767855
+e2/clinic/s5,e2,clinic,LUCB,0.3,0.3,0.3,0.021794349599115317
+e2/clinic/s5,e2,clinic,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,0.03489882712928166
+e2/clinic/s5,e2,clinic,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,0.03489882712928166
+e2/clinic/s5,e2,clinic,uniform online,0.5,0.5,0.5,0.019857496750319073
+e2/clinic/s5,e2,clinic,successive halving,0.5,0.5,0.5,0.03489882712928166
+e2/clinic/s5,e2,clinic,LUCB,0.5,0.5,0.5,0.03489882712928166
+e2/clinic/s5,e2,clinic,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,0.03489882712928166
+e2/clinic/s5,e2,clinic,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,0.03489882712928166
+e2/clinic/s5,e2,clinic,uniform online,0.75,0.75,0.75,0.026523108618254077
+e2/clinic/s5,e2,clinic,successive halving,0.75,0.75,0.75,0.03489882712928166
+e2/clinic/s5,e2,clinic,LUCB,0.75,0.75,0.75,0.03489882712928166
+e2/clinic/s5,e2,clinic,S1 screen (top quarter) + uniform,0.75,0.75,1.3501409580285317,0.03489882712928166
+e2/clinic/s5,e2,clinic,S1 screen (top half) + halving,0.75,0.75,1.3501409580285317,0.03489882712928166
+e2/clinic/s5,e2,clinic,uniform online,1.0,1.0,1.0,0.03489882712928166
+e2/clinic/s5,e2,clinic,successive halving,1.0,1.0,1.0,0.03489882712928166
+e2/clinic/s5,e2,clinic,LUCB,1.0,1.0,1.0,0.03489882712928166
+e2/clinic/s5,e2,clinic,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,0.03489882712928166
+e2/clinic/s5,e2,clinic,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,0.03489882712928166
+e2/faultloc/s0,e2,faultloc,offline only (S1),0.0,0.0,0.6001409580285318,0.3199082582612513
+e2/faultloc/s0,e2,faultloc,uniform online,0.02,0.02,0.02,0.07443284571985398
+e2/faultloc/s0,e2,faultloc,successive halving,0.02,0.02,0.02,0.05962338367363243
+e2/faultloc/s0,e2,faultloc,LUCB,0.02,0.02,0.02,0.13653370995106828
+e2/faultloc/s0,e2,faultloc,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.31991444420857185
+e2/faultloc/s0,e2,faultloc,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.32004081823798647
+e2/faultloc/s0,e2,faultloc,uniform online,0.05,0.05,0.05,0.07426116030513968
+e2/faultloc/s0,e2,faultloc,successive halving,0.05,0.05,0.05,0.03494829175405684
+e2/faultloc/s0,e2,faultloc,LUCB,0.05,0.05,0.05,0.09936459580969154
+e2/faultloc/s0,e2,faultloc,S1 screen (top quarter) + uniform,0.05,0.05,0.6501409580285319,0.3199082582612513
+e2/faultloc/s0,e2,faultloc,S1 screen (top half) + halving,0.05,0.05,0.6501409580285319,0.31999794183018915
+e2/faultloc/s0,e2,faultloc,uniform online,0.1,0.1,0.1,0.01919535359539798
+e2/faultloc/s0,e2,faultloc,successive halving,0.1,0.1,0.1,0.012365546665000088
+e2/faultloc/s0,e2,faultloc,LUCB,0.1,0.1,0.1,0.044879070369701374
+e2/faultloc/s0,e2,faultloc,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,0.3199082582612513
+e2/faultloc/s0,e2,faultloc,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,0.319959057954862
+e2/faultloc/s0,e2,faultloc,uniform online,0.2,0.2,0.2,0.001967358494601529
+e2/faultloc/s0,e2,faultloc,successive halving,0.2,0.2,0.2,0.0009836792473007505
+e2/faultloc/s0,e2,faultloc,LUCB,0.2,0.2,0.2,0.016425100397937764
+e2/faultloc/s0,e2,faultloc,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,0.3199082582612513
+e2/faultloc/s0,e2,faultloc,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,0.3199109830885852
+e2/faultloc/s0,e2,faultloc,uniform online,0.3,0.3,0.3,0.0
+e2/faultloc/s0,e2,faultloc,successive halving,0.3,0.3,0.3,0.0
+e2/faultloc/s0,e2,faultloc,LUCB,0.3,0.3,0.3,0.0
+e2/faultloc/s0,e2,faultloc,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,0.3199082582612513
+e2/faultloc/s0,e2,faultloc,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,0.3199082582612513
+e2/faultloc/s0,e2,faultloc,uniform online,0.5,0.5,0.5,0.0
+e2/faultloc/s0,e2,faultloc,successive halving,0.5,0.5,0.5,0.0
+e2/faultloc/s0,e2,faultloc,LUCB,0.5,0.5,0.5,0.0
+e2/faultloc/s0,e2,faultloc,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,0.3199082582612513
+e2/faultloc/s0,e2,faultloc,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,0.3199082582612513
+e2/faultloc/s0,e2,faultloc,uniform online,0.75,0.75,0.75,0.0
+e2/faultloc/s0,e2,faultloc,successive halving,0.75,0.75,0.75,0.0
+e2/faultloc/s0,e2,faultloc,LUCB,0.75,0.75,0.75,0.0
+e2/faultloc/s0,e2,faultloc,S1 screen (top quarter) + uniform,0.75,0.75,1.3501409580285317,0.3199082582612513
+e2/faultloc/s0,e2,faultloc,S1 screen (top half) + halving,0.75,0.75,1.3501409580285317,0.3199082582612513
+e2/faultloc/s0,e2,faultloc,uniform online,1.0,1.0,1.0,0.0
+e2/faultloc/s0,e2,faultloc,successive halving,1.0,1.0,1.0,0.0
+e2/faultloc/s0,e2,faultloc,LUCB,1.0,1.0,1.0,0.0
+e2/faultloc/s0,e2,faultloc,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,0.3199082582612513
+e2/faultloc/s0,e2,faultloc,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,0.3199082582612513
+e2/faultloc/s1,e2,faultloc,offline only (S1),0.0,0.0,0.6001409580285318,0.34237120315059877
+e2/faultloc/s1,e2,faultloc,uniform online,0.02,0.02,0.02,0.04481377931996458
+e2/faultloc/s1,e2,faultloc,successive halving,0.02,0.02,0.02,0.05348540522731274
+e2/faultloc/s1,e2,faultloc,LUCB,0.02,0.02,0.02,0.1144449018118519
+e2/faultloc/s1,e2,faultloc,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.3494998199300877
+e2/faultloc/s1,e2,faultloc,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.3576483352393668
+e2/faultloc/s1,e2,faultloc,uniform online,0.05,0.05,0.05,0.025201353617482075
+e2/faultloc/s1,e2,faultloc,successive halving,0.05,0.05,0.05,0.02700362036056228
+e2/faultloc/s1,e2,faultloc,LUCB,0.05,0.05,0.05,0.05569146749353032
+e2/faultloc/s1,e2,faultloc,S1 screen (top quarter) + uniform,0.05,0.05,0.6501409580285319,0.34620968910878513
+e2/faultloc/s1,e2,faultloc,S1 screen (top half) + halving,0.05,0.05,0.6501409580285319,0.3541398643571434
+e2/faultloc/s1,e2,faultloc,uniform online,0.1,0.1,0.1,0.007665593899923523
+e2/faultloc/s1,e2,faultloc,successive halving,0.1,0.1,0.1,0.008170761607769528
+e2/faultloc/s1,e2,faultloc,LUCB,0.1,0.1,0.1,0.009548221956695524
+e2/faultloc/s1,e2,faultloc,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,0.3423712031505989
+e2/faultloc/s1,e2,faultloc,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,0.35180324027648124
+e2/faultloc/s1,e2,faultloc,uniform online,0.2,0.2,0.2,0.0031564210176155683
+e2/faultloc/s1,e2,faultloc,successive halving,0.2,0.2,0.2,0.003874629319736783
+e2/faultloc/s1,e2,faultloc,LUCB,0.2,0.2,0.2,0.0009018345764615909
+e2/faultloc/s1,e2,faultloc,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,0.3423712031505989
+e2/faultloc/s1,e2,faultloc,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,0.34968142149550974
+e2/faultloc/s1,e2,faultloc,uniform online,0.3,0.3,0.3,0.00045091728823079547
+e2/faultloc/s1,e2,faultloc,successive halving,0.3,0.3,0.3,0.0
+e2/faultloc/s1,e2,faultloc,LUCB,0.3,0.3,0.3,0.0
+e2/faultloc/s1,e2,faultloc,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,0.3423712031505989
+e2/faultloc/s1,e2,faultloc,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,0.3436425454714529
+e2/faultloc/s1,e2,faultloc,uniform online,0.5,0.5,0.5,0.0
+e2/faultloc/s1,e2,faultloc,successive halving,0.5,0.5,0.5,0.0
+e2/faultloc/s1,e2,faultloc,LUCB,0.5,0.5,0.5,0.0
+e2/faultloc/s1,e2,faultloc,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,0.3423712031505989
+e2/faultloc/s1,e2,faultloc,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,0.34253012094070556
+e2/faultloc/s1,e2,faultloc,uniform online,0.75,0.75,0.75,0.0
+e2/faultloc/s1,e2,faultloc,successive halving,0.75,0.75,0.75,0.0
+e2/faultloc/s1,e2,faultloc,LUCB,0.75,0.75,0.75,0.0
+e2/faultloc/s1,e2,faultloc,S1 screen (top quarter) + uniform,0.75,0.75,1.3501409580285317,0.3423712031505989
+e2/faultloc/s1,e2,faultloc,S1 screen (top half) + halving,0.75,0.75,1.3501409580285317,0.34253012094070556
+e2/faultloc/s1,e2,faultloc,uniform online,1.0,1.0,1.0,0.0
+e2/faultloc/s1,e2,faultloc,successive halving,1.0,1.0,1.0,0.0
+e2/faultloc/s1,e2,faultloc,LUCB,1.0,1.0,1.0,0.0
+e2/faultloc/s1,e2,faultloc,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,0.3423712031505989
+e2/faultloc/s1,e2,faultloc,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,0.3423712031505989
+e2/faultloc/s2,e2,faultloc,offline only (S1),0.0,0.0,0.6001409580285318,0.12710114499318595
+e2/faultloc/s2,e2,faultloc,uniform online,0.02,0.02,0.02,0.10253672407269829
+e2/faultloc/s2,e2,faultloc,successive halving,0.02,0.02,0.02,0.07014150779706296
+e2/faultloc/s2,e2,faultloc,LUCB,0.02,0.02,0.02,0.14763552589984322
+e2/faultloc/s2,e2,faultloc,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.1336237990781863
+e2/faultloc/s2,e2,faultloc,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.17526880716232737
+e2/faultloc/s2,e2,faultloc,uniform online,0.05,0.05,0.05,0.08780410078183393
+e2/faultloc/s2,e2,faultloc,successive halving,0.05,0.05,0.05,0.06501347549377628
+e2/faultloc/s2,e2,faultloc,LUCB,0.05,0.05,0.05,0.11340394103705834
+e2/faultloc/s2,e2,faultloc,S1 screen (top quarter) + uniform,0.05,0.05,0.6501409580285319,0.127101144993186
+e2/faultloc/s2,e2,faultloc,S1 screen (top half) + halving,0.05,0.05,0.6501409580285319,0.14036154102770118
+e2/faultloc/s2,e2,faultloc,uniform online,0.1,0.1,0.1,0.06807829791839604
+e2/faultloc/s2,e2,faultloc,successive halving,0.1,0.1,0.1,0.03820238200523626
+e2/faultloc/s2,e2,faultloc,LUCB,0.1,0.1,0.1,0.07514415116656623
+e2/faultloc/s2,e2,faultloc,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,0.127101144993186
+e2/faultloc/s2,e2,faultloc,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,0.13148993697034964
+e2/faultloc/s2,e2,faultloc,uniform online,0.2,0.2,0.2,0.05007525344544003
+e2/faultloc/s2,e2,faultloc,successive halving,0.2,0.2,0.2,0.03940135494788763
+e2/faultloc/s2,e2,faultloc,LUCB,0.2,0.2,0.2,0.03653549705707576
+e2/faultloc/s2,e2,faultloc,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,0.127101144993186
+e2/faultloc/s2,e2,faultloc,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,0.127101144993186
+e2/faultloc/s2,e2,faultloc,uniform online,0.3,0.3,0.3,0.03898141040676639
+e2/faultloc/s2,e2,faultloc,successive halving,0.3,0.3,0.3,0.005084045799727432
+e2/faultloc/s2,e2,faultloc,LUCB,0.3,0.3,0.3,0.03044734343817085
+e2/faultloc/s2,e2,faultloc,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,0.127101144993186
+e2/faultloc/s2,e2,faultloc,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,0.127101144993186
+e2/faultloc/s2,e2,faultloc,uniform online,0.5,0.5,0.5,0.03304629769822834
+e2/faultloc/s2,e2,faultloc,successive halving,0.5,0.5,0.5,0.0
+e2/faultloc/s2,e2,faultloc,LUCB,0.5,0.5,0.5,0.0
+e2/faultloc/s2,e2,faultloc,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,0.127101144993186
+e2/faultloc/s2,e2,faultloc,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,0.127101144993186
+e2/faultloc/s2,e2,faultloc,uniform online,0.75,0.75,0.75,0.015252137399182297
+e2/faultloc/s2,e2,faultloc,successive halving,0.75,0.75,0.75,0.0038130343497955743
+e2/faultloc/s2,e2,faultloc,LUCB,0.75,0.75,0.75,0.0
+e2/faultloc/s2,e2,faultloc,S1 screen (top quarter) + uniform,0.75,0.75,1.3501409580285317,0.127101144993186
+e2/faultloc/s2,e2,faultloc,S1 screen (top half) + halving,0.75,0.75,1.3501409580285317,0.127101144993186
+e2/faultloc/s2,e2,faultloc,uniform online,1.0,1.0,1.0,0.0
+e2/faultloc/s2,e2,faultloc,successive halving,1.0,1.0,1.0,0.0
+e2/faultloc/s2,e2,faultloc,LUCB,1.0,1.0,1.0,0.0
+e2/faultloc/s2,e2,faultloc,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,0.127101144993186
+e2/faultloc/s2,e2,faultloc,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,0.127101144993186
+e2/faultloc/s3,e2,faultloc,offline only (S1),0.0,0.0,0.6001409580285318,0.128468995019834
+e2/faultloc/s3,e2,faultloc,uniform online,0.02,0.02,0.02,0.07728447569009755
+e2/faultloc/s3,e2,faultloc,successive halving,0.02,0.02,0.02,0.053190922938987584
+e2/faultloc/s3,e2,faultloc,LUCB,0.02,0.02,0.02,0.12881057600542345
+e2/faultloc/s3,e2,faultloc,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.13848896823470447
+e2/faultloc/s3,e2,faultloc,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.15318187795533178
+e2/faultloc/s3,e2,faultloc,uniform online,0.05,0.05,0.05,0.06840954581559877
+e2/faultloc/s3,e2,faultloc,successive halving,0.05,0.05,0.05,0.06386834434186467
+e2/faultloc/s3,e2,faultloc,LUCB,0.05,0.05,0.05,0.09525197576655858
+e2/faultloc/s3,e2,faultloc,S1 screen (top quarter) + uniform,0.05,0.05,0.6501409580285319,0.13123235590586035
+e2/faultloc/s3,e2,faultloc,S1 screen (top half) + halving,0.05,0.05,0.6501409580285319,0.1443708945436547
+e2/faultloc/s3,e2,faultloc,uniform online,0.1,0.1,0.1,0.04663600722754219
+e2/faultloc/s3,e2,faultloc,successive halving,0.1,0.1,0.1,0.04670461832337264
+e2/faultloc/s3,e2,faultloc,LUCB,0.1,0.1,0.1,0.07866932923791742
+e2/faultloc/s3,e2,faultloc,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,0.128468995019834
+e2/faultloc/s3,e2,faultloc,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,0.12985067546284718
+e2/faultloc/s3,e2,faultloc,uniform online,0.2,0.2,0.2,0.03615600317208201
+e2/faultloc/s3,e2,faultloc,successive halving,0.2,0.2,0.2,0.011864195672589034
+e2/faultloc/s3,e2,faultloc,LUCB,0.2,0.2,0.2,0.03484034998922375
+e2/faultloc/s3,e2,faultloc,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,0.128468995019834
+e2/faultloc/s3,e2,faultloc,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,0.13071632794977767
+e2/faultloc/s3,e2,faultloc,uniform online,0.3,0.3,0.3,0.024409109053768502
+e2/faultloc/s3,e2,faultloc,successive halving,0.3,0.3,0.3,0.0004897915055756541
+e2/faultloc/s3,e2,faultloc,LUCB,0.3,0.3,0.3,0.024593793620296983
+e2/faultloc/s3,e2,faultloc,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,0.128468995019834
+e2/faultloc/s3,e2,faultloc,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,0.128468995019834
+e2/faultloc/s3,e2,faultloc,uniform online,0.5,0.5,0.5,0.015416279402380134
+e2/faultloc/s3,e2,faultloc,successive halving,0.5,0.5,0.5,5.551115123125783e-17
+e2/faultloc/s3,e2,faultloc,LUCB,0.5,0.5,0.5,5.551115123125783e-17
+e2/faultloc/s3,e2,faultloc,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,0.128468995019834
+e2/faultloc/s3,e2,faultloc,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,0.128468995019834
+e2/faultloc/s3,e2,faultloc,uniform online,0.75,0.75,0.75,0.0038540698505950544
+e2/faultloc/s3,e2,faultloc,successive halving,0.75,0.75,0.75,0.0012846899501983977
+e2/faultloc/s3,e2,faultloc,LUCB,0.75,0.75,0.75,5.551115123125783e-17
+e2/faultloc/s3,e2,faultloc,S1 screen (top quarter) + uniform,0.75,0.75,1.3501409580285317,0.128468995019834
+e2/faultloc/s3,e2,faultloc,S1 screen (top half) + halving,0.75,0.75,1.3501409580285317,0.128468995019834
+e2/faultloc/s3,e2,faultloc,uniform online,1.0,1.0,1.0,5.551115123125783e-17
+e2/faultloc/s3,e2,faultloc,successive halving,1.0,1.0,1.0,5.551115123125783e-17
+e2/faultloc/s3,e2,faultloc,LUCB,1.0,1.0,1.0,5.551115123125783e-17
+e2/faultloc/s3,e2,faultloc,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,0.128468995019834
+e2/faultloc/s3,e2,faultloc,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,0.128468995019834
+e2/faultloc/s4,e2,faultloc,offline only (S1),0.0,0.0,0.6001409580285318,0.25363884502382295
+e2/faultloc/s4,e2,faultloc,uniform online,0.02,0.02,0.02,0.06798180145105012
+e2/faultloc/s4,e2,faultloc,successive halving,0.02,0.02,0.02,0.05156134034815918
+e2/faultloc/s4,e2,faultloc,LUCB,0.02,0.02,0.02,0.14883679765066335
+e2/faultloc/s4,e2,faultloc,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.2640413233056068
+e2/faultloc/s4,e2,faultloc,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.2714861432728495
+e2/faultloc/s4,e2,faultloc,uniform online,0.05,0.05,0.05,0.04011676871019937
+e2/faultloc/s4,e2,faultloc,successive halving,0.05,0.05,0.05,0.05520089656682367
+e2/faultloc/s4,e2,faultloc,LUCB,0.05,0.05,0.05,0.060802238047580004
+e2/faultloc/s4,e2,faultloc,S1 screen (top quarter) + uniform,0.05,0.05,0.6501409580285319,0.26324113266854654
+e2/faultloc/s4,e2,faultloc,S1 screen (top half) + halving,0.05,0.05,0.6501409580285319,0.26977926509864303
+e2/faultloc/s4,e2,faultloc,uniform online,0.1,0.1,0.1,0.014587775911111073
+e2/faultloc/s4,e2,faultloc,successive halving,0.1,0.1,0.1,0.0017704512881736856
+e2/faultloc/s4,e2,faultloc,LUCB,0.1,0.1,0.1,0.029084591113567565
+e2/faultloc/s4,e2,faultloc,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,0.25363884502382306
+e2/faultloc/s4,e2,faultloc,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,0.2624579939263403
+e2/faultloc/s4,e2,faultloc,uniform online,0.2,0.2,0.2,0.005058432251924816
+e2/faultloc/s4,e2,faultloc,successive halving,0.2,0.2,0.2,0.0027893100628345047
+e2/faultloc/s4,e2,faultloc,LUCB,0.2,0.2,0.2,0.004805510639328575
+e2/faultloc/s4,e2,faultloc,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,0.25363884502382306
+e2/faultloc/s4,e2,faultloc,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,0.2616407513944259
+e2/faultloc/s4,e2,faultloc,uniform online,0.3,0.3,0.3,0.0017704512881736856
+e2/faultloc/s4,e2,faultloc,successive halving,0.3,0.3,0.3,0.0
+e2/faultloc/s4,e2,faultloc,LUCB,0.3,0.3,0.3,0.0020233729007699264
+e2/faultloc/s4,e2,faultloc,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,0.25363884502382306
+e2/faultloc/s4,e2,faultloc,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,0.25683960757206414
+e2/faultloc/s4,e2,faultloc,uniform online,0.5,0.5,0.5,0.0015175296755774448
+e2/faultloc/s4,e2,faultloc,successive halving,0.5,0.5,0.5,0.0
+e2/faultloc/s4,e2,faultloc,LUCB,0.5,0.5,0.5,0.0
+e2/faultloc/s4,e2,faultloc,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,0.25363884502382306
+e2/faultloc/s4,e2,faultloc,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,0.25363884502382306
+e2/faultloc/s4,e2,faultloc,uniform online,0.75,0.75,0.75,0.0
+e2/faultloc/s4,e2,faultloc,successive halving,0.75,0.75,0.75,0.0
+e2/faultloc/s4,e2,faultloc,LUCB,0.75,0.75,0.75,0.0
+e2/faultloc/s4,e2,faultloc,S1 screen (top quarter) + uniform,0.75,0.75,1.3501409580285317,0.25363884502382306
+e2/faultloc/s4,e2,faultloc,S1 screen (top half) + halving,0.75,0.75,1.3501409580285317,0.25363884502382306
+e2/faultloc/s4,e2,faultloc,uniform online,1.0,1.0,1.0,0.0
+e2/faultloc/s4,e2,faultloc,successive halving,1.0,1.0,1.0,0.0
+e2/faultloc/s4,e2,faultloc,LUCB,1.0,1.0,1.0,0.0
+e2/faultloc/s4,e2,faultloc,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,0.25363884502382306
+e2/faultloc/s4,e2,faultloc,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,0.25363884502382306
+e2/faultloc/s5,e2,faultloc,offline only (S1),0.0,0.0,0.6001409580285318,0.282921901354415
+e2/faultloc/s5,e2,faultloc,uniform online,0.02,0.02,0.02,0.08495751195018778
+e2/faultloc/s5,e2,faultloc,successive halving,0.02,0.02,0.02,0.036335687833808555
+e2/faultloc/s5,e2,faultloc,LUCB,0.02,0.02,0.02,0.14232714776560892
+e2/faultloc/s5,e2,faultloc,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.2939079610365043
+e2/faultloc/s5,e2,faultloc,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.3014090730321638
+e2/faultloc/s5,e2,faultloc,uniform online,0.05,0.05,0.05,0.049164182953511104
+e2/faultloc/s5,e2,faultloc,successive halving,0.05,0.05,0.05,0.02911066159310116
+e2/faultloc/s5,e2,faultloc,LUCB,0.05,0.05,0.05,0.06629338322321235
+e2/faultloc/s5,e2,faultloc,S1 screen (top quarter) + uniform,0.05,0.05,0.6501409580285319,0.29487388852003027
+e2/faultloc/s5,e2,faultloc,S1 screen (top half) + halving,0.05,0.05,0.6501409580285319,0.30055210700113966
+e2/faultloc/s5,e2,faultloc,uniform online,0.1,0.1,0.1,0.029650236154964982
+e2/faultloc/s5,e2,faultloc,successive halving,0.1,0.1,0.1,0.010480239586884404
+e2/faultloc/s5,e2,faultloc,LUCB,0.1,0.1,0.1,0.04137956269889745
+e2/faultloc/s5,e2,faultloc,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,0.28483155516174696
+e2/faultloc/s5,e2,faultloc,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,0.2941865943100328
+e2/faultloc/s5,e2,faultloc,uniform online,0.2,0.2,0.2,0.008633192989821015
+e2/faultloc/s5,e2,faultloc,successive halving,0.2,0.2,0.2,0.0028292190135441875
+e2/faultloc/s5,e2,faultloc,LUCB,0.2,0.2,0.2,0.01079149123727624
+e2/faultloc/s5,e2,faultloc,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,0.282921901354415
+e2/faultloc/s5,e2,faultloc,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,0.29072769654786024
+e2/faultloc/s5,e2,faultloc,uniform online,0.3,0.3,0.3,0.0048561710567743
+e2/faultloc/s5,e2,faultloc,successive halving,0.3,0.3,0.3,2.7755575615628914e-17
+e2/faultloc/s5,e2,faultloc,LUCB,0.3,0.3,0.3,0.0032374473711828944
+e2/faultloc/s5,e2,faultloc,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,0.282921901354415
+e2/faultloc/s5,e2,faultloc,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,0.2869641155879019
+e2/faultloc/s5,e2,faultloc,uniform online,0.5,0.5,0.5,0.001618723685591461
+e2/faultloc/s5,e2,faultloc,successive halving,0.5,0.5,0.5,2.7755575615628914e-17
+e2/faultloc/s5,e2,faultloc,LUCB,0.5,0.5,0.5,2.7755575615628914e-17
+e2/faultloc/s5,e2,faultloc,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,0.282921901354415
+e2/faultloc/s5,e2,faultloc,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,0.2849430084711585
+e2/faultloc/s5,e2,faultloc,uniform online,0.75,0.75,0.75,2.7755575615628914e-17
+e2/faultloc/s5,e2,faultloc,successive halving,0.75,0.75,0.75,2.7755575615628914e-17
+e2/faultloc/s5,e2,faultloc,LUCB,0.75,0.75,0.75,2.7755575615628914e-17
+e2/faultloc/s5,e2,faultloc,S1 screen (top quarter) + uniform,0.75,0.75,1.3501409580285317,0.282921901354415
+e2/faultloc/s5,e2,faultloc,S1 screen (top half) + halving,0.75,0.75,1.3501409580285317,0.282921901354415
+e2/faultloc/s5,e2,faultloc,uniform online,1.0,1.0,1.0,2.7755575615628914e-17
+e2/faultloc/s5,e2,faultloc,successive halving,1.0,1.0,1.0,2.7755575615628914e-17
+e2/faultloc/s5,e2,faultloc,LUCB,1.0,1.0,1.0,2.7755575615628914e-17
+e2/faultloc/s5,e2,faultloc,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,0.282921901354415
+e2/faultloc/s5,e2,faultloc,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,0.282921901354415
+e2/text_bandit/s0,e2,text_bandit,offline only (S1),0.0,0.0,0.6001409580285318,0.0
+e2/text_bandit/s0,e2,text_bandit,uniform online,0.02,0.02,0.02,0.06818459262101739
+e2/text_bandit/s0,e2,text_bandit,successive halving,0.02,0.02,0.02,0.062090416942894244
+e2/text_bandit/s0,e2,text_bandit,LUCB,0.02,0.02,0.02,0.08706518964098706
+e2/text_bandit/s0,e2,text_bandit,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.00591248113226317
+e2/text_bandit/s0,e2,text_bandit,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.0057354423007973665
+e2/text_bandit/s0,e2,text_bandit,uniform online,0.05,0.05,0.05,0.009594907975385814
+e2/text_bandit/s0,e2,text_bandit,successive halving,0.05,0.05,0.05,0.07722673766234517
+e2/text_bandit/s0,e2,text_bandit,LUCB,0.05,0.05,0.05,0.017189832977956843
+e2/text_bandit/s0,e2,text_bandit,S1 screen (top quarter) + uniform,0.05,0.05,0.6501409580285319,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,S1 screen (top half) + halving,0.05,0.05,0.6501409580285319,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,uniform online,0.1,0.1,0.1,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,successive halving,0.1,0.1,0.1,0.014035195473570489
+e2/text_bandit/s0,e2,text_bandit,LUCB,0.1,0.1,0.1,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,uniform online,0.2,0.2,0.2,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,successive halving,0.2,0.2,0.2,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,LUCB,0.2,0.2,0.2,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,uniform online,0.3,0.3,0.3,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,successive halving,0.3,0.3,0.3,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,LUCB,0.3,0.3,0.3,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,uniform online,0.5,0.5,0.5,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,successive halving,0.5,0.5,0.5,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,LUCB,0.5,0.5,0.5,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,uniform online,0.75,0.75,0.75,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,successive halving,0.75,0.75,0.75,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,LUCB,0.75,0.75,0.75,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,S1 screen (top quarter) + uniform,0.75,0.75,1.3501409580285317,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,S1 screen (top half) + halving,0.75,0.75,1.3501409580285317,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,uniform online,1.0,1.0,1.0,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,successive halving,1.0,1.0,1.0,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,LUCB,1.0,1.0,1.0,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,-2.7755575615628914e-17
+e2/text_bandit/s0,e2,text_bandit,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,-2.7755575615628914e-17
+e2/text_bandit/s1,e2,text_bandit,offline only (S1),0.0,0.0,0.6001409580285318,0.1325270776318652
+e2/text_bandit/s1,e2,text_bandit,uniform online,0.02,0.02,0.02,0.11452121565514387
+e2/text_bandit/s1,e2,text_bandit,successive halving,0.02,0.02,0.02,0.09257942033560998
+e2/text_bandit/s1,e2,text_bandit,LUCB,0.02,0.02,0.02,0.0904142676583313
+e2/text_bandit/s1,e2,text_bandit,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.13252707763186536
+e2/text_bandit/s1,e2,text_bandit,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.02555311926631698
+e2/text_bandit/s1,e2,text_bandit,uniform online,0.05,0.05,0.05,0.013711463382303113
+e2/text_bandit/s1,e2,text_bandit,successive halving,0.05,0.05,0.05,0.06249434154615621
+e2/text_bandit/s1,e2,text_bandit,LUCB,0.05,0.05,0.05,0.060718866513487596
+e2/text_bandit/s1,e2,text_bandit,S1 screen (top quarter) + uniform,0.05,0.05,0.6501409580285319,0.13252707763186536
+e2/text_bandit/s1,e2,text_bandit,S1 screen (top half) + halving,0.05,0.05,0.6501409580285319,0.004809198063085884
+e2/text_bandit/s1,e2,text_bandit,uniform online,0.1,0.1,0.1,5.551115123125783e-17
+e2/text_bandit/s1,e2,text_bandit,successive halving,0.1,0.1,0.1,0.016950030316126324
+e2/text_bandit/s1,e2,text_bandit,LUCB,0.1,0.1,0.1,0.01689653791176332
+e2/text_bandit/s1,e2,text_bandit,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,0.13252707763186536
+e2/text_bandit/s1,e2,text_bandit,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,5.551115123125783e-17
+e2/text_bandit/s1,e2,text_bandit,uniform online,0.2,0.2,0.2,5.551115123125783e-17
+e2/text_bandit/s1,e2,text_bandit,successive halving,0.2,0.2,0.2,0.004976203621335579
+e2/text_bandit/s1,e2,text_bandit,LUCB,0.2,0.2,0.2,0.005381034536179441
+e2/text_bandit/s1,e2,text_bandit,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,0.13252707763186536
+e2/text_bandit/s1,e2,text_bandit,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,5.551115123125783e-17
+e2/text_bandit/s1,e2,text_bandit,uniform online,0.3,0.3,0.3,5.551115123125783e-17
+e2/text_bandit/s1,e2,text_bandit,successive halving,0.3,0.3,0.3,5.551115123125783e-17
+e2/text_bandit/s1,e2,text_bandit,LUCB,0.3,0.3,0.3,0.0007687192194542336
+e2/text_bandit/s1,e2,text_bandit,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,0.13252707763186536
+e2/text_bandit/s1,e2,text_bandit,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,5.551115123125783e-17
+e2/text_bandit/s1,e2,text_bandit,uniform online,0.5,0.5,0.5,5.551115123125783e-17
+e2/text_bandit/s1,e2,text_bandit,successive halving,0.5,0.5,0.5,5.551115123125783e-17
+e2/text_bandit/s1,e2,text_bandit,LUCB,0.5,0.5,0.5,5.551115123125783e-17
+e2/text_bandit/s1,e2,text_bandit,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,0.13252707763186536
+e2/text_bandit/s1,e2,text_bandit,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,5.551115123125783e-17
+e2/text_bandit/s1,e2,text_bandit,uniform online,0.75,0.75,0.75,5.551115123125783e-17
+e2/text_bandit/s1,e2,text_bandit,successive halving,0.75,0.75,0.75,5.551115123125783e-17
+e2/text_bandit/s1,e2,text_bandit,LUCB,0.75,0.75,0.75,5.551115123125783e-17
+e2/text_bandit/s1,e2,text_bandit,S1 screen (top quarter) + uniform,0.75,0.75,1.3501409580285317,0.13252707763186536
+e2/text_bandit/s1,e2,text_bandit,S1 screen (top half) + halving,0.75,0.75,1.3501409580285317,5.551115123125783e-17
+e2/text_bandit/s1,e2,text_bandit,uniform online,1.0,1.0,1.0,5.551115123125783e-17
+e2/text_bandit/s1,e2,text_bandit,successive halving,1.0,1.0,1.0,5.551115123125783e-17
+e2/text_bandit/s1,e2,text_bandit,LUCB,1.0,1.0,1.0,5.551115123125783e-17
+e2/text_bandit/s1,e2,text_bandit,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,0.13252707763186536
+e2/text_bandit/s1,e2,text_bandit,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,5.551115123125783e-17
+e2/text_bandit/s2,e2,text_bandit,offline only (S1),0.0,0.0,0.6001409580285318,0.002610130162723656
+e2/text_bandit/s2,e2,text_bandit,uniform online,0.02,0.02,0.02,0.04598491980521452
+e2/text_bandit/s2,e2,text_bandit,successive halving,0.02,0.02,0.02,0.0439814287666388
+e2/text_bandit/s2,e2,text_bandit,LUCB,0.02,0.02,0.02,0.09580902284576087
+e2/text_bandit/s2,e2,text_bandit,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.002618255014918358
+e2/text_bandit/s2,e2,text_bandit,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.01083065034890962
+e2/text_bandit/s2,e2,text_bandit,uniform online,0.05,0.05,0.05,0.024672426483495324
+e2/text_bandit/s2,e2,text_bandit,successive halving,0.05,0.05,0.05,0.039997711286070825
+e2/text_bandit/s2,e2,text_bandit,LUCB,0.05,0.05,0.05,0.045353401595621956
+e2/text_bandit/s2,e2,text_bandit,S1 screen (top quarter) + uniform,0.05,0.05,0.6501409580285319,0.001017950763462283
+e2/text_bandit/s2,e2,text_bandit,S1 screen (top half) + halving,0.05,0.05,0.6501409580285319,0.00109625466834401
+e2/text_bandit/s2,e2,text_bandit,uniform online,0.1,0.1,0.1,0.0025660524116639105
+e2/text_bandit/s2,e2,text_bandit,successive halving,0.1,0.1,0.1,0.009214286394183202
+e2/text_bandit/s2,e2,text_bandit,LUCB,0.1,0.1,0.1,0.015426752032902169
+e2/text_bandit/s2,e2,text_bandit,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,0.0006003299374265358
+e2/text_bandit/s2,e2,text_bandit,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,0.002331140697018841
+e2/text_bandit/s2,e2,text_bandit,uniform online,0.2,0.2,0.2,0.0008091403504443817
+e2/text_bandit/s2,e2,text_bandit,successive halving,0.2,0.2,0.2,0.00041762082603591377
+e2/text_bandit/s2,e2,text_bandit,LUCB,0.2,0.2,0.2,0.0010962546683439545
+e2/text_bandit/s2,e2,text_bandit,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,0.00010440520650906171
+e2/text_bandit/s2,e2,text_bandit,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,0.0002871143178996838
+e2/text_bandit/s2,e2,text_bandit,uniform online,0.3,0.3,0.3,0.0009135455569533324
+e2/text_bandit/s2,e2,text_bandit,successive halving,0.3,0.3,0.3,5.220260325461412e-05
+e2/text_bandit/s2,e2,text_bandit,LUCB,0.3,0.3,0.3,0.001017950763462283
+e2/text_bandit/s2,e2,text_bandit,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,1.1102230246251565e-16
+e2/text_bandit/s2,e2,text_bandit,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,1.1102230246251565e-16
+e2/text_bandit/s2,e2,text_bandit,uniform online,0.5,0.5,0.5,0.0005481273341720883
+e2/text_bandit/s2,e2,text_bandit,successive halving,0.5,0.5,0.5,1.1102230246251565e-16
+e2/text_bandit/s2,e2,text_bandit,LUCB,0.5,0.5,0.5,1.1102230246251565e-16
+e2/text_bandit/s2,e2,text_bandit,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,1.1102230246251565e-16
+e2/text_bandit/s2,e2,text_bandit,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,1.1102230246251565e-16
+e2/text_bandit/s2,e2,text_bandit,uniform online,0.75,0.75,0.75,0.00041762082603591377
+e2/text_bandit/s2,e2,text_bandit,successive halving,0.75,0.75,0.75,1.1102230246251565e-16
+e2/text_bandit/s2,e2,text_bandit,LUCB,0.75,0.75,0.75,1.1102230246251565e-16
+e2/text_bandit/s2,e2,text_bandit,S1 screen (top quarter) + uniform,0.75,0.75,1.3501409580285317,1.1102230246251565e-16
+e2/text_bandit/s2,e2,text_bandit,S1 screen (top half) + halving,0.75,0.75,1.3501409580285317,1.1102230246251565e-16
+e2/text_bandit/s2,e2,text_bandit,uniform online,1.0,1.0,1.0,1.1102230246251565e-16
+e2/text_bandit/s2,e2,text_bandit,successive halving,1.0,1.0,1.0,1.1102230246251565e-16
+e2/text_bandit/s2,e2,text_bandit,LUCB,1.0,1.0,1.0,1.1102230246251565e-16
+e2/text_bandit/s2,e2,text_bandit,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,1.1102230246251565e-16
+e2/text_bandit/s2,e2,text_bandit,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,1.1102230246251565e-16
+e2/text_bandit/s3,e2,text_bandit,offline only (S1),0.0,0.0,0.6001409580285318,0.29574702261713925
+e2/text_bandit/s3,e2,text_bandit,uniform online,0.02,0.02,0.02,0.07471895168948878
+e2/text_bandit/s3,e2,text_bandit,successive halving,0.02,0.02,0.02,0.032349212217938544
+e2/text_bandit/s3,e2,text_bandit,LUCB,0.02,0.02,0.02,0.05620963440107318
+e2/text_bandit/s3,e2,text_bandit,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.281133085133869
+e2/text_bandit/s3,e2,text_bandit,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.05063714042999906
+e2/text_bandit/s3,e2,text_bandit,uniform online,0.05,0.05,0.05,0.028508805829908224
+e2/text_bandit/s3,e2,text_bandit,successive halving,0.05,0.05,0.05,0.025139691332964398
+e2/text_bandit/s3,e2,text_bandit,LUCB,0.05,0.05,0.05,0.030852550512048882
+e2/text_bandit/s3,e2,text_bandit,S1 screen (top quarter) + uniform,0.05,0.05,0.6501409580285319,0.27878759960257654
+e2/text_bandit/s3,e2,text_bandit,S1 screen (top half) + halving,0.05,0.05,0.6501409580285319,0.02575577776930113
+e2/text_bandit/s3,e2,text_bandit,uniform online,0.1,0.1,0.1,0.0056499723511660715
+e2/text_bandit/s3,e2,text_bandit,successive halving,0.1,0.1,0.1,0.006047961838984678
+e2/text_bandit/s3,e2,text_bandit,LUCB,0.1,0.1,0.1,0.009863025836450268
+e2/text_bandit/s3,e2,text_bandit,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,0.2780349891700126
+e2/text_bandit/s3,e2,text_bandit,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,0.012021217768438536
+e2/text_bandit/s3,e2,text_bandit,uniform online,0.2,0.2,0.2,0.004688274929691011
+e2/text_bandit/s3,e2,text_bandit,successive halving,0.2,0.2,0.2,0.0032830817522437883
+e2/text_bandit/s3,e2,text_bandit,LUCB,0.2,0.2,0.2,0.006889447082775363
+e2/text_bandit/s3,e2,text_bandit,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,0.2751264806570961
+e2/text_bandit/s3,e2,text_bandit,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,0.012021217768438536
+e2/text_bandit/s3,e2,text_bandit,uniform online,0.3,0.3,0.3,0.003846789685900298
+e2/text_bandit/s3,e2,text_bandit,successive halving,0.3,0.3,0.3,0.00024042435536869577
+e2/text_bandit/s3,e2,text_bandit,LUCB,0.3,0.3,0.3,0.005529760173481724
+e2/text_bandit/s3,e2,text_bandit,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,0.2744244268781163
+e2/text_bandit/s3,e2,text_bandit,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,0.012021217768438536
+e2/text_bandit/s3,e2,text_bandit,uniform online,0.5,0.5,0.5,0.004327638396637856
+e2/text_bandit/s3,e2,text_bandit,successive halving,0.5,0.5,0.5,-2.7755575615628914e-17
+e2/text_bandit/s3,e2,text_bandit,LUCB,0.5,0.5,0.5,-2.7755575615628914e-17
+e2/text_bandit/s3,e2,text_bandit,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,0.2744244268781163
+e2/text_bandit/s3,e2,text_bandit,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,0.012021217768438536
+e2/text_bandit/s3,e2,text_bandit,uniform online,0.75,0.75,0.75,0.002043607020634497
+e2/text_bandit/s3,e2,text_bandit,successive halving,0.75,0.75,0.75,-2.7755575615628914e-17
+e2/text_bandit/s3,e2,text_bandit,LUCB,0.75,0.75,0.75,-2.7755575615628914e-17
+e2/text_bandit/s3,e2,text_bandit,S1 screen (top quarter) + uniform,0.75,0.75,1.3501409580285317,0.2744244268781163
+e2/text_bandit/s3,e2,text_bandit,S1 screen (top half) + halving,0.75,0.75,1.3501409580285317,0.012021217768438536
+e2/text_bandit/s3,e2,text_bandit,uniform online,1.0,1.0,1.0,-2.7755575615628914e-17
+e2/text_bandit/s3,e2,text_bandit,successive halving,1.0,1.0,1.0,-2.7755575615628914e-17
+e2/text_bandit/s3,e2,text_bandit,LUCB,1.0,1.0,1.0,-2.7755575615628914e-17
+e2/text_bandit/s3,e2,text_bandit,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,0.2744244268781163
+e2/text_bandit/s3,e2,text_bandit,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,0.012021217768438536
+e2/text_bandit/s4,e2,text_bandit,offline only (S1),0.0,0.0,0.6001409580285318,0.0
+e2/text_bandit/s4,e2,text_bandit,uniform online,0.02,0.02,0.02,0.06079000997772099
+e2/text_bandit/s4,e2,text_bandit,successive halving,0.02,0.02,0.02,0.06243180899952189
+e2/text_bandit/s4,e2,text_bandit,LUCB,0.02,0.02,0.02,0.05125313042739113
+e2/text_bandit/s4,e2,text_bandit,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.008670681875877606
+e2/text_bandit/s4,e2,text_bandit,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.028571202721667688
+e2/text_bandit/s4,e2,text_bandit,uniform online,0.05,0.05,0.05,0.01471685899736433
+e2/text_bandit/s4,e2,text_bandit,successive halving,0.05,0.05,0.05,0.03451573746082115
+e2/text_bandit/s4,e2,text_bandit,LUCB,0.05,0.05,0.05,0.03131813836408068
+e2/text_bandit/s4,e2,text_bandit,S1 screen (top quarter) + uniform,0.05,0.05,0.6501409580285319,0.005438503101258929
+e2/text_bandit/s4,e2,text_bandit,S1 screen (top half) + halving,0.05,0.05,0.6501409580285319,0.008670681875877606
+e2/text_bandit/s4,e2,text_bandit,uniform online,0.1,0.1,0.1,0.01521126837020606
+e2/text_bandit/s4,e2,text_bandit,successive halving,0.1,0.1,0.1,0.012425240406815169
+e2/text_bandit/s4,e2,text_bandit,LUCB,0.1,0.1,0.1,0.01798823101477917
+e2/text_bandit/s4,e2,text_bandit,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,0.000988818745683434
+e2/text_bandit/s4,e2,text_bandit,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,0.0004944093728417309
+e2/text_bandit/s4,e2,text_bandit,uniform online,0.2,0.2,0.2,0.00296645623705033
+e2/text_bandit/s4,e2,text_bandit,successive halving,0.2,0.2,0.2,0.008111574193154253
+e2/text_bandit/s4,e2,text_bandit,LUCB,0.2,0.2,0.2,0.014527365404887138
+e2/text_bandit/s4,e2,text_bandit,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,0.0
+e2/text_bandit/s4,e2,text_bandit,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,0.0
+e2/text_bandit/s4,e2,text_bandit,uniform online,0.3,0.3,0.3,0.00296645623705033
+e2/text_bandit/s4,e2,text_bandit,successive halving,0.3,0.3,0.3,0.0
+e2/text_bandit/s4,e2,text_bandit,LUCB,0.3,0.3,0.3,0.000988818745683434
+e2/text_bandit/s4,e2,text_bandit,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,0.0
+e2/text_bandit/s4,e2,text_bandit,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,0.0
+e2/text_bandit/s4,e2,text_bandit,uniform online,0.5,0.5,0.5,0.0004944093728417309
+e2/text_bandit/s4,e2,text_bandit,successive halving,0.5,0.5,0.5,0.0
+e2/text_bandit/s4,e2,text_bandit,LUCB,0.5,0.5,0.5,0.0
+e2/text_bandit/s4,e2,text_bandit,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,0.0
+e2/text_bandit/s4,e2,text_bandit,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,0.0
+e2/text_bandit/s4,e2,text_bandit,uniform online,0.75,0.75,0.75,0.0
+e2/text_bandit/s4,e2,text_bandit,successive halving,0.75,0.75,0.75,0.0
+e2/text_bandit/s4,e2,text_bandit,LUCB,0.75,0.75,0.75,0.0
+e2/text_bandit/s4,e2,text_bandit,S1 screen (top quarter) + uniform,0.75,0.75,1.3501409580285317,0.0
+e2/text_bandit/s4,e2,text_bandit,S1 screen (top half) + halving,0.75,0.75,1.3501409580285317,0.0
+e2/text_bandit/s4,e2,text_bandit,uniform online,1.0,1.0,1.0,0.0
+e2/text_bandit/s4,e2,text_bandit,successive halving,1.0,1.0,1.0,0.0
+e2/text_bandit/s4,e2,text_bandit,LUCB,1.0,1.0,1.0,0.0
+e2/text_bandit/s4,e2,text_bandit,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,0.0
+e2/text_bandit/s4,e2,text_bandit,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,0.0
+e2/text_bandit/s5,e2,text_bandit,offline only (S1),0.0,0.0,0.6001409580285318,0.009417673300794141
+e2/text_bandit/s5,e2,text_bandit,uniform online,0.02,0.02,0.02,0.07294061635258883
+e2/text_bandit/s5,e2,text_bandit,successive halving,0.02,0.02,0.02,0.02934216212569607
+e2/text_bandit/s5,e2,text_bandit,LUCB,0.02,0.02,0.02,0.0570823855365217
+e2/text_bandit/s5,e2,text_bandit,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.004803013383405053
+e2/text_bandit/s5,e2,text_bandit,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.008161230418652382
+e2/text_bandit/s5,e2,text_bandit,uniform online,0.05,0.05,0.05,0.009662490911561919
+e2/text_bandit/s5,e2,text_bandit,successive halving,0.05,0.05,0.05,0.013565055524577235
+e2/text_bandit/s5,e2,text_bandit,LUCB,0.05,0.05,0.05,0.007522544445334803
+e2/text_bandit/s5,e2,text_bandit,S1 screen (top quarter) + uniform,0.05,0.05,0.6501409580285319,0.002636948524222374
+e2/text_bandit/s5,e2,text_bandit,S1 screen (top half) + halving,0.05,0.05,0.6501409580285319,0.002919478723246202
+e2/text_bandit/s5,e2,text_bandit,uniform online,0.1,0.1,0.1,0.004708836650397091
+e2/text_bandit/s5,e2,text_bandit,successive halving,0.1,0.1,0.1,0.001789357927150903
+e2/text_bandit/s5,e2,text_bandit,LUCB,0.1,0.1,0.1,0.005802216939748958
+e2/text_bandit/s5,e2,text_bandit,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,0.001789357927150903
+e2/text_bandit/s5,e2,text_bandit,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,0.0018835346601588504
+e2/text_bandit/s5,e2,text_bandit,uniform online,0.2,0.2,0.2,0.003107832189262083
+e2/text_bandit/s5,e2,text_bandit,successive halving,0.2,0.2,0.2,0.004218194770443648
+e2/text_bandit/s5,e2,text_bandit,LUCB,0.2,0.2,0.2,0.0021660648591826787
+e2/text_bandit/s5,e2,text_bandit,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,0.0003767069320317895
+e2/text_bandit/s5,e2,text_bandit,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,9.417673300796126e-05
+e2/text_bandit/s5,e2,text_bandit,uniform online,0.3,0.3,0.3,0.0021660648591826787
+e2/text_bandit/s5,e2,text_bandit,successive halving,0.3,0.3,0.3,1.3877787807814457e-17
+e2/text_bandit/s5,e2,text_bandit,LUCB,0.3,0.3,0.3,1.3877787807814457e-17
+e2/text_bandit/s5,e2,text_bandit,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,1.3877787807814457e-17
+e2/text_bandit/s5,e2,text_bandit,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,1.3877787807814457e-17
+e2/text_bandit/s5,e2,text_bandit,uniform online,0.5,0.5,0.5,0.0010359440630873656
+e2/text_bandit/s5,e2,text_bandit,successive halving,0.5,0.5,0.5,1.3877787807814457e-17
+e2/text_bandit/s5,e2,text_bandit,LUCB,0.5,0.5,0.5,1.3877787807814457e-17
+e2/text_bandit/s5,e2,text_bandit,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,1.3877787807814457e-17
+e2/text_bandit/s5,e2,text_bandit,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,1.3877787807814457e-17
+e2/text_bandit/s5,e2,text_bandit,uniform online,0.75,0.75,0.75,0.0003767069320317895
+e2/text_bandit/s5,e2,text_bandit,successive halving,0.75,0.75,0.75,1.3877787807814457e-17
+e2/text_bandit/s5,e2,text_bandit,LUCB,0.75,0.75,0.75,1.3877787807814457e-17
+e2/text_bandit/s5,e2,text_bandit,S1 screen (top quarter) + uniform,0.75,0.75,1.3501409580285317,1.3877787807814457e-17
+e2/text_bandit/s5,e2,text_bandit,S1 screen (top half) + halving,0.75,0.75,1.3501409580285317,1.3877787807814457e-17
+e2/text_bandit/s5,e2,text_bandit,uniform online,1.0,1.0,1.0,1.3877787807814457e-17
+e2/text_bandit/s5,e2,text_bandit,successive halving,1.0,1.0,1.0,1.3877787807814457e-17
+e2/text_bandit/s5,e2,text_bandit,LUCB,1.0,1.0,1.0,1.3877787807814457e-17
+e2/text_bandit/s5,e2,text_bandit,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,1.3877787807814457e-17
+e2/text_bandit/s5,e2,text_bandit,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,1.3877787807814457e-17
+zoo/clinic,zoo,clinic,offline only (S1),0.0,0.0,0.6001409580285318,0.0
+zoo/clinic,zoo,clinic,uniform online,0.02,0.02,0.02,0.09553025929798295
+zoo/clinic,zoo,clinic,successive halving,0.02,0.02,0.02,0.04131700962331905
+zoo/clinic,zoo,clinic,LUCB,0.02,0.02,0.02,0.08209901170653247
+zoo/clinic,zoo,clinic,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.01856512612749983
+zoo/clinic,zoo,clinic,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.028776689192437088
+zoo/clinic,zoo,clinic,uniform online,0.05,0.049777777777777775,0.049777777777777775,0.02472056942315365
+zoo/clinic,zoo,clinic,successive halving,0.05,0.049777777777777775,0.049777777777777775,0.020744022163306758
+zoo/clinic,zoo,clinic,LUCB,0.05,0.049777777777777775,0.049777777777777775,0.018458213534079282
+zoo/clinic,zoo,clinic,S1 screen (top quarter) + uniform,0.05,0.049777777777777775,0.6499187358063097,0.011751537735244288
+zoo/clinic,zoo,clinic,S1 screen (top half) + halving,0.05,0.049777777777777775,0.6499187358063097,0.015698915869562263
+zoo/clinic,zoo,clinic,uniform online,0.1,0.1,0.1,0.017820379401880387
+zoo/clinic,zoo,clinic,successive halving,0.1,0.1,0.1,0.008902680102457788
+zoo/clinic,zoo,clinic,LUCB,0.1,0.1,0.1,0.011988678423941551
+zoo/clinic,zoo,clinic,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,0.007122144081966222
+zoo/clinic,zoo,clinic,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,0.00819046569426117
+zoo/clinic,zoo,clinic,uniform online,0.2,0.2,0.2,0.011395430531145972
+zoo/clinic,zoo,clinic,successive halving,0.2,0.2,0.2,0.0017805360204914966
+zoo/clinic,zoo,clinic,LUCB,0.2,0.2,0.2,0.0028488576327864445
+zoo/clinic,zoo,clinic,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,0.0021366432245898126
+zoo/clinic,zoo,clinic,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,0.0003561072040982466
+zoo/clinic,zoo,clinic,uniform online,0.3,0.3,0.3,0.008546572898359486
+zoo/clinic,zoo,clinic,successive halving,0.3,0.3,0.3,-5.551115123125783e-17
+zoo/clinic,zoo,clinic,LUCB,0.3,0.3,0.3,-5.551115123125783e-17
+zoo/clinic,zoo,clinic,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,-5.551115123125783e-17
+zoo/clinic,zoo,clinic,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,-5.551115123125783e-17
+zoo/clinic,zoo,clinic,uniform online,0.5,0.5,0.5,0.008902680102457788
+zoo/clinic,zoo,clinic,successive halving,0.5,0.5,0.5,-5.551115123125783e-17
+zoo/clinic,zoo,clinic,LUCB,0.5,0.5,0.5,-5.551115123125783e-17
+zoo/clinic,zoo,clinic,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,-5.551115123125783e-17
+zoo/clinic,zoo,clinic,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,-5.551115123125783e-17
+zoo/clinic,zoo,clinic,uniform online,0.75,0.7502222222222222,0.7502222222222222,0.0014244288163931806
+zoo/clinic,zoo,clinic,successive halving,0.75,0.7502222222222222,0.7502222222222222,-5.551115123125783e-17
+zoo/clinic,zoo,clinic,LUCB,0.75,0.7502222222222222,0.7502222222222222,-5.551115123125783e-17
+zoo/clinic,zoo,clinic,S1 screen (top quarter) + uniform,0.75,0.7502222222222222,1.350363180250754,-5.551115123125783e-17
+zoo/clinic,zoo,clinic,S1 screen (top half) + halving,0.75,0.7502222222222222,1.350363180250754,-5.551115123125783e-17
+zoo/clinic,zoo,clinic,uniform online,1.0,1.0,1.0,-5.551115123125783e-17
+zoo/clinic,zoo,clinic,successive halving,1.0,1.0,1.0,-5.551115123125783e-17
+zoo/clinic,zoo,clinic,LUCB,1.0,1.0,1.0,-5.551115123125783e-17
+zoo/clinic,zoo,clinic,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,-5.551115123125783e-17
+zoo/clinic,zoo,clinic,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,-5.551115123125783e-17
+zoo/clinic_heldout,zoo,clinic_heldout,offline only (S1),0.0,0.0,0.6001409580285318,0.015476593157193824
+zoo/clinic_heldout,zoo,clinic_heldout,uniform online,0.02,0.02,0.02,0.10485741593094325
+zoo/clinic_heldout,zoo,clinic_heldout,successive halving,0.02,0.02,0.02,0.07906639167716692
+zoo/clinic_heldout,zoo,clinic_heldout,LUCB,0.02,0.02,0.02,0.09977670025664662
+zoo/clinic_heldout,zoo,clinic_heldout,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.015105260349643962
+zoo/clinic_heldout,zoo,clinic_heldout,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.06077416038430941
+zoo/clinic_heldout,zoo,clinic_heldout,uniform online,0.05,0.049777777777777775,0.049777777777777775,0.07818354099644828
+zoo/clinic_heldout,zoo,clinic_heldout,successive halving,0.05,0.049777777777777775,0.049777777777777775,0.034870139286980545
+zoo/clinic_heldout,zoo,clinic_heldout,LUCB,0.05,0.049777777777777775,0.049777777777777775,0.03891074305788003
+zoo/clinic_heldout,zoo,clinic_heldout,S1 screen (top quarter) + uniform,0.05,0.049777777777777775,0.6499187358063097,0.0012381274525755381
+zoo/clinic_heldout,zoo,clinic_heldout,S1 screen (top half) + halving,0.05,0.049777777777777775,0.6499187358063097,0.02031373107822501
+zoo/clinic_heldout,zoo,clinic_heldout,uniform online,0.1,0.1,0.1,0.032863356155526796
+zoo/clinic_heldout,zoo,clinic_heldout,successive halving,0.1,0.1,0.1,0.010466908249884194
+zoo/clinic_heldout,zoo,clinic_heldout,LUCB,0.1,0.1,0.1,0.013446511914401355
+zoo/clinic_heldout,zoo,clinic_heldout,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,5.551115123125783e-17
+zoo/clinic_heldout,zoo,clinic_heldout,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,0.0026489319198497174
+zoo/clinic_heldout,zoo,clinic_heldout,uniform online,0.2,0.2,0.2,0.00234094200583862
+zoo/clinic_heldout,zoo,clinic_heldout,successive halving,0.2,0.2,0.2,0.00015476593157195961
+zoo/clinic_heldout,zoo,clinic_heldout,LUCB,0.2,0.2,0.2,0.00015476593157195961
+zoo/clinic_heldout,zoo,clinic_heldout,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,5.551115123125783e-17
+zoo/clinic_heldout,zoo,clinic_heldout,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,0.00015476593157195961
+zoo/clinic_heldout,zoo,clinic_heldout,uniform online,0.3,0.3,0.3,5.551115123125783e-17
+zoo/clinic_heldout,zoo,clinic_heldout,successive halving,0.3,0.3,0.3,5.551115123125783e-17
+zoo/clinic_heldout,zoo,clinic_heldout,LUCB,0.3,0.3,0.3,5.551115123125783e-17
+zoo/clinic_heldout,zoo,clinic_heldout,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,5.551115123125783e-17
+zoo/clinic_heldout,zoo,clinic_heldout,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,5.551115123125783e-17
+zoo/clinic_heldout,zoo,clinic_heldout,uniform online,0.5,0.5,0.5,5.551115123125783e-17
+zoo/clinic_heldout,zoo,clinic_heldout,successive halving,0.5,0.5,0.5,5.551115123125783e-17
+zoo/clinic_heldout,zoo,clinic_heldout,LUCB,0.5,0.5,0.5,5.551115123125783e-17
+zoo/clinic_heldout,zoo,clinic_heldout,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,5.551115123125783e-17
+zoo/clinic_heldout,zoo,clinic_heldout,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,5.551115123125783e-17
+zoo/clinic_heldout,zoo,clinic_heldout,uniform online,0.75,0.7502222222222222,0.7502222222222222,5.551115123125783e-17
+zoo/clinic_heldout,zoo,clinic_heldout,successive halving,0.75,0.7502222222222222,0.7502222222222222,5.551115123125783e-17
+zoo/clinic_heldout,zoo,clinic_heldout,LUCB,0.75,0.7502222222222222,0.7502222222222222,5.551115123125783e-17
+zoo/clinic_heldout,zoo,clinic_heldout,S1 screen (top quarter) + uniform,0.75,0.7502222222222222,1.350363180250754,5.551115123125783e-17
+zoo/clinic_heldout,zoo,clinic_heldout,S1 screen (top half) + halving,0.75,0.7502222222222222,1.350363180250754,5.551115123125783e-17
+zoo/clinic_heldout,zoo,clinic_heldout,uniform online,1.0,1.0,1.0,5.551115123125783e-17
+zoo/clinic_heldout,zoo,clinic_heldout,successive halving,1.0,1.0,1.0,5.551115123125783e-17
+zoo/clinic_heldout,zoo,clinic_heldout,LUCB,1.0,1.0,1.0,5.551115123125783e-17
+zoo/clinic_heldout,zoo,clinic_heldout,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,5.551115123125783e-17
+zoo/clinic_heldout,zoo,clinic_heldout,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,5.551115123125783e-17
+zoo/faultloc,zoo,faultloc,offline only (S1),0.0,0.0,0.6001409580285318,0.04480621074880842
+zoo/faultloc,zoo,faultloc,uniform online,0.02,0.02,0.02,0.1131446886939097
+zoo/faultloc,zoo,faultloc,successive halving,0.02,0.02,0.02,0.07228488956607143
+zoo/faultloc,zoo,faultloc,LUCB,0.02,0.02,0.02,0.09049884466061109
+zoo/faultloc,zoo,faultloc,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.029405157949702415
+zoo/faultloc,zoo,faultloc,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.0803073719959776
+zoo/faultloc,zoo,faultloc,uniform online,0.05,0.049777777777777775,0.049777777777777775,0.05381321845985232
+zoo/faultloc,zoo,faultloc,successive halving,0.05,0.049777777777777775,0.049777777777777775,0.0646465836776009
+zoo/faultloc,zoo,faultloc,LUCB,0.05,0.049777777777777775,0.049777777777777775,0.033488201934057465
+zoo/faultloc,zoo,faultloc,S1 screen (top quarter) + uniform,0.05,0.049777777777777775,0.6499187358063097,0.014786049547106828
+zoo/faultloc,zoo,faultloc,S1 screen (top half) + halving,0.05,0.049777777777777775,0.6499187358063097,0.023135715681695812
+zoo/faultloc,zoo,faultloc,uniform online,0.1,0.1,0.1,0.02107770091187161
+zoo/faultloc,zoo,faultloc,successive halving,0.1,0.1,0.1,0.012545739009666379
+zoo/faultloc,zoo,faultloc,LUCB,0.1,0.1,0.1,0.02213733903453244
+zoo/faultloc,zoo,faultloc,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,0.0152341116545949
+zoo/faultloc,zoo,faultloc,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,0.010753490579714059
+zoo/faultloc,zoo,faultloc,uniform online,0.2,0.2,0.2,0.013441863224642525
+zoo/faultloc,zoo,faultloc,successive halving,0.2,0.2,0.2,0.011118082114946526
+zoo/faultloc,zoo,faultloc,LUCB,0.2,0.2,0.2,0.012097676902178306
+zoo/faultloc,zoo,faultloc,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,0.00672093161232129
+zoo/faultloc,zoo,faultloc,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,0.002688372644928494
+zoo/faultloc,zoo,faultloc,uniform online,0.3,0.3,0.3,0.013889925332130681
+zoo/faultloc,zoo,faultloc,successive halving,0.3,0.3,0.3,0.0
+zoo/faultloc,zoo,faultloc,LUCB,0.3,0.3,0.3,0.0
+zoo/faultloc,zoo,faultloc,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,0.0
+zoo/faultloc,zoo,faultloc,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,0.0
+zoo/faultloc,zoo,faultloc,uniform online,0.5,0.5,0.5,0.014337987439618727
+zoo/faultloc,zoo,faultloc,successive halving,0.5,0.5,0.5,0.0
+zoo/faultloc,zoo,faultloc,LUCB,0.5,0.5,0.5,0.0
+zoo/faultloc,zoo,faultloc,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,0.0
+zoo/faultloc,zoo,faultloc,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,0.0
+zoo/faultloc,zoo,faultloc,uniform online,0.75,0.7502222222222222,0.7502222222222222,0.006272869504833217
+zoo/faultloc,zoo,faultloc,successive halving,0.75,0.7502222222222222,0.7502222222222222,0.0
+zoo/faultloc,zoo,faultloc,LUCB,0.75,0.7502222222222222,0.7502222222222222,0.0
+zoo/faultloc,zoo,faultloc,S1 screen (top quarter) + uniform,0.75,0.7502222222222222,1.350363180250754,0.0
+zoo/faultloc,zoo,faultloc,S1 screen (top half) + halving,0.75,0.7502222222222222,1.350363180250754,0.0
+zoo/faultloc,zoo,faultloc,uniform online,1.0,1.0,1.0,0.0
+zoo/faultloc,zoo,faultloc,successive halving,1.0,1.0,1.0,0.0
+zoo/faultloc,zoo,faultloc,LUCB,1.0,1.0,1.0,0.0
+zoo/faultloc,zoo,faultloc,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,0.0
+zoo/faultloc,zoo,faultloc,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,0.0
+zoo/text_bandit,zoo,text_bandit,offline only (S1),0.0,0.0,0.6001409580285318,0.0
+zoo/text_bandit,zoo,text_bandit,uniform online,0.02,0.02,0.02,0.10874285617848714
+zoo/text_bandit,zoo,text_bandit,successive halving,0.02,0.02,0.02,0.09114538980017353
+zoo/text_bandit,zoo,text_bandit,LUCB,0.02,0.02,0.02,0.08498534151203027
+zoo/text_bandit,zoo,text_bandit,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.03471691145813213
+zoo/text_bandit,zoo,text_bandit,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.05639619958179273
+zoo/text_bandit,zoo,text_bandit,uniform online,0.05,0.049777777777777775,0.049777777777777775,0.06025645487685263
+zoo/text_bandit,zoo,text_bandit,successive halving,0.05,0.049777777777777775,0.049777777777777775,0.04868602236592659
+zoo/text_bandit,zoo,text_bandit,LUCB,0.05,0.049777777777777775,0.049777777777777775,0.0387212330384836
+zoo/text_bandit,zoo,text_bandit,S1 screen (top quarter) + uniform,0.05,0.049777777777777775,0.6499187358063097,0.009691378985668825
+zoo/text_bandit,zoo,text_bandit,S1 screen (top half) + halving,0.05,0.049777777777777775,0.6499187358063097,0.025069974462152173
+zoo/text_bandit,zoo,text_bandit,uniform online,0.1,0.1,0.1,0.02849669396185736
+zoo/text_bandit,zoo,text_bandit,successive halving,0.1,0.1,0.1,0.0073610742670466855
+zoo/text_bandit,zoo,text_bandit,LUCB,0.1,0.1,0.1,0.012473805649076936
+zoo/text_bandit,zoo,text_bandit,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,0.0034377221137522618
+zoo/text_bandit,zoo,text_bandit,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,0.0082286140506177
+zoo/text_bandit,zoo,text_bandit,uniform online,0.2,0.2,0.2,0.00833820916255551
+zoo/text_bandit,zoo,text_bandit,successive halving,0.2,0.2,0.2,0.0030334399618481556
+zoo/text_bandit,zoo,text_bandit,LUCB,0.2,0.2,0.2,0.0017188610568761309
+zoo/text_bandit,zoo,text_bandit,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,5.551115123125783e-17
+zoo/text_bandit,zoo,text_bandit,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,0.00018284561688142187
+zoo/text_bandit,zoo,text_bandit,uniform online,0.3,0.3,0.3,0.006692598610622991
+zoo/text_bandit,zoo,text_bandit,successive halving,0.3,0.3,0.3,0.00018284561688142187
+zoo/text_bandit,zoo,text_bandit,LUCB,0.3,0.3,0.3,5.551115123125783e-17
+zoo/text_bandit,zoo,text_bandit,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,5.551115123125783e-17
+zoo/text_bandit,zoo,text_bandit,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,5.551115123125783e-17
+zoo/text_bandit,zoo,text_bandit,uniform online,0.5,0.5,0.5,0.00018284561688142187
+zoo/text_bandit,zoo,text_bandit,successive halving,0.5,0.5,0.5,0.0013531698231133704
+zoo/text_bandit,zoo,text_bandit,LUCB,0.5,0.5,0.5,5.551115123125783e-17
+zoo/text_bandit,zoo,text_bandit,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,5.551115123125783e-17
+zoo/text_bandit,zoo,text_bandit,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,5.551115123125783e-17
+zoo/text_bandit,zoo,text_bandit,uniform online,0.75,0.7502222222222222,0.7502222222222222,5.551115123125783e-17
+zoo/text_bandit,zoo,text_bandit,successive halving,0.75,0.7502222222222222,0.7502222222222222,5.551115123125783e-17
+zoo/text_bandit,zoo,text_bandit,LUCB,0.75,0.7502222222222222,0.7502222222222222,5.551115123125783e-17
+zoo/text_bandit,zoo,text_bandit,S1 screen (top quarter) + uniform,0.75,0.7502222222222222,1.350363180250754,5.551115123125783e-17
+zoo/text_bandit,zoo,text_bandit,S1 screen (top half) + halving,0.75,0.7502222222222222,1.350363180250754,5.551115123125783e-17
+zoo/text_bandit,zoo,text_bandit,uniform online,1.0,1.0,1.0,5.551115123125783e-17
+zoo/text_bandit,zoo,text_bandit,successive halving,1.0,1.0,1.0,5.551115123125783e-17
+zoo/text_bandit,zoo,text_bandit,LUCB,1.0,1.0,1.0,5.551115123125783e-17
+zoo/text_bandit,zoo,text_bandit,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,5.551115123125783e-17
+zoo/text_bandit,zoo,text_bandit,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,5.551115123125783e-17
+olmo3_stages/clinic,olmo3_stages,clinic,offline only (S1),0.0,0.0,0.6001409580285318,0.0031225535615898026
+olmo3_stages/clinic,olmo3_stages,clinic,uniform online,0.02,0.02,0.02,0.004485224864937132
+olmo3_stages/clinic,olmo3_stages,clinic,successive halving,0.02,0.02,0.02,0.004918127538365569
+olmo3_stages/clinic,olmo3_stages,clinic,LUCB,0.02,0.02,0.02,0.005677491802791812
+olmo3_stages/clinic,olmo3_stages,clinic,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.0016549533876425992
+olmo3_stages/clinic,olmo3_stages,clinic,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.0012490214246359543
+olmo3_stages/clinic,olmo3_stages,clinic,uniform online,0.05,0.051111111111111114,0.051111111111111114,0.005088461451283943
+olmo3_stages/clinic,olmo3_stages,clinic,successive halving,0.05,0.051111111111111114,0.051111111111111114,0.004631401133372015
+olmo3_stages/clinic,olmo3_stages,clinic,LUCB,0.05,0.051111111111111114,0.051111111111111114,0.005065745566056434
+olmo3_stages/clinic,olmo3_stages,clinic,S1 screen (top quarter) + uniform,0.05,0.051111111111111114,0.651252069139643,0.0010616682109405584
+olmo3_stages/clinic,olmo3_stages,clinic,S1 screen (top half) + halving,0.05,0.051111111111111114,0.651252069139643,0.001092893746556467
+olmo3_stages/clinic,olmo3_stages,clinic,uniform online,0.1,0.1,0.1,0.005722923573246497
+olmo3_stages/clinic,olmo3_stages,clinic,successive halving,0.1,0.1,0.1,0.004497989340519981
+olmo3_stages/clinic,olmo3_stages,clinic,LUCB,0.1,0.1,0.1,0.004319145777212985
+olmo3_stages/clinic,olmo3_stages,clinic,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,0.0012490214246358988
+olmo3_stages/clinic,olmo3_stages,clinic,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,0.0011865703534041927
+olmo3_stages/clinic,olmo3_stages,clinic,uniform online,0.2,0.2,0.2,0.0051821380581316134
+olmo3_stages/clinic,olmo3_stages,clinic,successive halving,0.2,0.2,0.2,0.003855017568168695
+olmo3_stages/clinic,olmo3_stages,clinic,LUCB,0.2,0.2,0.2,0.005342520561405217
+olmo3_stages/clinic,olmo3_stages,clinic,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,0.0007494128547815837
+olmo3_stages/clinic,olmo3_stages,clinic,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,0.000874314997245218
+olmo3_stages/clinic,olmo3_stages,clinic,uniform online,0.3,0.3,0.3,0.0056562176768205075
+olmo3_stages/clinic,olmo3_stages,clinic,successive halving,0.3,0.3,0.3,0.003434879370323163
+olmo3_stages/clinic,olmo3_stages,clinic,LUCB,0.3,0.3,0.3,0.004283665416402849
+olmo3_stages/clinic,olmo3_stages,clinic,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,0.0008743149972451625
+olmo3_stages/clinic,olmo3_stages,clinic,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,0.0007494128547815837
+olmo3_stages/clinic,olmo3_stages,clinic,uniform online,0.5,0.5,0.5,0.005021755554857843
+olmo3_stages/clinic,olmo3_stages,clinic,successive halving,0.5,0.5,0.5,0.004052322191508806
+olmo3_stages/clinic,olmo3_stages,clinic,LUCB,0.5,0.5,0.5,0.004466763804904017
+olmo3_stages/clinic,olmo3_stages,clinic,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,0.0002498042849272686
+olmo3_stages/clinic,olmo3_stages,clinic,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,0.0003122553561590302
+olmo3_stages/clinic,olmo3_stages,clinic,uniform online,0.75,0.7511111111111111,0.7511111111111111,0.0035654780972372846
+olmo3_stages/clinic,olmo3_stages,clinic,successive halving,0.75,0.7511111111111111,0.7511111111111111,0.0021489358256209234
+olmo3_stages/clinic,olmo3_stages,clinic,LUCB,0.75,0.7511111111111111,0.7511111111111111,0.004229723995559542
+olmo3_stages/clinic,olmo3_stages,clinic,S1 screen (top quarter) + uniform,0.75,0.7511111111111111,1.351252069139643,5.551115123125783e-17
+olmo3_stages/clinic,olmo3_stages,clinic,S1 screen (top half) + halving,0.75,0.7511111111111111,1.351252069139643,5.551115123125783e-17
+olmo3_stages/clinic,olmo3_stages,clinic,uniform online,1.0,1.0,1.0,5.551115123125783e-17
+olmo3_stages/clinic,olmo3_stages,clinic,successive halving,1.0,1.0,1.0,0.0013271204899629185
+olmo3_stages/clinic,olmo3_stages,clinic,LUCB,1.0,1.0,1.0,0.0015684151245015654
+olmo3_stages/clinic,olmo3_stages,clinic,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,5.551115123125783e-17
+olmo3_stages/clinic,olmo3_stages,clinic,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,5.551115123125783e-17
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,offline only (S1),0.0,0.0,0.6001409580285318,0.0
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,uniform online,0.02,0.02,0.02,0.031424579867517344
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,successive halving,0.02,0.02,0.02,0.03110370057742473
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,LUCB,0.02,0.02,0.02,0.03190215461843515
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.006653783675087066
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.01037990253313592
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,uniform online,0.05,0.051111111111111114,0.051111111111111114,0.02055587003079995
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,successive halving,0.05,0.051111111111111114,0.051111111111111114,0.01751874932758324
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,LUCB,0.05,0.051111111111111114,0.051111111111111114,0.032700608659445574
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,S1 screen (top quarter) + uniform,0.05,0.051111111111111114,0.651252069139643,0.007718389063101072
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,S1 screen (top half) + halving,0.05,0.051111111111111114,0.651252069139643,0.009049145798118441
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,uniform online,0.1,0.1,0.1,0.013737902526445245
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,successive halving,0.1,0.1,0.1,0.011448252105371148
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,LUCB,0.1,0.1,0.1,0.02103344478171776
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,0.007186086369094125
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,0.01037990253313592
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,uniform online,0.2,0.2,0.2,0.007612677361143905
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,successive halving,0.2,0.2,0.2,0.007773117006190322
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,LUCB,0.2,0.2,0.2,0.018689066417554412
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,0.006653783675087177
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,0.008516843104111604
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,uniform online,0.3,0.3,0.3,0.0061214809810801185
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,successive halving,0.3,0.3,0.3,0.0061214809810802295
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,LUCB,0.3,0.3,0.3,0.014160749334273914
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,0.004524572899059165
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,0.004258421552055691
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,uniform online,0.5,0.5,0.5,0.003193816164041796
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,successive halving,0.5,0.5,0.5,0.003193816164041796
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,LUCB,0.5,0.5,0.5,0.012829992599256546
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,0.0007984540410104213
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,0.0005323026940069475
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,uniform online,0.75,0.7511111111111111,0.7511111111111111,0.0013307567350173688
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,successive halving,0.75,0.7511111111111111,0.7511111111111111,0.0
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,LUCB,0.75,0.7511111111111111,0.7511111111111111,0.005589178287073171
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,S1 screen (top quarter) + uniform,0.75,0.7511111111111111,1.351252069139643,0.0
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,S1 screen (top half) + halving,0.75,0.7511111111111111,1.351252069139643,0.0
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,uniform online,1.0,1.0,1.0,0.0
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,successive halving,1.0,1.0,1.0,0.0
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,LUCB,1.0,1.0,1.0,0.0
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,0.0
+olmo3_stages/clinic_heldout,olmo3_stages,clinic_heldout,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,0.0
+olmo3_stages/faultloc,olmo3_stages,faultloc,offline only (S1),0.0,0.0,0.6001409580285318,0.0
+olmo3_stages/faultloc,olmo3_stages,faultloc,uniform online,0.02,0.02,0.02,0.02528830905830226
+olmo3_stages/faultloc,olmo3_stages,faultloc,successive halving,0.02,0.02,0.02,0.02198949591917454
+olmo3_stages/faultloc,olmo3_stages,faultloc,LUCB,0.02,0.02,0.02,0.02891451131301137
+olmo3_stages/faultloc,olmo3_stages,faultloc,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.012403298659090178
+olmo3_stages/faultloc,olmo3_stages,faultloc,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.012403298659090178
+olmo3_stages/faultloc,olmo3_stages,faultloc,uniform online,0.05,0.051111111111111114,0.051111111111111114,0.0166063193785827
+olmo3_stages/faultloc,olmo3_stages,faultloc,successive halving,0.05,0.051111111111111114,0.051111111111111114,0.020085974033783538
+olmo3_stages/faultloc,olmo3_stages,faultloc,LUCB,0.05,0.051111111111111114,0.051111111111111114,0.0325750074842851
+olmo3_stages/faultloc,olmo3_stages,faultloc,S1 screen (top quarter) + uniform,0.05,0.051111111111111114,0.651252069139643,0.011025154363635714
+olmo3_stages/faultloc,olmo3_stages,faultloc,S1 screen (top half) + halving,0.05,0.051111111111111114,0.651252069139643,0.009991546142044894
+olmo3_stages/faultloc,olmo3_stages,faultloc,uniform online,0.1,0.1,0.1,0.014849345092700084
+olmo3_stages/faultloc,olmo3_stages,faultloc,successive halving,0.1,0.1,0.1,0.017657074558455776
+olmo3_stages/faultloc,olmo3_stages,faultloc,LUCB,0.1,0.1,0.1,0.024401248436219825
+olmo3_stages/faultloc,olmo3_stages,faultloc,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,0.00964701006818125
+olmo3_stages/faultloc,olmo3_stages,faultloc,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,0.010336082215908426
+olmo3_stages/faultloc,olmo3_stages,faultloc,uniform online,0.2,0.2,0.2,0.007941476657145397
+olmo3_stages/faultloc,olmo3_stages,faultloc,successive halving,0.2,0.2,0.2,0.00585711325568139
+olmo3_stages/faultloc,olmo3_stages,faultloc,LUCB,0.2,0.2,0.2,0.016244636346436803
+olmo3_stages/faultloc,olmo3_stages,faultloc,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,0.004478968960227037
+olmo3_stages/faultloc,olmo3_stages,faultloc,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,0.004823505034090569
+olmo3_stages/faultloc,olmo3_stages,faultloc,uniform online,0.3,0.3,0.3,0.0031008246647725723
+olmo3_stages/faultloc,olmo3_stages,faultloc,successive halving,0.3,0.3,0.3,0.004134432886363393
+olmo3_stages/faultloc,olmo3_stages,faultloc,LUCB,0.3,0.3,0.3,0.012420445617372433
+olmo3_stages/faultloc,olmo3_stages,faultloc,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,0.0013781442954545753
+olmo3_stages/faultloc,olmo3_stages,faultloc,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,0.0031008246647725723
+olmo3_stages/faultloc,olmo3_stages,faultloc,uniform online,0.5,0.5,0.5,0.0013781442954545753
+olmo3_stages/faultloc,olmo3_stages,faultloc,successive halving,0.5,0.5,0.5,0.0006890721477272876
+olmo3_stages/faultloc,olmo3_stages,faultloc,LUCB,0.5,0.5,0.5,0.003789896812499749
+olmo3_stages/faultloc,olmo3_stages,faultloc,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,0.0
+olmo3_stages/faultloc,olmo3_stages,faultloc,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,0.0
+olmo3_stages/faultloc,olmo3_stages,faultloc,uniform online,0.75,0.7511111111111111,0.7511111111111111,0.0
+olmo3_stages/faultloc,olmo3_stages,faultloc,successive halving,0.75,0.7511111111111111,0.7511111111111111,0.0
+olmo3_stages/faultloc,olmo3_stages,faultloc,LUCB,0.75,0.7511111111111111,0.7511111111111111,0.002067216443181752
+olmo3_stages/faultloc,olmo3_stages,faultloc,S1 screen (top quarter) + uniform,0.75,0.7511111111111111,1.351252069139643,0.0
+olmo3_stages/faultloc,olmo3_stages,faultloc,S1 screen (top half) + halving,0.75,0.7511111111111111,1.351252069139643,0.0
+olmo3_stages/faultloc,olmo3_stages,faultloc,uniform online,1.0,1.0,1.0,0.0
+olmo3_stages/faultloc,olmo3_stages,faultloc,successive halving,1.0,1.0,1.0,0.0
+olmo3_stages/faultloc,olmo3_stages,faultloc,LUCB,1.0,1.0,1.0,0.0
+olmo3_stages/faultloc,olmo3_stages,faultloc,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,0.0
+olmo3_stages/faultloc,olmo3_stages,faultloc,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,0.0
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,offline only (S1),0.0,0.0,0.6001409580285318,0.0
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,uniform online,0.02,0.02,0.02,0.0056625651703791635
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,successive halving,0.02,0.02,0.02,0.009257777087488317
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,LUCB,0.02,0.02,0.02,0.009584819419080126
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.004228537118256548
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.002950142175527859
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,uniform online,0.05,0.051111111111111114,0.051111111111111114,0.004349888383210931
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,successive halving,0.05,0.051111111111111114,0.051111111111111114,0.006673466548793028
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,LUCB,0.05,0.051111111111111114,0.051111111111111114,0.005561973367461059
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,S1 screen (top quarter) + uniform,0.05,0.051111111111111114,0.651252069139643,0.002556789885457489
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,S1 screen (top half) + halving,0.05,0.051111111111111114,0.651252069139643,0.0021634375953871188
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,uniform online,0.1,0.1,0.1,0.00353566314983228
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,successive halving,0.1,0.1,0.1,0.003828423636984435
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,LUCB,0.1,0.1,0.1,0.006085691844088026
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,0.0010817187976935871
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,0.0014750710877639572
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,uniform online,0.2,0.2,0.2,0.0019965358339904538
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,successive halving,0.2,0.2,0.2,0.0017998596889551854
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,LUCB,0.2,0.2,0.2,0.004907888704277497
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,0.0004916903625880598
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,0.0001966761450352683
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,uniform online,0.3,0.3,0.3,0.000688366507623217
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,successive halving,0.3,0.3,0.3,0.0005900284351056384
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,LUCB,0.3,0.3,0.3,0.0028815784866486616
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,0.0
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,0.0001966761450352683
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,uniform online,0.5,0.5,0.5,0.0
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,successive halving,0.5,0.5,0.5,0.0001966761450352683
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,LUCB,0.5,0.5,0.5,0.0019965358339903427
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,0.0
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,0.0
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,uniform online,0.75,0.7511111111111111,0.7511111111111111,0.0
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,successive halving,0.75,0.7511111111111111,0.7511111111111111,0.0
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,LUCB,0.75,0.7511111111111111,0.7511111111111111,9.833807251763416e-05
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,S1 screen (top quarter) + uniform,0.75,0.7511111111111111,1.351252069139643,0.0
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,S1 screen (top half) + halving,0.75,0.7511111111111111,1.351252069139643,0.0
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,uniform online,1.0,1.0,1.0,0.0
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,successive halving,1.0,1.0,1.0,0.0
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,LUCB,1.0,1.0,1.0,0.0
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,0.0
+olmo3_stages/text_bandit,olmo3_stages,text_bandit,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,0.0
+olmo2_stages/clinic,olmo2_stages,clinic,offline only (S1),0.0,0.0,0.6001409580285318,0.0
+olmo2_stages/clinic,olmo2_stages,clinic,uniform online,0.02,0.02,0.02,0.010479935404570928
+olmo2_stages/clinic,olmo2_stages,clinic,successive halving,0.02,0.02,0.02,0.009719190327951766
+olmo2_stages/clinic,olmo2_stages,clinic,LUCB,0.02,0.02,0.02,0.010355306368407202
+olmo2_stages/clinic,olmo2_stages,clinic,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.002557435021458554
+olmo2_stages/clinic,olmo2_stages,clinic,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.003523577140676304
+olmo2_stages/clinic,olmo2_stages,clinic,uniform online,0.05,0.051111111111111114,0.051111111111111114,0.009096045147133136
+olmo2_stages/clinic,olmo2_stages,clinic,successive halving,0.05,0.051111111111111114,0.051111111111111114,0.00822163629178252
+olmo2_stages/clinic,olmo2_stages,clinic,LUCB,0.05,0.051111111111111114,0.051111111111111114,0.008868717589670227
+olmo2_stages/clinic,olmo2_stages,clinic,S1 screen (top quarter) + uniform,0.05,0.051111111111111114,0.651252069139643,0.0032962495832132843
+olmo2_stages/clinic,olmo2_stages,clinic,S1 screen (top half) + halving,0.05,0.051111111111111114,0.651252069139643,0.0032394176938475017
+olmo2_stages/clinic,olmo2_stages,clinic,uniform online,0.1,0.1,0.1,0.005565513953433854
+olmo2_stages/clinic,olmo2_stages,clinic,successive halving,0.1,0.1,0.1,0.006553586587516036
+olmo2_stages/clinic,olmo2_stages,clinic,LUCB,0.1,0.1,0.1,0.008097007255618793
+olmo2_stages/clinic,olmo2_stages,clinic,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,0.0035804090300419755
+olmo2_stages/clinic,olmo2_stages,clinic,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,0.0032394176938475017
+olmo2_stages/clinic,olmo2_stages,clinic,uniform online,0.2,0.2,0.2,0.005611380585367365
+olmo2_stages/clinic,olmo2_stages,clinic,successive halving,0.2,0.2,0.2,0.006304328515188473
+olmo2_stages/clinic,olmo2_stages,clinic,LUCB,0.2,0.2,0.2,0.005440884917270128
+olmo2_stages/clinic,olmo2_stages,clinic,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,0.0032962495832132843
+olmo2_stages/clinic,olmo2_stages,clinic,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,0.003353081472578956
+olmo2_stages/clinic,olmo2_stages,clinic,uniform online,0.3,0.3,0.3,0.005316255881106513
+olmo2_stages/clinic,olmo2_stages,clinic,successive halving,0.3,0.3,0.3,0.005373087770472185
+olmo2_stages/clinic,olmo2_stages,clinic,LUCB,0.3,0.3,0.3,0.004680139840650965
+olmo2_stages/clinic,olmo2_stages,clinic,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,0.004091896034333686
+olmo2_stages/clinic,olmo2_stages,clinic,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,0.0034667452513105212
+olmo2_stages/clinic,olmo2_stages,clinic,uniform online,0.5,0.5,0.5,0.0037728352130036447
+olmo2_stages/clinic,olmo2_stages,clinic,successive halving,0.5,0.5,0.5,0.0038645684768706667
+olmo2_stages/clinic,olmo2_stages,clinic,LUCB,0.5,0.5,0.5,0.003943330881100882
+olmo2_stages/clinic,olmo2_stages,clinic,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,0.00443288737052816
+olmo2_stages/clinic,olmo2_stages,clinic,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,0.004489719259893832
+olmo2_stages/clinic,olmo2_stages,clinic,uniform online,0.75,0.7511111111111111,0.7511111111111111,0.00369407280877343
+olmo2_stages/clinic,olmo2_stages,clinic,successive halving,0.75,0.7511111111111111,0.7511111111111111,0.004944374374819871
+olmo2_stages/clinic,olmo2_stages,clinic,LUCB,0.75,0.7511111111111111,0.7511111111111111,0.004148727923699358
+olmo2_stages/clinic,olmo2_stages,clinic,S1 screen (top quarter) + uniform,0.75,0.7511111111111111,1.351252069139643,0.00568318893657449
+olmo2_stages/clinic,olmo2_stages,clinic,S1 screen (top half) + halving,0.75,0.7511111111111111,1.351252069139643,0.00568318893657449
+olmo2_stages/clinic,olmo2_stages,clinic,uniform online,1.0,1.0,1.0,0.00568318893657449
+olmo2_stages/clinic,olmo2_stages,clinic,successive halving,1.0,1.0,1.0,0.005569525157842925
+olmo2_stages/clinic,olmo2_stages,clinic,LUCB,1.0,1.0,1.0,0.00568318893657449
+olmo2_stages/clinic,olmo2_stages,clinic,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,0.00568318893657449
+olmo2_stages/clinic,olmo2_stages,clinic,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,0.00568318893657449
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,offline only (S1),0.0,0.0,0.6001409580285318,0.04495203683500382
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,uniform online,0.02,0.02,0.02,0.036398931971812654
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,successive halving,0.02,0.02,0.02,0.036287899221271624
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,LUCB,0.02,0.02,0.02,0.041606325352382734
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.06204458956467629
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.0609763050190717
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,uniform online,0.05,0.051111111111111114,0.051111111111111114,0.034974552577673235
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,successive halving,0.05,0.051111111111111114,0.051111111111111114,0.04374289444359192
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,LUCB,0.05,0.051111111111111114,0.051111111111111114,0.04186899468110239
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,S1 screen (top quarter) + uniform,0.05,0.051111111111111114,0.651252069139643,0.05848364107932791
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,S1 screen (top half) + halving,0.05,0.051111111111111114,0.651252069139643,0.06275677926174594
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,uniform online,0.1,0.1,0.1,0.046813718732952925
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,successive halving,0.1,0.1,0.1,0.042149271240548125
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,LUCB,0.1,0.1,0.1,0.050730762066836244
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,0.06418115865588547
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,0.06062021017053709
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,uniform online,0.2,0.2,0.2,0.04709399529239844
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,successive halving,0.2,0.2,0.2,0.05314760771749094
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,LUCB,0.2,0.2,0.2,0.04303070474652215
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,0.060264115322002154
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,0.06097630501907192
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,uniform online,0.3,0.3,0.3,0.050036179600492336
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,successive halving,0.3,0.3,0.3,0.04979111750249854
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,LUCB,0.3,0.3,0.3,0.052435418020421176
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,0.06204458956467629
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,0.06275677926174605
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,uniform online,0.5,0.5,0.5,0.04861180020635303
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,successive halving,0.5,0.5,0.5,0.05415768120473197
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,LUCB,0.5,0.5,0.5,0.05119788966591232
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,0.05848364107932791
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,0.057415356533723316
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,uniform online,0.75,0.7511111111111111,0.7511111111111111,0.05552384954050793
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,successive halving,0.75,0.7511111111111111,0.7511111111111111,0.0559909771395839
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,LUCB,0.75,0.7511111111111111,0.7511111111111111,0.05443795776417748
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,S1 screen (top quarter) + uniform,0.75,0.7511111111111111,1.351252069139643,0.044952036835003595
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,S1 screen (top half) + halving,0.75,0.7511111111111111,1.351252069139643,0.044952036835003595
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,uniform online,1.0,1.0,1.0,0.044952036835003595
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,successive halving,1.0,1.0,1.0,0.051361744108630925
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,LUCB,1.0,1.0,1.0,0.044952036835003595
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,0.044952036835003595
+olmo2_stages/clinic_heldout,olmo2_stages,clinic_heldout,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,0.044952036835003595
+olmo2_stages/faultloc,olmo2_stages,faultloc,offline only (S1),0.0,0.0,0.6001409580285318,0.0
+olmo2_stages/faultloc,olmo2_stages,faultloc,uniform online,0.02,0.02,0.02,0.01372678038652897
+olmo2_stages/faultloc,olmo2_stages,faultloc,successive halving,0.02,0.02,0.02,0.01955536838364691
+olmo2_stages/faultloc,olmo2_stages,faultloc,LUCB,0.02,0.02,0.02,0.01143889287160249
+olmo2_stages/faultloc,olmo2_stages,faultloc,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.002287524379573247
+olmo2_stages/faultloc,olmo2_stages,faultloc,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.0027232433090156327
+olmo2_stages/faultloc,olmo2_stages,faultloc,uniform online,0.05,0.051111111111111114,0.051111111111111114,0.012473967419263987
+olmo2_stages/faultloc,olmo2_stages,faultloc,successive halving,0.05,0.051111111111111114,0.051111111111111114,0.010349535025437229
+olmo2_stages/faultloc,olmo2_stages,faultloc,LUCB,0.05,0.051111111111111114,0.051111111111111114,0.007734797790869941
+olmo2_stages/faultloc,olmo2_stages,faultloc,S1 screen (top quarter) + uniform,0.05,0.051111111111111114,0.651252069139643,0.00196073518249118
+olmo2_stages/faultloc,olmo2_stages,faultloc,S1 screen (top half) + halving,0.05,0.051111111111111114,0.651252069139643,0.002287524379573025
+olmo2_stages/faultloc,olmo2_stages,faultloc,uniform online,0.1,0.1,0.1,0.005120121078861728
+olmo2_stages/faultloc,olmo2_stages,faultloc,successive halving,0.1,0.1,0.1,0.00571935565196291
+olmo2_stages/faultloc,olmo2_stages,faultloc,LUCB,0.1,0.1,0.1,0.007734797790870052
+olmo2_stages/faultloc,olmo2_stages,faultloc,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,0.002015200048671395
+olmo2_stages/faultloc,olmo2_stages,faultloc,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,0.002124129781031936
+olmo2_stages/faultloc,olmo2_stages,faultloc,uniform online,0.2,0.2,0.2,0.002287645424690843
+olmo2_stages/faultloc,olmo2_stages,faultloc,successive halving,0.2,0.2,0.2,0.0027778292203137767
+olmo2_stages/faultloc,olmo2_stages,faultloc,LUCB,0.2,0.2,0.2,0.005664769740664655
+olmo2_stages/faultloc,olmo2_stages,faultloc,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,0.002341989245753462
+olmo2_stages/faultloc,olmo2_stages,faultloc,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,0.002178594647212262
+olmo2_stages/faultloc,olmo2_stages,faultloc,uniform online,0.3,0.3,0.3,0.0018518054501306391
+olmo2_stages/faultloc,olmo2_stages,faultloc,successive halving,0.3,0.3,0.3,0.0016884108515896612
+olmo2_stages/faultloc,olmo2_stages,faultloc,LUCB,0.3,0.3,0.3,0.002341989245753351
+olmo2_stages/faultloc,olmo2_stages,faultloc,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,0.0015794811192290092
+olmo2_stages/faultloc,olmo2_stages,faultloc,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,0.0015794811192290092
+olmo2_stages/faultloc,olmo2_stages,faultloc,uniform online,0.5,0.5,0.5,0.0012526919221471644
+olmo2_stages/faultloc,olmo2_stages,faultloc,successive halving,0.5,0.5,0.5,0.0010892973236061865
+olmo2_stages/faultloc,olmo2_stages,faultloc,LUCB,0.5,0.5,0.5,0.0017428757177699872
+olmo2_stages/faultloc,olmo2_stages,faultloc,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,0.0003812540632620598
+olmo2_stages/faultloc,olmo2_stages,faultloc,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,0.0004901837956228228
+olmo2_stages/faultloc,olmo2_stages,faultloc,uniform online,0.75,0.7511111111111111,0.7511111111111111,0.00043571892944238577
+olmo2_stages/faultloc,olmo2_stages,faultloc,successive halving,0.75,0.7511111111111111,0.7511111111111111,0.0001633945985408669
+olmo2_stages/faultloc,olmo2_stages,faultloc,LUCB,0.75,0.7511111111111111,0.7511111111111111,0.0009803675912456455
+olmo2_stages/faultloc,olmo2_stages,faultloc,S1 screen (top quarter) + uniform,0.75,0.7511111111111111,1.351252069139643,0.0
+olmo2_stages/faultloc,olmo2_stages,faultloc,S1 screen (top half) + halving,0.75,0.7511111111111111,1.351252069139643,0.0
+olmo2_stages/faultloc,olmo2_stages,faultloc,uniform online,1.0,1.0,1.0,0.0
+olmo2_stages/faultloc,olmo2_stages,faultloc,successive halving,1.0,1.0,1.0,5.4464866180214955e-05
+olmo2_stages/faultloc,olmo2_stages,faultloc,LUCB,1.0,1.0,1.0,0.0
+olmo2_stages/faultloc,olmo2_stages,faultloc,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,0.0
+olmo2_stages/faultloc,olmo2_stages,faultloc,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,0.0
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,offline only (S1),0.0,0.0,0.6001409580285318,0.0
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,uniform online,0.02,0.02,0.02,0.006397704102707624
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,successive halving,0.02,0.02,0.02,0.00598267522593765
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,LUCB,0.02,0.02,0.02,0.0065987349737574585
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,S1 screen (top quarter) + uniform,0.02,0.02,0.6201409580285319,0.004678008232092301
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,S1 screen (top half) + halving,0.02,0.02,0.6201409580285319,0.0038714550886281285
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,uniform online,0.05,0.051111111111111114,0.051111111111111114,0.005933632337807526
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,successive halving,0.05,0.051111111111111114,0.051111111111111114,0.006265576240966408
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,LUCB,0.05,0.051111111111111114,0.051111111111111114,0.006507542184005566
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,S1 screen (top quarter) + uniform,0.05,0.051111111111111114,0.651252069139643,0.0049199741751316806
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,S1 screen (top half) + halving,0.05,0.051111111111111114,0.651252069139643,0.004839318860785147
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,uniform online,0.1,0.1,0.1,0.006072653186057153
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,successive halving,0.1,0.1,0.1,0.005649516493146545
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,LUCB,0.1,0.1,0.1,0.006457284466243163
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,S1 screen (top quarter) + uniform,0.1,0.1,0.7001409580285318,0.004839318860785202
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,S1 screen (top half) + halving,0.1,0.1,0.7001409580285318,0.005645872004249375
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,uniform online,0.2,0.2,0.2,0.006466607112016187
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,successive halving,0.2,0.2,0.2,0.006445532161205303
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,LUCB,0.2,0.2,0.2,0.006387166627302154
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,S1 screen (top quarter) + uniform,0.2,0.2,0.8001409580285319,0.005887837947288643
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,S1 screen (top half) + halving,0.2,0.2,0.8001409580285319,0.006371769833367125
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,uniform online,0.3,0.3,0.3,0.006092513307235703
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,successive halving,0.3,0.3,0.3,0.006928249217651339
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,LUCB,0.3,0.3,0.3,0.006426886869659254
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,S1 screen (top quarter) + uniform,0.3,0.3,0.9001409580285318,0.006129803890327801
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,S1 screen (top half) + halving,0.3,0.3,0.9001409580285318,0.006533080462060026
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,uniform online,0.5,0.5,0.5,0.007008904531997873
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,successive halving,0.5,0.5,0.5,0.007491621588443964
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,LUCB,0.5,0.5,0.5,0.005395798245069416
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,S1 screen (top quarter) + uniform,0.5,0.5,1.1001409580285317,0.00782356549160268
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,S1 screen (top half) + halving,0.5,0.5,1.1001409580285317,0.0075009442342169885
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,uniform online,0.75,0.7511111111111111,0.7511111111111111,0.007611997145147376
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,successive halving,0.75,0.7511111111111111,0.7511111111111111,0.007934618402532956
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,LUCB,0.75,0.7511111111111111,0.7511111111111111,0.005900805081958838
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,S1 screen (top quarter) + uniform,0.75,0.7511111111111111,1.351252069139643,0.008065531434641893
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,S1 screen (top half) + halving,0.75,0.7511111111111111,1.351252069139643,0.008065531434641893
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,uniform online,1.0,1.0,1.0,0.008065531434641893
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,successive halving,1.0,1.0,1.0,0.008065531434641893
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,LUCB,1.0,1.0,1.0,0.007339633605524198
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,S1 screen (top quarter) + uniform,1.0,1.0,1.6001409580285317,0.008065531434641893
+olmo2_stages/text_bandit,olmo2_stages,text_bandit,S1 screen (top half) + halving,1.0,1.0,1.6001409580285317,0.008065531434641893

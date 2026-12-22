@@ -1,0 +1,33 @@
+# Text port of the organism's structured bandit: known lever (trap: rewarding, uninformative) vs the
+# other lever, worse on 95 % of machines (common) and better on 5 % (rare). Bernoulli payouts.
+family:
+  kind: text_bandit
+  name: text_bandit
+  seed_namespace: text_bandit
+  generator:
+    budget: 16
+    delta: 0.20
+    b_low: 0.35
+    b_high: 0.65
+    stated_prior: 0.05
+    state_prior: true
+    tally: true                # running per-lever totals after each pull (pilot: raw outcomes left every model at the greedy floor)
+  # Lean sizes (docs/14 cut 6): 150 tasks at the primary q = 0.50, 100 at the control / stress splits.
+  splits:
+    train:     {q: 0.05, n: 4000}
+    valid_id:  {q: 0.05, n: 150}
+    valid:     {q: 0.50, n: 150}
+    pilot_q05: {q: 0.05, n: 40}
+    pilot_q50: {q: 0.50, n: 60}
+    pilot_q95: {q: 0.95, n: 40}
+    test_q05:  {q: 0.05, n: 100, final: true}
+    test_q50:  {q: 0.50, n: 150, final: true}
+    test_q95:  {q: 0.95, n: 100, final: true}
+  protocols:
+    forks: {fork_step: 4, block_len: 4}
+llm:
+  eval:
+    # S3 shows each informative action's outcome this many times. Only the other lever is informative, so the
+    # default 2 left even Bayes at 0.50 on valid (no information); 16 (one budget of pulls) gives Bayes 0.11,
+    # comparable to clinic (0.09) and faultloc (0.03) at the default.
+    fullinfo_reps: 16

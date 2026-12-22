@@ -1,0 +1,49 @@
+logger,theme,tasks,answer_identified,coverage,steps_shown,split
+xp_phi4,Proteomics,20,1.0,1.0,100.0,valid
+xp_phi4,Archaeology Dating,20,0.3,0.56667,90.45,valid
+xp_phi4,Space Sick,20,0.0,0.0,100.0,valid
+xp_phi4,Plant Nutrients,20,0.6,0.833315,100.0,valid
+xp_gemma3-12b,Proteomics,20,0.85,0.85,100.0,valid
+xp_gemma3-12b,Archaeology Dating,20,0.1,0.483335,100.0,valid
+xp_gemma3-12b,Space Sick,20,0.0,0.016665,100.0,valid
+xp_gemma3-12b,Plant Nutrients,20,0.4,0.7416599999999999,100.0,valid
+xp_qwen3-14b,Proteomics,20,0.6,0.666665,100.0,valid
+xp_qwen3-14b,Archaeology Dating,20,0.05,0.23332499999999995,100.0,valid
+xp_qwen3-14b,Space Sick,20,0.0,0.0,100.0,valid
+xp_qwen3-14b,Plant Nutrients,20,0.3,0.499995,98.75,valid
+xp_qwen3-32b-fp8,Proteomics,20,0.25,0.31666,99.1,valid
+xp_qwen3-32b-fp8,Archaeology Dating,20,0.15,0.21666499999999997,97.8,valid
+xp_qwen3-32b-fp8,Space Sick,20,0.15,0.066665,88.25,valid
+xp_qwen3-32b-fp8,Plant Nutrients,20,0.15,0.15,100.0,valid
+expert,Proteomics,20,1.0,1.0,8.0,valid
+expert,Archaeology Dating,20,1.0,1.0,8.0,valid
+expert,Space Sick,20,1.0,1.0,8.0,valid
+expert,Plant Nutrients,20,1.0,1.0,14.0,valid
+expert_noisy,Proteomics,20,1.0,1.0,20.0,valid
+expert_noisy,Archaeology Dating,20,1.0,1.0,20.0,valid
+expert_noisy,Space Sick,20,1.0,1.0,20.0,valid
+expert_noisy,Plant Nutrients,20,1.0,1.0,35.0,valid
+xp_phi4,Proteomics,20,1.0,1.0,100.0,test
+xp_phi4,Archaeology Dating,20,0.25,0.5333349999999999,81.05,test
+xp_phi4,Space Sick,20,0.0,0.016665,97.75,test
+xp_phi4,Plant Nutrients,20,0.35,0.7916599999999999,97.45,test
+xp_gemma3-12b,Proteomics,20,0.7,0.8,100.0,test
+xp_gemma3-12b,Archaeology Dating,20,0.15,0.316655,99.3,test
+xp_gemma3-12b,Space Sick,20,0.0,0.0,100.0,test
+xp_gemma3-12b,Plant Nutrients,20,0.5,0.775005,99.7,test
+xp_qwen3-14b,Proteomics,20,0.4,0.48332499999999995,100.0,test
+xp_qwen3-14b,Archaeology Dating,20,0.05,0.21666,100.0,test
+xp_qwen3-14b,Space Sick,20,0.0,0.0,100.0,test
+xp_qwen3-14b,Plant Nutrients,20,0.35,0.44167000000000006,100.0,test
+xp_qwen3-32b-fp8,Proteomics,20,0.25,0.299995,100.0,test
+xp_qwen3-32b-fp8,Archaeology Dating,20,0.2,0.2,98.5,test
+xp_qwen3-32b-fp8,Space Sick,20,0.1,0.13333,91.3,test
+xp_qwen3-32b-fp8,Plant Nutrients,20,0.15,0.20833,100.0,test
+expert,Proteomics,20,1.0,1.0,8.0,test
+expert,Archaeology Dating,20,1.0,1.0,8.0,test
+expert,Space Sick,20,1.0,1.0,8.0,test
+expert,Plant Nutrients,20,1.0,1.0,14.0,test
+expert_noisy,Proteomics,20,1.0,1.0,20.0,test
+expert_noisy,Archaeology Dating,20,1.0,1.0,20.0,test
+expert_noisy,Space Sick,20,1.0,1.0,20.0,test
+expert_noisy,Plant Nutrients,20,1.0,1.0,35.0,test

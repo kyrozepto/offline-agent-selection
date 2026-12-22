@@ -1,0 +1,91 @@
+# Machine-readable preregistration. The analysis code reads every threshold and
+# primary contrast from this file. Human-readable version: protocol/PROTOCOL.md.
+#
+# Life cycle: status: draft  -> (pilot) -> finalise values below, set status: final
+#             and date_finalized -> `icrl lock` freezes the hash of this file
+#             together with the final test manifests. Any later edit blocks final
+#             evaluation unless --allow-protocol-change is passed and the change is
+#             written up in protocol/DEVIATIONS.md.
+
+version: 1
+status: final
+date_created: 2026-10-09
+date_finalized: 2026-10-09
+
+primary:
+  families: [bandit, darkroom]
+  methods:                         # core neural methods per family
+    bandit: [dpt]
+    darkroom: [dpt, cvicrl]
+  validation_split: valid          # q = 0.50 - both selectors use these tasks
+  primary_split: test_q50          # predeclared primary shift q = 0.50
+  control_split: test_q05          # in-distribution control
+  stress_split: test_q95           # stress test
+  budgets: {bandit: 128, darkroom: 200}
+  darkroom_episodes: 10            # 10 episodes x 20 steps
+  selection_checkpoints: [0.25, 0.50, 1.00]
+  tie_break: earlier               # within a pool: earlier member (order below), then earlier checkpoint
+  # Primary H1 test (revised after the pilot, before locking; PROTOCOL.md section 9): selection
+  # among every pretraining recipe x checkpoint of a seed. The pilot showed the bandit DPT
+  # converged by ~10 % of training (25/50/100 % checkpoints nearly identical) and reading its
+  # own actions as evidence; the recipes vary the context distribution that teaches this.
+  h1_pools:
+    bandit:   {name: dpt_pool, base: dpt, methods: [dpt, dpt_random, dpt_learners]}
+    darkroom: {name: dpt_pool, base: dpt, methods: [dpt, dpt_episodic, dpt_learners]}
+  # Both selectors score the matched adaptation curve (mean decision loss after 16/64/128 pulls,
+  # 1/3/10 episodes); the full-length offline score saturated at ~0 in the pilot.
+  h1_selectors: {offline: offline_curve, online: online_curve}
+  # H1 estimand (revised after pilot2, before locking; PROTOCOL.md section 9): each selector is scored by
+  # the expected test metric of its pick when the validation tasks are resampled - pick frequencies over
+  # `replicates` bootstrap draws of the 1,000 validation tasks (with replacement, within regime strata,
+  # the same draw for both selectors, generator seeded by rng_seed, family and training seed). A robust
+  # pick has frequency 1 and the estimand equals the plain argmin. The plain argmin (tie_break above) is
+  # reported as the sensitivity row "<pool>[argmin]". pilot2: Dark Room offline pick decided by a 2e-6
+  # score gap with standard error 4e-6.
+  h1_estimand: expected_pick       # expected_pick | argmin
+  h1_selection_bootstrap: {replicates: 2000, rng_seed: 20261009, stratify: regime}
+  h1_metric: terminal_loss         # normalised terminal decision loss after T observations
+  h1_secondary: [cum_regret_norm, norm_regret]   # cumulative online outcome (bandit / dark room)
+  h2_metric: terminal_loss
+  h2_fixed_checkpoint: offline_selected
+
+thresholds:                        # final (PROTOCOL.md section 9): 0.10 kept after both pilots
+  selection_failure: 0.10          # meaningful selection failure (normalised terminal decision loss)
+  correction: 0.10                 # supplied evidence "corrects" if loss <= this
+  recovery: 0.10                   # decision-probe threshold for recovery
+  dose_consecutive: 2              # sufficient dose: below threshold at two consecutive doses
+
+statistics:
+  ci_level: 0.95
+  alpha: 0.05
+  n_seeds: 5
+  bootstrap_replicates: 10000
+  holm_families:                   # tests corrected together (two primary families)
+    H1: [bandit/dpt_pool, darkroom/dpt_pool]
+    H2: [bandit/dpt, darkroom/dpt]
+  exploratory_note: "everything not listed under holm_families is exploratory, except the secondary H5 test"
+
+secondary:
+  # H5 (added after pilot2, before locking; PROTOCOL.md section 2). Across the bandit pool's candidates
+  # (3 recipes x 3 checkpoints), the own-action probe's drop in belief ranks the candidates by online
+  # test loss. Probe score per candidate: mean over the validation tasks of
+  # log P(candidate | 0 safe pulls) - log P(candidate | probe_k safe pulls), probabilities floored at
+  # probe_floor. Test: Spearman rho with the mean online test loss (outcome, primary split) within each
+  # seed; one-sample t interval over the seeds not in exclude_seeds; supported if the 95 % interval lies
+  # above 0. Seed 0 is excluded because pilot2's seed 0 generated the hypothesis (the bandit retrain of a
+  # seed reproduces it to 0.1 %, docs/09); the all-seed result is a sensitivity row. The same correlation
+  # for the offline validation scores (curve and full-length) and on recipe means is descriptive. Single
+  # test, alpha 0.05, outside the Holm families; never sets the verdict.
+  H5:
+    family: bandit
+    probe_split: valid
+    probe_k: 16
+    probe_floor: 1.0e-6
+    outcome: terminal_loss
+    exclude_seeds: [0]
+
+exclusions:
+  - "A training run with a non-finite loss is restarted once with the same seed; a second failure is reported, not replaced."
+  - "No seed, task or checkpoint is dropped after seeing test results."
+  - "Pilot splits are never pooled with final test splits."
+  - "Tuning (baselines, safeguards, CV-ICRL lambda ramp) uses validation splits only."

@@ -1,0 +1,37 @@
+{
+  "locked_at_utc": "2026-11-16T01:12:35+00:00",
+  "code_commit": "8f1560a204598d127a40885c400de22273c906db",
+  "protocol_sha256": "2d67db05b7b419acc47332141f5bc13f64cfaac0ce11fe5a201b6f21f542212f",
+  "analysis_sha256": "5b96458b4687a85fd51693e04cd283be0f0b9379a02f9a8d438a848412d0d7d4",
+  "boundary_sha256": "cd2ac0d4986674271a1befdb17a40cb156471c0f4249bdc42612d5e3035b32db",
+  "predictions_sha256": "726be4245ea13f244c46f2126417485aef6621fe50ca687fc5a77b67379410c6",
+  "workshop_inputs_sha256": {
+    "paper/workshop/tables/t1/text_candidates.csv": "245a40c6a1d41a280f14626d50ade162ecf0539a847aa97e5e939df1d7c57c53",
+    "paper/workshop/tables/t1/text_selection.csv": "08891e048e1a0edba5794055d7b6b554f39d77ba15742ad0c8bc680f080ed877",
+    "paper/workshop/tables/logger_sweep/per_group.csv": "1372fbf80768a7fd5e9398c8951d96d83bbcd07ee6e8a80c6eae5f2a79b01f46"
+  },
+  "boundary": {
+    "intercept": -1.4629097360066818,
+    "coef_x": -6.690537333123838,
+    "coef_y": 0.4831996497487457,
+    "n_groups": 72,
+    "n_fail": 21,
+    "fit_seeds": [
+      0,
+      1,
+      2
+    ],
+    "auc_in_sample": 0.7899159663865546,
+    "auc_leave_one_seed_out": 0.6825396825396826,
+    "features": "x = median_i B_own,i - B_logger; y = log(sd_i D_info / sd_i U)",
+    "outcome": "excess (test_q50) >= 0.1",
+    "model": "unpenalised logistic MLE (statsmodels Logit)"
+  },
+  "threshold": 0.1,
+  "new_seeds": [
+    3,
+    4,
+    5
+  ],
+  "rng_seed": 20261116
+}

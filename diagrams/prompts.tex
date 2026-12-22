@@ -1,0 +1,93 @@
+% Appendix figure of main.tex: offline prompts of BoxingGym and DiscoveryWorld (TikZ, no raster), printed at 7 in.
+% Fixed wording is verbatim from src/icrl_misrank/boxing/harness.py (Chat.act, Chat.supply, Chat.predict) and
+% src/icrl_misrank/dw/agent.py (ask_offline, STYLE, QUESTION in dw/tasks.py). Task content is shown as grey italics.
+% Build (from paper/workshop):  pdflatex -output-directory=figures figures/prompts.tex
+\documentclass[tikz,border=1pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{newtxtext,newtxmath}
+\usetikzlibrary{calc,positioning,shadows}
+
+\definecolor{ink}{HTML}{1A1A1A}
+\definecolor{cInk}{HTML}{52514E}
+\definecolor{cOrange}{HTML}{EB6834}
+\definecolor{cBlue}{HTML}{2A78D6}
+\definecolor{cMag}{HTML}{B0256F}
+\definecolor{cGrey}{HTML}{C9C7C2}
+\definecolor{cBg}{HTML}{F7F6F3}
+
+\newcommand{\body}{\fontsize{7}{8.2}\selectfont}
+\newcommand{\sml}{\fontsize{6.6}{7.6}\selectfont}
+\newcommand{\tny}{\fontsize{6.5}{7.2}\selectfont}
+\newcommand{\ph}[1]{\textcolor{cInk!80}{\textit{#1}}}          % task content
+\newcommand{\tg}[1]{{\ttfamily\fontsize{6.2}{7}\selectfont <#1>}}  % literal tag
+\newcommand{\ptitle}[2]{\node[anchor=north west, inner sep=0pt, font=\body] at (#1) {#2};}
+
+% \turn{name}{previous node}{role}{sub-label}{style}{text}
+\newcommand{\turn}[6]{%
+  \node[turn, #5, anchor=north west] (#1) at ($(#2.south west)+(0,-0.03)$) {#6};
+  \node[role, anchor=north east] at ($(#1.north west)+(-0.06,-0.025)$) {#3\\[-0.5pt]{\tny\mdseries #4}};}
+
+\begin{document}
+\begin{tikzpicture}[x=1in, y=1in, font=\sml, text=ink, line width=0.5pt,
+  turn/.style={draw=cGrey, fill=white, rounded corners=2pt, inner xsep=3.5pt, inner ysep=2.0pt,
+               text width=2.48in, align=left, font=\sml,
+               execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}},
+  logger/.style={draw=cOrange!70, fill=cOrange!9, minimum height=0.215in},
+  scored/.style={draw=cBlue!65, fill=cBlue!7, minimum height=0.215in},
+  sys/.style={fill=cBg},
+  role/.style={font=\sml\bfseries, align=right, inner sep=0pt, text=cInk},
+  gap/.style={font=\tny, text=cInk!85, anchor=north west, inner sep=0pt},
+  panel/.style={draw=cInk!45, rounded corners=3pt, fill=white,
+                drop shadow={shadow xshift=1.1pt, shadow yshift=-1.1pt, opacity=0.07, fill=black}}]
+
+% ===================================================================== (a) BoxingGym
+\def\ax{0.62}
+\coordinate (a0) at (\ax,2.06);
+\node[turn, sys, anchor=north west] (a1) at (a0) {\ph{Environment description and prior, as written by BoxingGym}};
+\node[role, anchor=north east] at ($(a1.north west)+(-0.06,-0.025)$) {System};
+\turn{a2}{a1}{User}{}{}{Make an observation now.}
+\turn{a3}{a2}{Assistant}{\textcolor{cOrange!90!black}{logger}}{logger}{\tg{observe}\,\ph{design drawn by the random logger}\,\tg{/observe}}
+\turn{a4}{a3}{User}{}{}{Result: \ph{outcome}\\Make an observation now.}
+\node[gap] (a5) at ($(a4.south west)+(0,-0.03)$) {\hspace*{4pt}\textcolor{cInk}{$\cdots$}\ \ ten experiments, the last result opening the question turn};
+\turn{a6}{a5}{User}{}{}{The final result is \ph{outcome}.\\\ph{Evaluation question}\\Answer in the following format:\\\tg{answer}your answer\tg{/answer}.}
+\turn{a7}{a6}{Assistant}{\textcolor{cBlue!90!black}{scored}}{scored}{\tg{answer}\,\ph{prediction}\,\tg{/answer}}
+\node[gap] (a8) at ($(a7.south west)+(0,-0.03)$) {\hspace*{4pt}\textcolor{cInk}{$\cdots$}\ \ ten questions, each asked on the same history and then dropped from it};
+\node[turn, draw=cInk!45, dash pattern=on 2pt off 1.2pt, fill=white, anchor=north west, text width=3.06in] (aon)
+  at ($(a8.south west)+(-0.58,-0.045)$) {%
+  \textbf{Online}, the agent writes every \tg{observe} turn itself, and its \tg{thought} text is removed from the history. Each experiment turn reads\\
+  Think about where to observe next. Articulate your strategy for choosing measurements in \tg{thought}.
+  Provide a new measurement point in the format: \tg{thought}your thought\tg{/thought}
+  \tg{observe} your observation\tg{/observe} Make an observation now.};
+\ptitle{0.0,2.2}{\textbf{(a)} BoxingGym, offline episode}
+
+% ===================================================================== (b) DiscoveryWorld
+\def\bx{4.12}
+\coordinate (b0) at (\bx,2.06);
+\node[turn, sys, anchor=north west] (b1) at (b0) {You are a scientist agent reviewing a record of an investigation. Think in one short sentence, then act.};
+\node[role, anchor=north east] at ($(b1.north west)+(-0.06,-0.025)$) {System};
+\turn{b2}{b1}{User}{}{}{Task: \ph{scenario task description}\\[1.5pt]Record:}
+% the supplied record, nested inside the user turn visually
+\node[turn, logger, anchor=north west, text width=2.30in] (b3) at ($(b2.south west)+(0.12,-0.035)$) {%
+  Step 1: \ph{action} \ph{arguments} {-}{>} \ph{observation} [in front: \ph{objects}]\\
+  Step 2: \ldots\\
+  \ph{whole run, stopping before any step that completes the task}};
+\node[role, anchor=north east] at ($(b3.north west)+(-0.18,-0.025)$) {\tny\mdseries\textcolor{cOrange!90!black}{logger}};
+\node[turn, anchor=north west] (b4) at ($(b3.south west)+(-0.12,-0.035)$) {%
+  Which artifact is the oldest?\\
+  A.\ \ph{option}\\
+  B.\ \ph{option}\\
+  \ldots\\[1.5pt]
+  Think briefly, then end with a line of the form: Answer: \ph{letter}};
+\turn{b5}{b4}{Assistant}{\textcolor{cBlue!90!black}{scored}}{scored}{\ph{short reasoning}\\Answer: \ph{letter}}
+\node[turn, draw=cInk!45, dash pattern=on 2pt off 1.2pt, fill=white, anchor=north west, text width=3.06in] (bon)
+  at ($(b5.south west)+(-0.58,-0.07)$) {%
+  \textbf{Harnesses.} \textit{react} is shown. \textit{notes} first asks for notes on every measurement and then
+  shows the notes with the last steps, and \textit{plan} first asks for a short numbered plan. The record
+  comes from another agent's run or a scripted run, and options follow a fixed shuffle per task.};
+\ptitle{3.5,2.2}{\textbf{(b)} DiscoveryWorld, offline question}
+
+% legend removed 2026-11-18: boxes carry their own logger / scored tags, and the caption says that grey
+% italics mark task content and plain text is verbatim
+\end{tikzpicture}
+\end{document}

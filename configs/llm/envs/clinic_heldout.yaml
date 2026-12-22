@@ -1,0 +1,26 @@
+# E5 held-out ("unseen") environment: a veterinary clinic with 4 rare conditions and a second trap
+# (an uninformative second opinion). Never used for training, fitting the probe rule, or the pilot of
+# the selection rule; its validation and test splits enter only the locked prospective test.
+family:
+  kind: clinic
+  name: clinic_heldout
+  seed_namespace: clinic_heldout
+  generator:
+    budget: 7
+    n_rare: 4
+    panel_rate: 0.85
+    sens_low: 0.80
+    sens_high: 0.92
+    fpr_low: 0.05
+    fpr_high: 0.12
+    second_opinion: true
+    theme: veterinary
+    stated_prior: 0.05
+    state_prior: true
+  splits:
+    valid:     {q: 0.50, n: 150}
+    test_q05:  {q: 0.05, n: 100, final: true}
+    test_q50:  {q: 0.50, n: 150, final: true}
+    test_q95:  {q: 0.95, n: 100, final: true}
+  protocols:
+    forks: {fork_step: 1, block_len: 2}

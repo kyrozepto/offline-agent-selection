@@ -1,0 +1,17 @@
+{
+  "intercept": -1.4629097360066818,
+  "coef_x": -6.690537333123838,
+  "coef_y": 0.4831996497487457,
+  "n_groups": 72,
+  "n_fail": 21,
+  "fit_seeds": [
+    0,
+    1,
+    2
+  ],
+  "auc_in_sample": 0.7899159663865546,
+  "auc_leave_one_seed_out": 0.6825396825396826,
+  "features": "x = median_i B_own,i - B_logger; y = log(sd_i D_info / sd_i U)",
+  "outcome": "excess (test_q50) >= 0.1",
+  "model": "unpenalised logistic MLE (statsmodels Logit)"
+}

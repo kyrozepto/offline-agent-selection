@@ -1,0 +1,39 @@
+{
+ "protocol": "protocol/discoveryworld/PROTOCOL.md",
+ "sha256": "d63d3beef788a2687f8199b8ecac3f1fc9178d55c051ebf7e7d6e97fb0d22b80",
+ "n_tasks": 20,
+ "primary": "progress",
+ "models": [
+  "phi4",
+  "gemma3-12b",
+  "qwen3-14b",
+  "qwen3-32b-fp8"
+ ],
+ "harnesses": [
+  "react",
+  "notes",
+  "plan"
+ ],
+ "benchmark_commit": "fd591323920be0d3786ef350955de1945aa571e5",
+ "files": {
+  "src/icrl_misrank/dw/__init__.py": "c5250e45499cf6ed82cb1e06679d8641e7a4af0bd498ca008a4158ff627c04e3",
+  "src/icrl_misrank/dw/tasks.py": "a6bd7c922ed98f9c17c07cc525a501cd80896ed60bc850db49b0731205b06f38",
+  "src/icrl_misrank/dw/loggers.py": "a7f63f42502b25d8d3eab647922bcd3ad4a6a5ef355005655561a5bad740f412",
+  "src/icrl_misrank/dw/controls.py": "32563b91489ef49e630a8f4a9165860529e4aeb00126c2f25106b79e7bba502f",
+  "src/icrl_misrank/dw/agent.py": "b1607af0b41c35eb6d4a6736f04e938143c8caba74a4cf7c5f5ec33e1ea87307",
+  "src/icrl_misrank/dw/run.py": "27ef94bad1e4a0241a5b1d95c75e360cbdc6db3a0897925867d317365b74a8a2",
+  "src/icrl_misrank/dw/analysis.py": "cd8b63f52024e324795ed630b1171bb12f855d56c1c54c1995852227e8cd1d7a",
+  "src/icrl_misrank/dw/manifest.py": "cca2e9383b3ccfd8ec93076fdfba2713a8c670b81f6b8335e37c8e4703d0872d",
+  "src/icrl_misrank/dw/serve.py": "573f4fe3f28c710c5fbc27e5c7352c31560e2e5d48ac804c9e3e80b4defd7082",
+  "src/icrl_misrank/boxing/serve.py": "4330a86b9029cde6e2fd41cefc952e5ab55d6550e595b3a90b75da9aea9f8dcf",
+  "src/icrl_misrank/llm/zoo.py": "4e97bfbc7611b8e105ab0c60de9b936a7f03a61714b725575e76b128bf2d5587",
+  "configs/llm/zoo/lean.yaml": "ebcbe4304a997ad2fd2723132becdf2c4d1ba466b0dc878eaf88b735e201eb7c",
+  "configs/llm/zoo/lean.revisions.json": "dc11331aa43f6a38dd0d373aa0d23429fbd2f84b455b6a466fb46b5e8af64b2f",
+  "manifests/discoveryworld/manifest.json": "b208224c7786fb78f43d93f306ffb3c7a0c695c5042548ca263083fb64d66087",
+  "configs/discoveryworld/requirements.txt": "6b09fe4fc6464cb2b731ae665861bd2e27a8b594decb6d945fd091e91c43ad80",
+  "configs/discoveryworld/requirements-vllm.txt": "1fbcbaa0d78bacb1eed697c42a0a4595803227d64e4dc2b89fbbec38228904a7",
+  "queues/dw_main.yaml": "8cfcac2d9c755dfa56d4755d5ca49cfb06ffae86bbe879a8552ffb5e0b97fa91",
+  "scripts/dw_lock.py": "b5d2a383275197fc536f974d01dda4b49e604f2cc68132b62bfd8e88d835fdf0"
+ },
+ "locked_at_utc": "2026-11-14T06:36:42Z"
+}

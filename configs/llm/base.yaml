@@ -1,0 +1,29 @@
+# Shared settings of the LLM study (Lean plan, docs/15_lean_plan.md). Merged on top of
+# configs/base.yaml, then an environment file (configs/llm/envs/*.yaml), then CLI overrides
+# (e.g. `llm.eval.selection.n_tasks=50`).
+
+tracking:
+  project: incontext-rl-misranking-llm     # separate W&B project from the DPT organism
+
+experiment: llm_dev
+
+llm:
+  q_train: 0.05                  # frequency of rare hypotheses in every training set (= stated prior)
+  eval:
+    selection:                   # every selector sees exactly these validation tasks (q = 0.50)
+      split: valid
+      n_tasks: 150
+    offline_fracs: [0.25, 0.5, 1.0]  # S1 supplied-history lengths as fractions of the budget T
+    fullinfo_reps: 2                 # S3: each informative action's outcome this many times
+    demo_experts:                    # S2: teacher-forced NLL on a held-out demo mixture (a lab's SFT val loss)
+      bayes_infogain_q0.05: 1.0
+      bayes_greedy_q0.05_e0.2: 1.0
+      uniform: 1.0
+    probe_ks: [0, 2, 4]              # S5: own-action / belief probes after k trap steps
+    pilot_cost_match: true           # S4: online pilot on the first n validation tasks, n matched to S1's decisions
+    test_splits: [test_q05, test_q50, test_q95]
+    pilot_splits: [pilot_q05, pilot_q50, pilot_q95]
+    primary_split: test_q50
+    batch_tasks: 512                 # tasks advanced together (prompts per backend call ~ this)
+  thinking:
+    budget: 0                        # >0: think up to this many tokens before every decision (Qwen3 templates)
