@@ -1,9 +1,11 @@
-# When Offline Evaluation Picks the Wrong In-Context Agent
+# [AAAI 2027 Workshop] When Offline Evaluation Picks the Wrong In-Context Agent
+
+![Offline evaluation ranks agents using a fixed history. Online, agents collect their own evidence, which can reverse the ranking.](diagrams/key_idea.png)
 
 **Bahiskara Ananda Arryanto**<br>
 AAAI-27 Workshop on Effective and Efficient Evaluation for AI Scientists
 
-An agent that makes good decisions from someone else’s observations can struggle when it has to gather its own evidence. This repository contains the code and data for studying when offline evaluation picks the wrong agent.
+We study why an agent that ranks first on recorded interactions can fall behind when it has to gather its own evidence. This repository includes the official training and evaluation code and the saved task outcomes needed to reproduce the results.
 
 [Reproduce on CPU](#reproduce-on-cpu) · [Run on GPU](gpu/README.md) · [Citation](#citation)
 
