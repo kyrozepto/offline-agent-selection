@@ -1,10 +1,15 @@
 # When Offline Evaluation Picks the Wrong In-Context Agent
 
-Reproduce the workshop paper from saved task outcomes on CPU, or [run the experiments from scratch on GPU](gpu/README.md). Model weights are downloaded or trained locally.
+**Bahiskara Ananda Arryanto**<br>
+AAAI-27 Workshop on Effective and Efficient Evaluation for AI Scientists
 
-## Reproduce from saved outcomes
+An agent that makes good decisions from someone else’s observations can struggle when it has to gather its own evidence. This repository contains the code and data for studying when offline evaluation picks the wrong agent.
 
-From the repository root with Python 3.11 and [uv](https://docs.astral.sh/uv/), run
+[Reproduce on CPU](#reproduce-on-cpu) · [Run on GPU](gpu/README.md) · [Citation](#citation)
+
+## Reproduce on CPU
+
+To rebuild the results from saved task outcomes, run this command from the repository root with [uv](https://docs.astral.sh/uv/).
 
 ```sh
 uv run --no-project --python 3.11 --with-requirements requirements.txt python reproduce.py
@@ -19,7 +24,9 @@ The default run checks **57 tables** against [reference/](reference/) and writes
 | `--diagrams` | Compile the four [TikZ diagrams](diagrams/) with pdfLaTeX. Combine with `--aops` to rebuild all plots and diagrams. |
 | `--jobs 1` | Run analyses sequentially to reduce memory use. The default is four workers. |
 
-With an activated Python 3.11 environment, `python -m pip install -r requirements.txt` followed by `python reproduce.py` also works.
+## Run on GPU
+
+Follow the [GPU guide](gpu/README.md) to train and evaluate the agents from scratch. The scripts download or train model weights locally.
 
 ## Data and checks
 
@@ -28,6 +35,17 @@ With an activated Python 3.11 environment, `python -m pip install -r requirement
 [Protocols](protocol/) record the study designs and deviations. The [logger scorer](scripts/logger_prospective.py) is preserved for hash verification. The [analysis scripts](analysis/) use the shared code in [src/](src/).
 
 Numerical checks use relative tolerance `1e-6` and absolute tolerance `1e-9`. The power, adaptive replay and two BoxingGym reference tables use the archived release versions for the pinned numerical environment. PDF checks verify the file headers.
+
+## Citation
+
+```bibtex
+@misc{arryanto2027offline,
+  title  = {When Offline Evaluation Picks the Wrong In-Context Agent},
+  author = {Arryanto, Bahiskara Ananda},
+  year   = {2027},
+  howpublished = {AAAI-27 Workshop on Effective and Efficient Evaluation for AI Scientists}
+}
+```
 
 ## License
 

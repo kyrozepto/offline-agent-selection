@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the workshop paper."
+title: "When Offline Evaluation Picks the Wrong In-Context Agent"
+authors:
+  - given-names: Bahiskara Ananda
+    family-names: Arryanto
+repository-code: "https://github.com/kyrozepto/offline-agent-selection"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "When Offline Evaluation Picks the Wrong In-Context Agent"
+  authors:
+    - given-names: Bahiskara Ananda
+      family-names: Arryanto
+  year: 2027
+  conference:
+    name: AAAI-27 Workshop on Effective and Efficient Evaluation for AI Scientists
