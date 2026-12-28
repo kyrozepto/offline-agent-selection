@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When Offline Evaluation Picks the Wrong In-Context Agent</title>
+<meta name="description" content="An agent that ranks first on recorded histories can fall behind once it has to gather its own evidence.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="When Offline Evaluation Picks the Wrong In-Context Agent">
+<meta property="og:description" content="An agent that ranks first on recorded histories can fall behind once it has to gather its own evidence.">
+<meta property="og:url" content="https://kyrozepto.github.io/offline-agent-selection/">
+<meta property="og:image" content="https://kyrozepto.github.io/offline-agent-selection/static/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans&family=Noto+Sans:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+<header class="hero">
+  <h1>When Offline Evaluation Picks the Wrong In-Context Agent</h1>
+  <p class="author"><a href="https://bahiskara-labs.vercel.app/">Bahiskara Ananda Arryanto</a></p>
+  <p class="affiliation">Universitas Pembangunan Nasional “Veteran” Jawa Timur</p>
+  <p class="venue"><a href="https://eval-ai-scientists.github.io/aaai27/">AAAI-27 Workshop on Effective and Efficient Evaluation for AI Scientists</a></p>
+  <nav class="buttons" aria-label="Resources">
+    <!-- When the paper is public, replace this span with <a href="...">Paper</a>. -->
+    <span class="soon"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 2h8l5 5v15H6zM13 3.5V8h4.5zM8.5 12v1.5h8V12zm0 4v1.5h8V16z" fill-rule="evenodd"/></svg>Paper (coming soon)</span>
+    <a href="https://github.com/kyrozepto/offline-agent-selection"><svg viewBox="0 0 496 512" width="20" height="20" aria-hidden="true"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8z"/></svg>Code</a>
+    <a href="https://github.com/kyrozepto/offline-agent-selection/blob/main/data.zip"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 2c4.4 0 8 1.3 8 3s-3.600 3-8 3-8-1.300-8-3 3.600-3 8-3zM4 7.500c1.600 1.300 4.600 2 8 2s6.400-.7 8-2V12c0 1.700-3.600 3-8 3s-8-1.300-8-3zM4 14.500c1.600 1.300 4.600 2 8 2s6.400-.7 8-2V19c0 1.700-3.600 3-8 3s-8-1.300-8-3z"/></svg>Data</a>
+    <a href="#citation"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 6h7v7c0 3-2 5-5 5v-2.500c1.500 0 2.300-1 2.300-2.500H4zM13 6h7v7c0 3-2 5-5 5v-2.500c1.500 0 2.300-1 2.300-2.500H13z"/></svg>BibTeX</a>
+  </nav>
+</header>
+
+<main>
+<figure class="teaser">
+  <img src="static/key_idea.png" width="3456" height="1870" alt="Offline, an agent reads a history logged by someone else and only its decision is scored. Online, it collects its own history before deciding. Two failures are marked, never looking and misreading its own history.">
+  <figcaption>On BoxingGym, the agent picked offline makes <strong>1.7 times the error</strong> of the agent picked online. In our replays, a small online check with <strong>10% of the full online evaluations</strong> sharply lowers the loss from picking the wrong agent in fault localization and BoxingGym <em>peregrines</em>.</figcaption>
+</figure>
+
+<section class="band">
+  <h2>Abstract</h2>
+  <p>In-context agents learn from what they have just tried, without retraining. Testing them online, where each agent collects its own history, is expensive, so they are often compared offline on histories that someone else collected. This is like grading students on someone else’s lab notes. It shows whether they can read the notes, not whether they can run the experiment. We show that this can select the wrong agent. An agent can pass offline and fail online because it never gathers the evidence it needs, or because it misreads the history its own actions produce. On BoxingGym, the agent picked offline makes 1.7 times the error of the agent picked online. Offline rankings can be reliable across repeated tests and still be wrong. In replays on fault localization, a small online check with 10% of the full online evaluations avoids this failure.</p>
+</section>
+
+<section>
+  <h2>Offline vs. Online Ranking</h2>
+  <p>In the BoxingGym <em>peregrines</em> task, an LLM sees the size of a simulated falcon population at 10 points in time, then predicts it at 10 others. Offline, those first 10 points are chosen at random. Online, the model chooses them itself.</p>
+  <div class="demo">
+    <div class="switch" role="group" aria-label="Evaluation mode">
+      <button type="button" data-mode="0" aria-pressed="true">Offline</button>
+      <button type="button" data-mode="1" aria-pressed="false">Online</button>
+    </div>
+    <p id="mode-note" aria-live="polite"></p>
+    <ol id="ranks"></ol>
+    <noscript><p>This demo needs JavaScript.</p></noscript>
+    <p class="caption">Ten open LLMs, where shorter is better. Bars show the log ratio of each model’s error to that of an exact Bayesian reader given random experiments, over 60 test tasks. Picks are made on separate validation tasks.</p>
+  </div>
+</section>
+
+<section class="band">
+  <h2>Two Failure Modes</h2>
+  <div class="cards two">
+    <div class="card">
+      <h3 class="miss">Missing evidence</h3>
+      <p>The agent never looks in the right place. A supplied history that already explored hides this weakness.</p>
+    </div>
+    <div class="card">
+      <h3 class="read">Misread evidence</h3>
+      <p>The agent reads supplied histories well, but draws the wrong conclusion from the ones its own actions produce.</p>
+    </div>
+  </div>
+  <figure class="panel"><img loading="lazy" src="static/fig_scatter.png" width="2640" height="1750" alt="Offline against online loss. In Dark Room the best offline agents have online loss near 0.5. In the bandit the two selectors agree.">
+  </figure>
+  <p class="caption"><strong>Best offline, worst online.</strong> Each dot is one agent, and lower is better on both axes. (a) In Dark Room, built to show this mechanism, an agent searches a small grid for a hidden goal. The offline pick rarely searches where the rare goal is, so it fails essentially every rare task. (b) In the bandit, a simpler choice between two options, both tests agree.</p>
+</section>
+
+<section>
+  <h2>Results</h2>
+  <div class="cards three">
+    <div class="card stat"><strong>1.7×</strong><span>online error of the offline pick on BoxingGym</span></div>
+    <div class="card stat"><strong>+0.51</strong><span>online loss of the offline pick on Dark Room</span></div>
+    <div class="card stat"><strong>10%</strong><span>of full online evaluations used by the online check</span></div>
+  </div>
+  <div class="table"><table>
+    <thead><tr><th>Testbed</th><th>Agents</th><th>Online gap ↓</th><th>Result</th></tr></thead>
+    <tbody>
+      <tr class="hit"><td>BoxingGym <em>peregrines</em></td><td>10 open LLMs</td><td>1.7× error</td><td>Confirmed failure</td></tr>
+      <tr class="hit"><td>Dark Room</td><td>Small transformers</td><td>0.51</td><td>Confirmed failure</td></tr>
+      <tr><td>Bandit</td><td>Small transformers</td><td>0.01</td><td>No failure</td></tr>
+      <tr><td>Fault localization</td><td>Fine-tuned LLMs</td><td>0.24</td><td>Seen in all 6 seeds, not confirmed</td></tr>
+      <tr><td>Fault localization</td><td>15 open LLMs</td><td>0.02</td><td>No failure</td></tr>
+      <tr><td>DiscoveryWorld</td><td>12 LLM agents</td><td>0.10 to 0.22</td><td>Offline test cannot separate agents</td></tr>
+    </tbody>
+  </table></div>
+  <p class="caption"><strong>The offline pick can cost a lot online.</strong> The online gap is how much worse the offline pick does online than the online pick. It is measured in loss from 0 (best) to 1, except on BoxingGym, where we confirmed one pair of models chosen after seeing the mismatch.</p>
+  <p class="caption">In DiscoveryWorld, agents work in a simulated science lab. The offline test cannot separate them because 60% to 82% of the supplied histories never contain the decisive measurement.</p>
+
+  <h3 class="sub">BoxingGym</h3>
+  <figure class="narrow"><img loading="lazy" src="static/fig_boxing.png" width="1681" height="2064" alt="Online error in three BoxingGym environments, split into misread and missing evidence. Misread evidence is much larger in all three."></figure>
+  <p class="caption"><strong>Reading loss is the larger part.</strong> BoxingGym is a benchmark that tests whether AI agents can do science in simulated experiments. Online error is split by cause in three of its tasks, which model the spread of an infection (<em>death process</em>), the growth of sea cows (<em>dugongs</em>) and the falcon population (<em>peregrines</em>). Misread evidence is the larger part in all three. On <em>peregrines</em>, both picked models do better on their own experiments than on supplied ones, but Phi-4, the online pick, gains more.</p>
+
+  <h3 class="sub">Fault localization</h3>
+  <figure class="wide"><picture><source media="(max-width: 600px)" srcset="static/fig_faultloc_phone.png" width="2640" height="3113"><img loading="lazy" src="static/fig_faultloc.png" width="3840" height="1140" alt="Offline against online loss. For fine-tuned models the two are negatively associated. For 15 open models they are positively associated."></picture></figure>
+  <p class="caption"><strong>The tests disagree for fine-tuned models.</strong> LLMs run a few checks to find the broken step in a process. Each marker is one model, and lower is better on both axes. (a) Fine-tuned models that score better offline tend to do worse online. (b) For open models, the two tests agree.</p>
+
+  <h3 class="sub">Reliability</h3>
+  <figure><img loading="lazy" src="static/fig_reliability.png" width="2640" height="1380" alt="Reliability, rank agreement and online gap for different history collectors. Reliability stays high while the online gap changes."></figure>
+  <p class="caption"><strong>Reliable, but not always right.</strong> Each row uses a different history collector for the same agents. Average reliability stays at 0.83 or higher while the online gap changes. Validity is rank agreement with the online test.</p>
+</section>
+
+<section class="band">
+  <h2>Online Check</h2>
+  <p>Successive halving tests all agents briefly online, drops the weaker half, and repeats. In replays on fine-tuned fault localization, it lowers test regret, the loss from picking the wrong agent, from 0.24 to 0.02.</p>
+  <figure class="panel"><img loading="lazy" src="static/fig_online_cost.png" width="2640" height="1340" alt="Test regret against evaluation cost. Successive halving reaches low regret at a small share of full online cost."></figure>
+  <p class="caption"><strong>A small online check is cheaper and picks better.</strong> Lower left is better. The offline test alone costs about 60% of full online GPU time. A-OPS starts from the offline scores.</p>
+</section>
+
+<section id="citation">
+  <h2>BibTeX</h2>
+  <div class="bibtex">
+    <button type="button" id="copy" hidden>Copy</button>
+    <pre><code id="bib">@misc{arryanto2027offline,
+  title  = {When Offline Evaluation Picks the Wrong In-Context Agent},
+  author = {Arryanto, Bahiskara Ananda},
+  year   = {2027},
+  howpublished = {AAAI-27 Workshop on Effective and Efficient Evaluation for AI Scientists}
+}</code></pre>
+  </div>
+</section>
+</main>
+
+<footer><p>This website is licensed under a <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>. Website template adapted from <a href="https://github.com/nerfies/nerfies.github.io">Nerfies</a>.</p></footer>
+<script src="static/ranking.js"></script>
+</body>
+</html>

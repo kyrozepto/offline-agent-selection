@@ -38,6 +38,8 @@ Follow the [GPU guide](gpu/README.md) to train and evaluate the agents from scra
 
 Numerical checks use relative tolerance `1e-6` and absolute tolerance `1e-9`. The power, adaptive replay and two BoxingGym reference tables use the archived release versions for the pinned numerical environment. PDF checks verify the file headers.
 
+The [Table 3 script](analysis/adaptive_intervals.py) recomputes the paper's adaptive selection means and 95% intervals from the saved replays and checks all 12 entries. Run it separately with `uv run --no-project --python 3.11 --with-requirements requirements.txt python analysis/adaptive_intervals.py`.
+
 ## Citation
 
 ```bibtex
