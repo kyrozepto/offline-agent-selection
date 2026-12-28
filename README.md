@@ -1,11 +1,14 @@
 # [AAAI 2027 Workshop] When Offline Evaluation Picks the Wrong In-Context Agent
 
-![Offline evaluation ranks agents using a fixed history. Online, agents collect their own evidence, which can reverse the ranking.](diagrams/key_idea.png)
+![Offline evaluation ranks agents using a fixed history. Online, agents collect their own evidence, which can reverse the ranking.](docs/static/key_idea.png)
 
 **Bahiskara Ananda Arryanto**<br>
 AAAI-27 Workshop on Effective and Efficient Evaluation for AI Scientists
 
 We study why an agent that ranks first on recorded interactions can fall behind when it has to gather its own evidence. This repository includes the official training and evaluation code and the saved task outcomes needed to reproduce the results.
+
+<a href='https://kyrozepto.github.io/offline-agent-selection/'><img src='https://img.shields.io/badge/Project_Page-Website-green' alt='Project page'></a>
+<a href='https://eval-ai-scientists.github.io/aaai27/'><img src='https://img.shields.io/badge/AAAI--27-Workshop-blue' alt='AAAI-27 workshop'></a>
 
 [Reproduce on CPU](#reproduce-on-cpu) · [Run on GPU](gpu/README.md) · [Citation](#citation)
 
