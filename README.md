@@ -7,6 +7,7 @@ AAAI-27 Workshop on Effective and Efficient Evaluation for AI Scientists
 
 We study why an agent that ranks first on recorded interactions can fall behind when it has to gather its own evidence. This repository includes the official training and evaluation code and the saved task outcomes needed to reproduce the results.
 
+<a href='https://arxiv.org/abs/2612.45616'><img src='https://img.shields.io/badge/arXiv-2612.45616-b31b1b' alt='arXiv:2612.45616'></a>
 <a href='https://kyrozepto.github.io/offline-agent-selection/'><img src='https://img.shields.io/badge/Project_Page-Website-green' alt='Project page'></a>
 <a href='https://eval-ai-scientists.github.io/aaai27/'><img src='https://img.shields.io/badge/AAAI--27-Workshop-blue' alt='AAAI-27 workshop'></a>
 
@@ -46,11 +47,15 @@ The [Table 3 script](analysis/adaptive_intervals.py) recomputes the paper's adap
 ## Citation
 
 ```bibtex
-@misc{arryanto2027offline,
-  title  = {When Offline Evaluation Picks the Wrong In-Context Agent},
-  author = {Arryanto, Bahiskara Ananda},
-  year   = {2027},
-  howpublished = {AAAI-27 Workshop on Effective and Efficient Evaluation for AI Scientists}
+@misc{arryanto2026offline,
+  title         = {When Offline Evaluation Picks the Wrong In-Context Agent},
+  author        = {Arryanto, Bahiskara Ananda},
+  year          = {2026},
+  eprint        = {2612.45616},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2612.45616},
+  note          = {Accepted to the AAAI-27 Workshop on Effective and Efficient Evaluation for AI Scientists}
 }
 ```
 
